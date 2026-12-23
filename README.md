@@ -13,6 +13,8 @@ The area is divided into squares about 10 km wide. Each square holds up to 500 h
 | `snow/` | Divides the area into squares and finds each square's past and future snow |
 | `records/`, `labeling/` | Cleans the hare records, labels winter photos and checks the model against real hares |
 | `analysis/` | Compares the results across snow futures, costs and movement |
+| `map/` | The interactive map, a static page that replays saved results ([its README](map/README.md)) |
+| `tests/` | Automated tests on small made-up worlds |
 | `environment.yml` | The software environment |
 
 ## Install
@@ -23,6 +25,18 @@ You need [conda](https://docs.conda.io/projects/conda/en/latest/user-guide/insta
 conda env create -f environment.yml
 conda activate hare-coat-color
 ```
+
+## Interactive map
+
+Download or clone the repository and open `map/index.html` in a browser. Nothing to install. It replays saved results and does not simulate live.
+
+## Tests
+
+```bash
+python -m pytest
+```
+
+Tests that need a download are skipped until it is in `data/`.
 
 ## Quick start
 
@@ -80,6 +94,9 @@ python analysis/snow_loss.py
 python analysis/cost_and_movement.py
 python analysis/similar_snow.py
 python analysis/claim_tests.py
+
+# 5. Map data
+python map/make_map_data.py results/snow-futures.csv.gz --today 2026 --default snow-moderate-cost-4-movement-on
 ```
 
 Results are saved in `results/`. The simulations take a few hours, and a stopped run continues where it left off.

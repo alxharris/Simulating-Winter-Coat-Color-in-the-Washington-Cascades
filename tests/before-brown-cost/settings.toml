@@ -1,0 +1,35 @@
+# Made before ticket 15b, to check that leaving out brown_mismatch_cost changes no hare.
+name = "before-15b"
+run = 1
+seed = 15
+start_year = 1950
+end_year = 1965
+hares_per_square = 60
+mismatch_cost = 4
+minimum_brown_variant_frequency = 0
+movement = true
+movement_rate = 10
+
+[[squares]]
+name = "A1"
+row = 1
+column = 1
+starting_hares = 60
+starting_brown_share = 70
+snowy_winter_weeks = 15.9
+
+[[squares]]
+name = "A2"
+row = 1
+column = 2
+starting_hares = 60
+starting_brown_share = 30
+snowy_winter_weeks = 4
+
+[[squares]]
+name = "B1"
+row = 2
+column = 1
+starting_hares = 40
+starting_brown_share = 100
+snowy_winter_weeks = 10

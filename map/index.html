@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hares on a Melting Map</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="sample-banner" class="sample-banner" role="note" hidden>
+  <strong>SAMPLE RESULTS.</strong>
+  <span id="sample-banner-text"></span>
+</div>
+
+<main>
+  <header>
+    <h1 id="title">Hares on a Melting Map</h1>
+    <p id="intro" class="intro">Watch the share of brown snowshoe hares change, square by square.</p>
+    <nav class="jump" aria-label="On this page">
+      <a href="#how-to-read">How to read this map</a>
+      <a href="#limits">Limits: what this map cannot tell you</a>
+    </nav>
+  </header>
+
+  <noscript><p class="problem">This page needs JavaScript to draw the map.</p></noscript>
+  <p id="problem" class="problem" role="alert" hidden></p>
+
+  <!-- One group of buttons for every setting that differs between the saved setups. Built from
+       the manifest, so a setting added later appears here without any change to this page. -->
+  <section class="choices-panel" aria-labelledby="choices-heading" id="choices-panel" hidden>
+    <h2 id="choices-heading" class="section-title">Choose a setup</h2>
+    <div id="choices" class="choices"></div>
+    <p id="choice-notice" class="choice-notice" role="status"></p>
+  </section>
+
+  <section aria-labelledby="map-heading">
+    <h2 id="map-heading" class="visually-hidden">Map of brown share</h2>
+    <p id="setup-line" class="setup-line">Loading results…</p>
+
+    <div class="map-panel" id="map-panel">
+      <canvas id="map" tabindex="0" role="application" aria-roledescription="map of squares"
+              aria-label="Map of squares colored by brown share. Use the arrow keys to move between squares."></canvas>
+    </div>
+    <p id="hover-line" class="hover-line">Point at, tap or use the arrow keys or the Square list below to read a square's brown share and number of hares.</p>
+    <p id="status" class="visually-hidden" role="status"></p>
+
+  </section>
+
+  <section class="controls" aria-labelledby="time-heading">
+    <h2 id="time-heading" class="visually-hidden">Year</h2>
+    <div class="year-row">
+      <div class="year" id="year" aria-live="off">1950</div>
+      <div class="badge" id="badge"></div>
+      <div class="summary" id="summary"></div>
+    </div>
+    <div class="play-row">
+      <button type="button" id="play" class="play" aria-label="Play">▶ Play</button>
+      <div class="timeline" id="timeline">
+        <div class="rail" id="rail" aria-hidden="true">
+          <div class="rail-past"></div><div class="rail-future"></div>
+          <div class="today-mark" id="today-mark"></div>
+        </div>
+        <input type="range" id="slider" aria-label="Year" min="1950" max="2100" step="1" value="1950">
+        <div class="timeline-labels" aria-hidden="true">
+          <span id="first-label">1950</span>
+          <span class="today-label" id="today-label">Today</span>
+          <span id="last-label">2100</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-label="Legend and real hare records">
+    <div class="legend" aria-label="Legend">
+      <div class="legend-title">Brown share: the percentage of hares that are brown in winter</div>
+      <div id="legend-bar" class="legend-bar" aria-hidden="true"></div>
+      <div class="legend-ticks" aria-hidden="true">
+        <span>0%<small>all white</small></span><span>25%</span><span>50%</span><span>75%</span><span>100%<small>all brown</small></span>
+      </div>
+      <div class="legend-none"><span id="no-hares-swatch" class="swatch" aria-hidden="true"></span>Gray: no hares left in any run</div>
+    </div>
+
+    <!-- Real hare records. A layer with no data is switched off and says so. -->
+    <fieldset class="records" id="records-box">
+      <legend>Real hare records</legend>
+      <div id="records-layers" class="records-layers"></div>
+      <p id="records-note" class="records-note"></p>
+      <ul class="records-key" aria-label="Key to the record markers">
+        <li><span class="mark circle white"></span>White hare</li>
+        <li><span class="mark circle brown"></span>Brown hare</li>
+        <li><span class="mark circle both"></span>Both colors in one square</li>
+        <li><span class="mark circle unknown"></span>Color not known</li>
+        <li><span class="mark-shape"><span class="mark circle white"></span></span>Circle: a then record</li>
+        <li><span class="mark-shape"><span class="mark diamond white"></span></span>Diamond: a now record</li>
+      </ul>
+      <p class="records-warning">These are collected records, not a survey. They show where each color was found, not how common it is.</p>
+    </fieldset>
+  </section>
+
+  <section class="square-panel" id="square-panel" aria-labelledby="square-heading">
+    <div class="square-head">
+      <h2 id="square-heading" class="section-title">One square over time</h2>
+      <label class="square-pick">Square
+        <select id="square-select"><option value="">None selected</option></select>
+      </label>
+    </div>
+    <p id="square-empty" class="square-empty">Click or tap a square on the map, use the arrow keys on the map, or pick one from the list. Its brown share and number of hares from 1950 to 2100 will appear here.</p>
+    <div id="square-detail" hidden>
+      <p id="square-summary" class="square-summary"></p>
+      <figure class="chart">
+        <figcaption>Brown share <span class="chart-note">(line: average of the runs; shaded band: lowest to highest run)</span></figcaption>
+        <canvas id="chart-brown" role="img" aria-label="Brown share of the selected square by year"></canvas>
+      </figure>
+      <figure class="chart">
+        <figcaption>Number of hares <span class="chart-note">(average of the runs)</span></figcaption>
+        <canvas id="chart-hares" role="img" aria-label="Number of hares in the selected square by year"></canvas>
+      </figure>
+      <div id="square-records" class="square-records"></div>
+    </div>
+  </section>
+
+  <section class="text" id="how-to-read" aria-labelledby="how-heading">
+    <h2 id="how-heading">How to read this map</h2>
+    <dl>
+      <dt>What a color means</dt>
+      <dd>Each square is about 10 km wide, in the Washington Cascades. Its color is the <strong>brown share</strong>: the percentage of hares in that square that are brown in winter. It counts coats, not copies of the brown variant. A hare needs two copies to be brown, and a white hare can carry one copy without showing it.</dd>
+
+      <dt>What the simulation does</dt>
+      <dd>Every hare is followed one by one. Hares survive, have young and, if movement is on, young hares settle in neighboring squares. A hare whose coat does not match the ground, white on bare ground or brown on snow, is less likely to survive that week. That is <strong>camouflage mismatch</strong>, and the <strong>mismatch cost</strong> says how much it hurts. The brown variant is passed on, so brown share can rise or fall over the years.</dd>
+
+      <dt>Where it starts</dt>
+      <dd>In 1950, from a map estimated from old records of white and brown hares, snow and temperature. That starting map is a rough estimate, not a measurement.</dd>
+
+      <dt>Past and after today</dt>
+      <dd>Years up to today use past snow records, so they can be checked against real hares. Years after today follow a path for snow (a snow future), so they show <em>what would happen if</em>, not what will happen. The shaded part of the timeline marks them.</dd>
+
+      <dt>Repeated runs</dt>
+      <dd>Chance plays a part, so every setup was run several times. The map shows the average. The chart for a square also shows the lowest and highest run, so you can see how much chance matters.</dd>
+
+      <dt>The real hare records</dt>
+      <dd><strong>Then records</strong> are from before 1960. Those with a known color were used to build the starting map; museum specimens with no color recorded are counted but cannot help. <strong>Now records</strong> are from 2000 on and were kept apart, to check the model. Photos with no hare in them are counted in a square's list but not drawn. The records do not change with the year slider. Where a square has records of both colors, its marker is split.</dd>
+    </dl>
+  </section>
+
+  <section class="text" id="limits" aria-labelledby="limits-heading">
+    <h2 id="limits-heading">Limits: what this map cannot tell you</h2>
+    <ul>
+      <li><strong>It is not a forecast.</strong> It replays saved results from a model. After today it shows what-if paths, not predictions.</li>
+      <li><strong>Equal cost is an assumption.</strong> Unless a setup says otherwise, brown hares on snow pay the same cost as white hares on bare ground. No study we collected measured that. A Yukon study found that mismatched hares survived better in autumn, so the true cost could be smaller or larger.</li>
+      <li><strong>Rates come from other places.</strong> Survival and births come from good forest in Montana, so populations may be too healthy. How far young hares move comes from a few Yukon hares. All of these are provisional.</li>
+      <li><strong>All squares count as hare habitat.</strong> Squares that are mostly water are left out, but cities and dry land are kept, although hares may not live there.</li>
+      <li><strong>Small populations.</strong> Each square holds at most 500 hares, so chance matters more than it would in real populations.</li>
+      <li><strong>The starting map is rough.</strong> It is built from few records and from snow in 2000 to 2015, used to explain much older records. Snow alone separates white from brown records poorly in this region.</li>
+      <li><strong>The records are not a survey.</strong> People collected them where they happened to be, and may photograph white hares more often. Some then records may have the wrong year, and some are the same hare listed twice. If so, the starting map and the check against today share some hares, and the check could look better than it should.</li>
+      <li><strong>The snow may be off.</strong> Past snow comes from a weather model that can show too much snow in the mountains. Snow after today follows simple loss paths taken from one Montana site. They cover the whole snow season, and each square's winter snow is shrunk by the same proportion.</li>
+      <li><strong>The model does not beat "nothing has changed."</strong> Checked against recent hare records, it did no better than the simple guess that every square still looks as it did in 1950. So the paths after today are what-if scenarios, not forecasts, and the snow future you pick is not a prediction of the weather.</li>
+      <li><strong>Change since 1950 may be small,</strong> so a check against today's records can rule out unrealistic settings, but it cannot prove the model right.</li>
+    </ul>
+  </section>
+
+  <footer>
+    <p>This page replays saved results. It does not simulate live. The shaded part of the timeline, after today, is a what-if, not a forecast.</p>
+  </footer>
+</main>
+
+<!-- app.js first: it defines HareMap, which the data files call. Each data file is a script,
+     so the page also opens by double-clicking this file, where browsers block reading JSON. -->
+<script src="app.js"></script>
+<script src="data/manifest.js"></script>
+<script src="data/squares.js"></script>
+<script src="data/records.js"></script>
+<script>HareMap.start();</script>
+</body>
+</html>
