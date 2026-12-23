@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>Hare photo labeling</title>
+<link rel="icon" href="data:,">
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; height: 100vh; display: flex; flex-direction: column; font: 16px/1.4 system-ui, sans-serif; color: #222; background: #eee; }
+  header, footer { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; padding: 10px 16px; background: #fff; }
+  footer { justify-content: center; }
+  #progress { margin-left: auto; }
+  #position { width: 4.5em; font: inherit; }
+  #viewer { flex: 1; min-height: 0; overflow: auto; display: flex; background: #777; }
+  #photo { margin: auto; max-width: 100%; max-height: 100%; cursor: zoom-in; }
+  #viewer.zoomed #photo { max-width: none; max-height: none; width: 200%; cursor: zoom-out; }
+  #thumbnails { display: flex; gap: 8px; padding: 8px 16px; background: #fff; }
+  #thumbnails:empty { display: none; }
+  #thumbnails img { display: block; height: 64px; }
+  #thumbnails button { padding: 2px; }
+  button { font: inherit; padding: 8px 14px; border: 2px solid #888; border-radius: 6px; background: #fff; color: #222; cursor: pointer; }
+  button:hover:enabled { background: #eef4ff; }
+  button:disabled { opacity: .45; cursor: default; }
+  button:focus-visible, input:focus-visible { outline: 3px solid #1a5fd0; outline-offset: 2px; }
+  button[aria-pressed=true] { border-color: #1a5fd0; box-shadow: 0 0 0 1px #1a5fd0; background: #dce9ff; }
+  #labels button { min-width: 150px; text-align: left; }
+  #labels { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; }
+  #labels small { display: block; color: #444; }
+  #message { width: 100%; text-align: center; min-height: 1.4em; }
+  #message.problem { color: #b00020; font-weight: 600; }
+</style>
+
+<header>
+  <label>Record <input id="position" type="number" min="1"> of <span id="total"></span></label>
+  <button id="previous">← Previous</button>
+  <button id="next">Next →</button>
+  <button id="unlabeled">Next without a label</button>
+  <span id="progress"></span>
+</header>
+
+<div id="viewer"><img id="photo" alt=""></div>
+<div id="thumbnails"></div>
+
+<footer>
+  <div id="labels">
+    <button data-label="white"><b>1 White</b><small>more than 60% white</small></button>
+    <button data-label="brown"><b>2 Brown</b><small>more than 60% brown</small></button>
+    <button data-label="mixed"><b>3 Mixed</b><small>neither is more than 60%</small></button>
+    <button data-label="unclear"><b>4 Unclear</b><small>hare visible, color is not</small></button>
+    <button data-label="no hare"><b>5 No hare</b><small>only tracks, for example</small></button>
+  </div>
+  <button id="clear">Remove label</button>
+  <div id="message" role="status"></div>
+</footer>
+
+<script>
+const find = id => document.getElementById(id);
+const labelButtons = [...document.querySelectorAll("[data-label]")];
+let records = [];
+let current = 0;
+let ready = false;   // a label can be chosen only once the photo is visible
+let saving = false;
+
+const photoAddress = (record, number) => `/photo/${record.code}/${number}`;
+
+function say(text, problem = false) {
+  find("message").textContent = text;
+  find("message").className = problem ? "problem" : "";
+}
+
+function updateControls() {
+  const label = records[current].label;
+  for (const button of labelButtons) {
+    button.disabled = !ready || saving;
+    button.setAttribute("aria-pressed", button.dataset.label === label);
+  }
+  find("clear").disabled = !label || !ready || saving;
+  find("previous").disabled = saving || current === 0;
+  find("next").disabled = saving || current === records.length - 1;
+  find("position").disabled = saving;
+  const done = records.filter(record => record.label).length;
+  find("unlabeled").disabled = saving || done === records.length;
+  find("progress").textContent = `${done} of ${records.length} labeled`;
+}
+
+function showPhoto(number) {
+  const record = records[current];
+  find("viewer").classList.remove("zoomed");
+  find("photo").src = photoAddress(record, number);
+  find("photo").alt = `Photo ${number} of ${record.photos}`;
+  [...find("thumbnails").children].forEach((button, index) =>
+    button.setAttribute("aria-pressed", index + 1 === number));
+}
+
+function showRecord(index) {
+  current = index;
+  ready = false;
+  const record = records[current];
+  find("position").value = current + 1;
+  find("thumbnails").replaceChildren();
+  for (let number = 1; record.photos > 1 && number <= record.photos; number++) {
+    const button = document.createElement("button");
+    const image = document.createElement("img");
+    image.src = photoAddress(record, number);
+    image.alt = `Show photo ${number} of ${record.photos}`;
+    button.append(image);
+    button.onclick = () => showPhoto(number);
+    find("thumbnails").append(button);
+  }
+  showPhoto(1);
+  updateControls();
+  if (records[current + 1]) new Image().src = photoAddress(records[current + 1], 1);
+}
+
+function nextUnlabeled() {
+  for (let step = 1; step <= records.length; step++) {
+    const index = (current + step) % records.length;
+    if (!records[index].label) return index;
+  }
+  return -1;
+}
+
+async function save(label) {
+  if (!ready || saving) return;
+  const record = records[current];
+  const number = current + 1;
+  saving = true;
+  updateControls();
+  try {
+    const answer = await fetch("/label", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ code: record.code, label }),
+    });
+    if (!answer.ok) throw new Error();
+  } catch {
+    saving = false;
+    updateControls();
+    say("Not saved. Check that the labeling program is still running, then try again.", true);
+    return;
+  }
+  const changed = record.label;
+  record.label = label;
+  // A short pause shows the choice and keeps a double click off the next record.
+  updateControls();
+  await new Promise(resolve => setTimeout(resolve, 400));
+  saving = false;
+  say(label ? `Saved record ${number} as ${label}.` : `Removed the label from record ${number}.`);
+  if (records.every(record => record.label)) say(`Saved record ${number} as ${label}. All records are labeled.`);
+  if (label && !changed && current < records.length - 1) showRecord(current + 1);
+  else updateControls();
+}
+
+find("photo").onload = () => { ready = true; updateControls(); };
+find("photo").onerror = () => {
+  ready = false;
+  updateControls();
+  say("This photo did not load. Check that the labeling program is still running, then reload the page.", true);
+};
+find("photo").onclick = event => {
+  const viewer = find("viewer");
+  const across = event.offsetX / event.target.clientWidth;
+  const down = event.offsetY / event.target.clientHeight;
+  if (viewer.classList.toggle("zoomed")) {
+    viewer.scrollLeft = across * viewer.scrollWidth - viewer.clientWidth / 2;
+    viewer.scrollTop = down * viewer.scrollHeight - viewer.clientHeight / 2;
+  }
+};
+labelButtons.forEach(button => button.onclick = () => save(button.dataset.label));
+find("clear").onclick = () => save(null);
+find("previous").onclick = () => showRecord(current - 1);
+find("next").onclick = () => showRecord(current + 1);
+find("unlabeled").onclick = () => showRecord(nextUnlabeled());
+find("position").onchange = event => {
+  const wanted = Math.round(Number(event.target.value));
+  showRecord(Math.min(Math.max(wanted || 1, 1), records.length) - 1);
+  event.target.blur();
+};
+document.onkeydown = event => {
+  if (event.repeat || event.metaKey || event.ctrlKey || event.altKey || event.target.tagName === "INPUT") return;
+  if ("12345".includes(event.key)) save(labelButtons[event.key - 1].dataset.label);
+  if (event.key === "ArrowLeft") find("previous").click();
+  if (event.key === "ArrowRight") find("next").click();
+};
+
+fetch("/records").then(answer => answer.json()).then(list => {
+  records = list;
+  find("total").textContent = records.length;
+  find("position").max = records.length;
+  const first = records.findIndex(record => !record.label);
+  showRecord(first === -1 ? 0 : first);
+  say("Choose a label with the buttons or keys 1 to 5. Click the photo to zoom.");
+}).catch(() => say("The records did not load. Check that the labeling program is still running, then reload the page.", true));
+</script>
+</html>

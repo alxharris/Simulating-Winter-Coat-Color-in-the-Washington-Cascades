@@ -1,0 +1,170 @@
+// Simulates a grid of squares of snowshoe hares and writes one line per square and year.
+//
+// run.py starts this file and supplies these constants:
+//   START_YEAR, END_YEAR     first and last calendar year
+//   HARE_LIMIT               most hares a square can hold
+//   ADULT_SURVIVAL           chance that a matched adult survives a year, 0 to 1
+//   YOUNG_SURVIVAL           the same for young, from weaning
+//   MISMATCH_COST            chance that a white hare dies from one week on bare ground, 0 to 1
+//                            (not percent)
+//   BROWN_MISMATCH_COST      the same for a brown hare on snow. Equal to MISMATCH_COST unless the
+//                            settings give brown hares their own cost
+//   WINTER_WEEKS             weeks in a winter
+//   MOVEMENT_RATE            chance that a young hare settles in a neighboring square, 0 to 1.
+//                            0 when movement is off
+//   SQUARES                  file to read, with one line per square:
+//     row, column              position, counted from the north and from the west
+//     starting_hares           number of hares at the start
+//     starting_copies          brown variant copies at the start, out of 2 x starting_hares
+//     young_weaned_per_female  average young weaned per female per year
+//   SNOW                     file to read, with one line per year from START_YEAR: the winter
+//                            weeks with snow on the ground in each square, in the order of
+//                            SQUARES. Each year's line is the winter that ends in it, so the
+//                            first line, before any winter, is never used.
+//   OUTPUT                   file to write; its columns are named in the first block below
+//
+// Each square is one SLiM subpopulation: p1 is the first line of SQUARES, p2 the second.
+// All squares share one simulation, so each gets its own random draws.
+//
+// Hares are counted once a year in spring, just before the young are born. Between
+// counts, females raise young, some of the young settle in a neighboring square, and
+// then every hare faces a year of deaths, winter included.
+
+initialize() {
+	initializeSLiMModelType("nonWF");
+	initializeSex("A");  // females and males; the Agouti site is not on a sex chromosome
+
+	// The genome is one position: the Agouti site, with no new mutations.
+	initializeMutationType("m1", 0.5, "f", 0.0);  // m1 is the brown variant
+	m1.convertToSubstitution = F;                 // keep counting it if every hare has it
+	initializeGenomicElementType("g1", m1, 1.0);
+	initializeGenomicElement(g1, 0, 0);
+	initializeMutationRate(0.0);
+	initializeRecombinationRate(0.0);
+
+	squares = readCSV(SQUARES);
+	defineConstant("ROW", squares.getValue("row"));
+	defineConstant("COLUMN", squares.getValue("column"));
+	defineConstant("STARTING_HARES", squares.getValue("starting_hares"));
+	defineConstant("STARTING_COPIES", squares.getValue("starting_copies"));
+	defineConstant("YOUNG_WEANED_PER_FEMALE", asFloat(squares.getValue("young_weaned_per_female")));
+	snow = readFile(SNOW);
+	defineConstant("SNOWY_WEEKS", matrix(asFloat(strsplit(paste(snow, sep=","), ",")),
+		nrow=size(snow), byrow=T));  // a row for each year and a column for each square
+	writeFile(OUTPUT, "square,year,hares,brown_hares,variant_copies," +
+		"young_weaned,young_left,young_arrived,young_survivors");
+}
+
+// The first tick is START_YEAR, the starting state before any births or deaths.
+1 early() {
+	// SLiM's first whole-number draw picks the first choice for every seed, so waste one.
+	sample(0:1, 1);
+
+	for (i in seqAlong(STARTING_HARES)) {
+		hares = STARTING_HARES[i];
+		// Half are female. With an odd number, the last hare's sex is drawn at random.
+		males = hares % 2 == 0 ? hares / 2 else (hares + sample(c(-1, 1), 1)) / 2;
+		square = sim.addSubpop(i + 1, hares, sexRatio=males / hares);
+		if (STARTING_COPIES[i] > 0)
+			sample(square.haplosomes, STARTING_COPIES[i]).addNewDrawnMutation(m1, 0);
+
+		// Neighbors are the squares that share an edge, up to four.
+		square.setValue("neighbors", which(abs(ROW - ROW[i]) + abs(COLUMN - COLUMN[i]) == 1) + 1);
+		square.setValue("young_weaned", 0);
+		square.setValue("young_left", 0);
+		square.setValue("young_arrived", 0);
+	}
+}
+
+// Each later year, every female raises a random number of young, and a male from
+// her square is drawn at random for each one. Without a male there are no young.
+2: reproduction(NULL, "F") {
+	young = rpois(1, YOUNG_WEANED_PER_FEMALE[subpop.id - 1]);
+	fathers = subpop.sampleIndividuals(young, replace=T, sex="M");
+	for (father in fathers)
+		subpop.addCrossed(individual, father);
+}
+
+// Once a year, after weaning, each young hare may settle in a neighboring square, with
+// every neighbor equally likely. Adults never move, and without neighbors all young stay.
+2: early() {
+	// Choose every move before making any. Otherwise a young hare that has just
+	// arrived could be picked again and cross two squares in one year.
+	movers = c();
+	destinations = integer(0);
+	for (square in sim.subpopulations) {
+		hares = square.individuals;
+		young = hares[hares.age == 0];
+		square.setValue("young_weaned", size(young));
+
+		neighbors = square.getValue("neighbors");
+		moving = young[runif(size(young)) < MOVEMENT_RATE];
+		if (size(neighbors) > 0 & size(moving) > 0) {
+			movers = c(movers, moving);
+			destinations = c(destinations, sample(neighbors, size(moving), replace=T));
+		}
+	}
+
+	// Sort the movers by destination, so each square takes the next stretch of the list.
+	// Searching the whole list once per square is far slower with hundreds of squares.
+	if (size(movers) > 0)
+		movers = movers[order(destinations)];
+	arrivals = tabulate(destinations, size(ROW));
+	first = 0;
+	for (square in sim.subpopulations) {
+		count = arrivals[square.id];
+		if (count > 0)
+			square.takeMigrants(movers[first:(first + count - 1)]);
+		first = first + count;
+	}
+
+	// Count from where the young are now, not from the choices above.
+	for (square in sim.subpopulations) {
+		hares = square.individuals;
+		young = hares[hares.age == 0];
+		arrived = sum(young.migrant);
+		square.setValue("young_arrived", arrived);
+		square.setValue("young_left", square.getValue("young_weaned") - (size(young) - arrived));
+	}
+}
+
+// Every hare then faces the deaths of the square it is in, so young that moved face
+// the snow of their new square.
+//
+// Only two copies of the variant make a hare brown. Brown hares are mismatched
+// in weeks with snow and pay BROWN_MISMATCH_COST, and all others are mismatched in
+// weeks without it and pay MISMATCH_COST. Adults and young pay the same cost, on top
+// of their usual yearly survival. run.py uses this same rule
+// to set the births, so change both together.
+2: early() {
+	for (square in sim.subpopulations) {
+		hares = square.individuals;
+		snowy_weeks = drop(SNOWY_WEEKS[sim.cycle - 1, square.id - 1]);
+		is_brown = (hares.countOfMutationsOfType(m1) == 2);
+		mismatched_weeks = ifelse(is_brown, snowy_weeks, WINTER_WEEKS - snowy_weeks);
+		yearly_survival = ifelse(hares.age == 0, asFloat(YOUNG_SURVIVAL), asFloat(ADULT_SURVIVAL));
+		weekly_survival = ifelse(is_brown, 1 - BROWN_MISMATCH_COST, 1 - MISMATCH_COST);
+		hares.fitnessScaling = yearly_survival * weekly_survival ^ mismatched_weeks;
+	}
+}
+
+// The last tick must be given here: SLiM stops early if every block is open-ended.
+1:(END_YEAR - START_YEAR + 1) late() {
+	year = START_YEAR + sim.cycle - 1;
+	catn(year);  // if run.py has been killed, printing fails and stops SLiM too
+	for (square in sim.subpopulations) {
+		// Above the limit, hares drawn at random find no room and are lost. Color and age
+		// do not matter, so the limit itself never favors brown or white hares.
+		surplus = square.individualCount - HARE_LIMIT;
+		if (surplus > 0)
+			sim.killIndividuals(square.sampleIndividuals(surplus));
+
+		hares = square.individuals;
+		copies_per_hare = hares.countOfMutationsOfType(m1);
+		young_survivors = (sim.cycle == 1) ? 0 else sum(hares.age == 0);
+		line = paste(c(square.id, year, size(hares), sum(copies_per_hare == 2), sum(copies_per_hare),
+			square.getValue("young_weaned"), square.getValue("young_left"),
+			square.getValue("young_arrived"), young_survivors), sep=",");
+		writeFile(OUTPUT, line, append=T);
+	}
+}

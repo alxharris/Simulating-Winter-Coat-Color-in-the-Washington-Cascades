@@ -1,0 +1,20 @@
+# One made-up square of hares for a few years. Runs in under a second.
+
+name = "one-square"       # label saved in the results table
+run = 1                   # repeat number
+seed = 1                  # the same seed and settings always give the same results
+start_year = 1950
+end_year = 1960
+hares_per_square = 500    # the hare limit: most hares a square can hold
+mismatch_cost = 4         # percent lower survival for each mismatched week (1, 4 or 7)
+minimum_brown_variant_frequency = 0.0124  # no square starts below this; 0 turns it off
+movement = true           # false keeps every hare in the square where it was born
+movement_rate = 10        # percent of young that settle in a neighboring square each year
+
+[[squares]]
+name = "A1"               # a letter for the row and a number for the column
+row = 1                   # counted from the north
+column = 1                # counted from the west
+starting_hares = 100      # number of hares in the first year
+starting_brown_share = 25 # percent of hares that are brown in winter
+snowy_winter_weeks = 8    # weeks with snow on the ground, out of a 16-week winter

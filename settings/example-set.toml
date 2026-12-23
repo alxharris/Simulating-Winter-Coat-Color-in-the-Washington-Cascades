@@ -1,0 +1,57 @@
+# A tiny set of runs: 4 setups x 3 repeats = 12 runs. Finishes in a few seconds.
+# Three squares in a row, from all white in the west to all brown in the east.
+
+repeats = 3               # runs of every setup, each with its own random seed
+seed = 1                  # every run's seed is worked out from this one
+
+# Shared by every setup. A setup can also give its own value for any of these.
+start_year = 1950
+end_year = 2000
+hares_per_square = 200    # the hare limit: most hares a square can hold
+minimum_brown_variant_frequency = 0  # lets A1 start without the brown variant
+movement_rate = 10        # percent of young that settle in a neighboring square each year
+
+[[setups]]
+name = "cost-1-movement-off"
+mismatch_cost = 1         # percent lower survival for each mismatched week
+movement = false
+
+[[setups]]
+name = "cost-1-movement-on"
+mismatch_cost = 1
+movement = true
+
+[[setups]]
+name = "cost-4-movement-off"
+mismatch_cost = 4
+movement = false
+
+[[setups]]
+name = "cost-4-movement-on"
+mismatch_cost = 4
+movement = true
+
+# The same squares are used in every setup.
+[[squares]]
+name = "A1"
+row = 1
+column = 1
+starting_hares = 200
+starting_brown_share = 0
+snowy_winter_weeks = 6    # weeks with snow on the ground, out of a 16-week winter
+
+[[squares]]
+name = "A2"
+row = 1
+column = 2
+starting_hares = 200
+starting_brown_share = 40
+snowy_winter_weeks = 6
+
+[[squares]]
+name = "A3"
+row = 1
+column = 3
+starting_hares = 200
+starting_brown_share = 100
+snowy_winter_weeks = 6

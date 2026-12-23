@@ -1,0 +1,5602 @@
+# The real area from 1950 to today: 3 mismatch costs x movement off and on, 20 repeats.
+# Written by simulation/make_real_area_settings.py; edit that file instead.
+
+repeats = 20
+seed = 16                 # the same in all four real-area files, so runs match up to today
+start_year = 1950
+end_year = 2026
+hares_per_square = 500
+minimum_brown_variant_frequency = 0.0124
+movement_rate = 10
+
+[[setups]]
+name = "cost-1-movement-off"
+mismatch_cost = 1
+movement = false
+
+[[setups]]
+name = "cost-1-movement-on"
+mismatch_cost = 1
+movement = true
+
+[[setups]]
+name = "cost-4-movement-off"
+mismatch_cost = 4
+movement = false
+
+[[setups]]
+name = "cost-4-movement-on"
+mismatch_cost = 4
+movement = true
+
+[[setups]]
+name = "cost-7-movement-off"
+mismatch_cost = 7
+movement = false
+
+[[setups]]
+name = "cost-7-movement-on"
+mismatch_cost = 7
+movement = true
+
+[[squares]]
+name = "A3"
+row = 1
+column = 3
+starting_hares = 500
+starting_brown_share = 86.14606
+snowy_winter_weeks = 3.075
+snow_changes = [[1961, 2.887], [1971, 2.194], [1981, 1.635], [1991, 1.588], [2001, 1.566], [2011, 1.594], [2021, 1.618]]
+
+[[squares]]
+name = "A4"
+row = 1
+column = 4
+starting_hares = 500
+starting_brown_share = 84.25452
+snowy_winter_weeks = 3.94
+snow_changes = [[1961, 3.746], [1971, 2.863], [1981, 2.069], [1991, 2.058], [2001, 2.059], [2011, 2.134], [2021, 2.03]]
+
+[[squares]]
+name = "A5"
+row = 1
+column = 5
+starting_hares = 500
+starting_brown_share = 82.82629
+snowy_winter_weeks = 6.248
+snow_changes = [[1961, 5.674], [1971, 4.927], [1981, 3.476], [1991, 3.597], [2001, 3.612], [2011, 3.76], [2021, 3.15]]
+
+[[squares]]
+name = "A6"
+row = 1
+column = 6
+starting_hares = 500
+starting_brown_share = 79.46507
+snowy_winter_weeks = 10.125
+snow_changes = [[1961, 9.054], [1971, 8.775], [1981, 6.492], [1991, 6.874], [2001, 6.762], [2011, 6.829], [2021, 5.037]]
+
+[[squares]]
+name = "A7"
+row = 1
+column = 7
+starting_hares = 500
+starting_brown_share = 75.06401
+snowy_winter_weeks = 13.376
+snow_changes = [[1961, 12.369], [1971, 12.216], [1981, 10.002], [1991, 10.856], [2001, 10.223], [2011, 10.492], [2021, 8.822]]
+
+[[squares]]
+name = "A8"
+row = 1
+column = 8
+starting_hares = 500
+starting_brown_share = 62.0758
+snowy_winter_weeks = 15.417
+snow_changes = [[1961, 15.016], [1971, 14.783], [1981, 13.858], [1991, 14.497], [2001, 13.936], [2011, 13.884], [2021, 13.855]]
+
+[[squares]]
+name = "A9"
+row = 1
+column = 9
+starting_hares = 500
+starting_brown_share = 51.5499
+snowy_winter_weeks = 15.961
+snow_changes = [[1961, 15.955], [1971, 15.828], [1981, 15.809], [1991, 15.939], [2001, 15.704], [2011, 15.488], [2021, 15.862]]
+
+[[squares]]
+name = "A10"
+row = 1
+column = 10
+starting_hares = 500
+starting_brown_share = 50.17603
+snowy_winter_weeks = 15.997
+snow_changes = [[1961, 15.998], [1971, 15.972], [1981, 15.989], [1991, 15.998], [2001, 15.881], [2011, 15.934], [2021, 15.992]]
+
+[[squares]]
+name = "A11"
+row = 1
+column = 11
+starting_hares = 500
+starting_brown_share = 48.13157
+snowy_winter_weeks = 15.966
+snow_changes = [[1961, 15.966], [1971, 15.964], [1981, 15.966], [1991, 15.966], [2001, 15.937], [2011, 15.963], [2021, 15.966]]
+
+[[squares]]
+name = "A12"
+row = 1
+column = 12
+starting_hares = 500
+starting_brown_share = 44.72534
+snowy_winter_weeks = 15.698
+snow_changes = [[1961, 15.698], [1971, 15.698], [1981, 15.698], [1991, 15.698], [2001, 15.696], [2011, 15.698], [2021, 15.698]]
+
+[[squares]]
+name = "A13"
+row = 1
+column = 13
+starting_hares = 500
+starting_brown_share = 41.17009
+snowy_winter_weeks = 15.86
+snow_changes = [[1961, 15.86], [1971, 15.86], [1981, 15.86], [1991, 15.86], [2001, 15.86], [2011, 15.86], [2021, 15.86]]
+
+[[squares]]
+name = "A14"
+row = 1
+column = 14
+starting_hares = 500
+starting_brown_share = 36.9758
+snowy_winter_weeks = 15.873
+snow_changes = [[1961, 15.873], [1971, 15.873], [1981, 15.873], [1991, 15.873], [2001, 15.873], [2011, 15.873], [2021, 15.873]]
+
+[[squares]]
+name = "A15"
+row = 1
+column = 15
+starting_hares = 500
+starting_brown_share = 29.99986
+snowy_winter_weeks = 15.104
+snow_changes = [[1961, 15.104], [1971, 15.104], [1981, 15.104], [1991, 15.104], [2001, 15.104], [2011, 15.104], [2021, 15.104]]
+
+[[squares]]
+name = "A16"
+row = 1
+column = 16
+starting_hares = 500
+starting_brown_share = 27.18004
+snowy_winter_weeks = 15.502
+snow_changes = [[1961, 15.502], [1971, 15.502], [1981, 15.502], [1991, 15.502], [2001, 15.502], [2011, 15.502], [2021, 15.502]]
+
+[[squares]]
+name = "A17"
+row = 1
+column = 17
+starting_hares = 500
+starting_brown_share = 26.81834
+snowy_winter_weeks = 15.979
+snow_changes = [[1961, 15.979], [1971, 15.979], [1981, 15.979], [1991, 15.979], [2001, 15.979], [2011, 15.979], [2021, 15.979]]
+
+[[squares]]
+name = "A18"
+row = 1
+column = 18
+starting_hares = 500
+starting_brown_share = 20.72644
+snowy_winter_weeks = 16.0
+snow_changes = [[1961, 16.0], [1971, 16.0], [1981, 16.0], [1991, 16.0], [2001, 15.998], [2011, 16.0], [2021, 16.0]]
+
+[[squares]]
+name = "A19"
+row = 1
+column = 19
+starting_hares = 500
+starting_brown_share = 18.56001
+snowy_winter_weeks = 15.999
+snow_changes = [[1961, 16.0], [1971, 16.0], [1981, 16.0], [1991, 16.0], [2001, 15.991], [2011, 16.0], [2021, 16.0]]
+
+[[squares]]
+name = "A20"
+row = 1
+column = 20
+starting_hares = 500
+starting_brown_share = 22.29832
+snowy_winter_weeks = 15.999
+snow_changes = [[1961, 16.0], [1971, 15.998], [1981, 16.0], [1991, 16.0], [2001, 15.994], [2011, 16.0], [2021, 16.0]]
+
+[[squares]]
+name = "A21"
+row = 1
+column = 21
+starting_hares = 500
+starting_brown_share = 21.06799
+snowy_winter_weeks = 15.999
+snow_changes = [[1961, 15.999], [1971, 15.988], [1981, 16.0], [1991, 16.0], [2001, 15.998], [2011, 16.0], [2021, 16.0]]
+
+[[squares]]
+name = "A22"
+row = 1
+column = 22
+starting_hares = 500
+starting_brown_share = 20.49585
+snowy_winter_weeks = 15.999
+snow_changes = [[1961, 15.994], [1971, 15.974], [1981, 16.0], [1991, 16.0], [2001, 15.995], [2011, 16.0], [2021, 16.0]]
+
+[[squares]]
+name = "A23"
+row = 1
+column = 23
+starting_hares = 500
+starting_brown_share = 19.16733
+snowy_winter_weeks = 15.999
+snow_changes = [[1961, 15.986], [1971, 15.958], [1981, 15.999], [1991, 16.0], [2001, 15.984], [2011, 15.999], [2021, 16.0]]
+
+[[squares]]
+name = "A24"
+row = 1
+column = 24
+starting_hares = 500
+starting_brown_share = 16.99937
+snowy_winter_weeks = 15.994
+snow_changes = [[1961, 15.959], [1971, 15.925], [1981, 15.99], [1991, 15.994], [2001, 15.911], [2011, 15.985], [2021, 15.993]]
+
+[[squares]]
+name = "A25"
+row = 1
+column = 25
+starting_hares = 500
+starting_brown_share = 10.25877
+snowy_winter_weeks = 15.757
+snow_changes = [[1961, 15.712], [1971, 15.581], [1981, 15.75], [1991, 15.751], [2001, 15.57], [2011, 15.705], [2021, 15.714]]
+
+[[squares]]
+name = "A26"
+row = 1
+column = 26
+starting_hares = 500
+starting_brown_share = 7.06129
+snowy_winter_weeks = 15.462
+snow_changes = [[1961, 15.433], [1971, 15.031], [1981, 15.443], [1991, 15.418], [2001, 15.15], [2011, 15.313], [2021, 15.23]]
+
+[[squares]]
+name = "A27"
+row = 1
+column = 27
+starting_hares = 500
+starting_brown_share = 6.90768
+snowy_winter_weeks = 15.096
+snow_changes = [[1961, 15.083], [1971, 14.622], [1981, 15.04], [1991, 15.009], [2001, 14.751], [2011, 14.888], [2021, 14.597]]
+
+[[squares]]
+name = "A28"
+row = 1
+column = 28
+starting_hares = 500
+starting_brown_share = 9.74367
+snowy_winter_weeks = 15.469
+snow_changes = [[1961, 15.463], [1971, 15.091], [1981, 15.38], [1991, 15.371], [2001, 15.095], [2011, 15.193], [2021, 14.744]]
+
+[[squares]]
+name = "A29"
+row = 1
+column = 29
+starting_hares = 500
+starting_brown_share = 11.28079
+snowy_winter_weeks = 15.877
+snow_changes = [[1961, 15.873], [1971, 15.606], [1981, 15.758], [1991, 15.755], [2001, 15.453], [2011, 15.516], [2021, 14.991]]
+
+[[squares]]
+name = "A30"
+row = 1
+column = 30
+starting_hares = 500
+starting_brown_share = 11.90429
+snowy_winter_weeks = 15.926
+snow_changes = [[1961, 15.91], [1971, 15.657], [1981, 15.738], [1991, 15.748], [2001, 15.497], [2011, 15.486], [2021, 15.088]]
+
+[[squares]]
+name = "B3"
+row = 2
+column = 3
+starting_hares = 500
+starting_brown_share = 88.97665
+snowy_winter_weeks = 2.623
+snow_changes = [[1961, 2.308], [1971, 1.742], [1981, 1.333], [1991, 1.348], [2001, 1.302], [2011, 1.302], [2021, 1.356]]
+
+[[squares]]
+name = "B4"
+row = 2
+column = 4
+starting_hares = 500
+starting_brown_share = 86.41001
+snowy_winter_weeks = 3.581
+snow_changes = [[1961, 3.206], [1971, 2.424], [1981, 1.798], [1991, 1.831], [2001, 1.837], [2011, 1.869], [2021, 1.832]]
+
+[[squares]]
+name = "B5"
+row = 2
+column = 5
+starting_hares = 500
+starting_brown_share = 86.71038
+snowy_winter_weeks = 5.501
+snow_changes = [[1961, 4.937], [1971, 4.143], [1981, 3.004], [1991, 3.092], [2001, 3.163], [2011, 3.251], [2021, 2.694]]
+
+[[squares]]
+name = "B6"
+row = 2
+column = 6
+starting_hares = 500
+starting_brown_share = 81.49905
+snowy_winter_weeks = 10.068
+snow_changes = [[1961, 8.926], [1971, 8.671], [1981, 6.675], [1991, 6.957], [2001, 6.969], [2011, 6.985], [2021, 5.257]]
+
+[[squares]]
+name = "B7"
+row = 2
+column = 7
+starting_hares = 500
+starting_brown_share = 76.98489
+snowy_winter_weeks = 13.989
+snow_changes = [[1961, 13.002], [1971, 12.843], [1981, 11.183], [1991, 11.908], [2001, 11.475], [2011, 11.531], [2021, 10.495]]
+
+[[squares]]
+name = "B8"
+row = 2
+column = 8
+starting_hares = 500
+starting_brown_share = 64.69484
+snowy_winter_weeks = 15.71
+snow_changes = [[1961, 15.442], [1971, 15.228], [1981, 14.77], [1991, 15.211], [2001, 14.843], [2011, 14.58], [2021, 14.858]]
+
+[[squares]]
+name = "B9"
+row = 2
+column = 9
+starting_hares = 500
+starting_brown_share = 61.39093
+snowy_winter_weeks = 15.989
+snow_changes = [[1961, 15.994], [1971, 15.95], [1981, 15.993], [1991, 16.0], [2001, 15.843], [2011, 15.737], [2021, 15.978]]
+
+[[squares]]
+name = "B10"
+row = 2
+column = 10
+starting_hares = 500
+starting_brown_share = 56.94363
+snowy_winter_weeks = 15.915
+snow_changes = [[1961, 15.915], [1971, 15.904], [1981, 15.915], [1991, 15.915], [2001, 15.841], [2011, 15.893], [2021, 15.914]]
+
+[[squares]]
+name = "B11"
+row = 2
+column = 11
+starting_hares = 500
+starting_brown_share = 51.43993
+snowy_winter_weeks = 15.887
+snow_changes = [[1961, 15.887], [1971, 15.887], [1981, 15.887], [1991, 15.887], [2001, 15.881], [2011, 15.887], [2021, 15.887]]
+
+[[squares]]
+name = "B12"
+row = 2
+column = 12
+starting_hares = 500
+starting_brown_share = 48.05994
+snowy_winter_weeks = 15.975
+snow_changes = [[1961, 15.975], [1971, 15.975], [1981, 15.975], [1991, 15.975], [2001, 15.975], [2011, 15.975], [2021, 15.975]]
+
+[[squares]]
+name = "B13"
+row = 2
+column = 13
+starting_hares = 500
+starting_brown_share = 43.83107
+snowy_winter_weeks = 15.994
+snow_changes = [[1961, 15.994], [1971, 15.994], [1981, 15.994], [1991, 15.994], [2001, 15.994], [2011, 15.994], [2021, 15.994]]
+
+[[squares]]
+name = "B14"
+row = 2
+column = 14
+starting_hares = 500
+starting_brown_share = 37.9235
+snowy_winter_weeks = 15.764
+snow_changes = [[1961, 15.764], [1971, 15.764], [1981, 15.764], [1991, 15.764], [2001, 15.764], [2011, 15.764], [2021, 15.764]]
+
+[[squares]]
+name = "B15"
+row = 2
+column = 15
+starting_hares = 500
+starting_brown_share = 32.41367
+snowy_winter_weeks = 14.801
+snow_changes = [[1961, 14.801], [1971, 14.801], [1981, 14.801], [1991, 14.801], [2001, 14.801], [2011, 14.801], [2021, 14.801]]
+
+[[squares]]
+name = "B16"
+row = 2
+column = 16
+starting_hares = 500
+starting_brown_share = 26.48858
+snowy_winter_weeks = 15.176
+snow_changes = [[1961, 15.176], [1971, 15.176], [1981, 15.176], [1991, 15.176], [2001, 15.176], [2011, 15.176], [2021, 15.176]]
+
+[[squares]]
+name = "B17"
+row = 2
+column = 17
+starting_hares = 500
+starting_brown_share = 26.46997
+snowy_winter_weeks = 15.95
+snow_changes = [[1961, 15.951], [1971, 15.951], [1981, 15.951], [1991, 15.951], [2001, 15.951], [2011, 15.951], [2021, 15.951]]
+
+[[squares]]
+name = "B18"
+row = 2
+column = 18
+starting_hares = 500
+starting_brown_share = 23.84826
+snowy_winter_weeks = 16.0
+snow_changes = [[1961, 16.0], [1971, 16.0], [1981, 16.0], [1991, 16.0], [2001, 16.0], [2011, 16.0], [2021, 16.0]]
+
+[[squares]]
+name = "B19"
+row = 2
+column = 19
+starting_hares = 500
+starting_brown_share = 24.68029
+snowy_winter_weeks = 16.0
+snow_changes = [[1961, 16.0], [1971, 16.0], [1981, 16.0], [1991, 16.0], [2001, 16.0], [2011, 16.0], [2021, 16.0]]
+
+[[squares]]
+name = "B20"
+row = 2
+column = 20
+starting_hares = 500
+starting_brown_share = 21.34448
+snowy_winter_weeks = 16.0
+snow_changes = [[1961, 16.0], [1971, 15.997], [1981, 16.0], [1991, 16.0], [2001, 16.0], [2011, 16.0], [2021, 16.0]]
+
+[[squares]]
+name = "B21"
+row = 2
+column = 21
+starting_hares = 500
+starting_brown_share = 21.59718
+snowy_winter_weeks = 16.0
+snow_changes = [[1961, 15.995], [1971, 15.981], [1981, 16.0], [1991, 16.0], [2001, 15.999], [2011, 16.0], [2021, 16.0]]
+
+[[squares]]
+name = "B22"
+row = 2
+column = 22
+starting_hares = 500
+starting_brown_share = 18.72855
+snowy_winter_weeks = 16.0
+snow_changes = [[1961, 15.983], [1971, 15.966], [1981, 16.0], [1991, 16.0], [2001, 15.993], [2011, 16.0], [2021, 16.0]]
+
+[[squares]]
+name = "B23"
+row = 2
+column = 23
+starting_hares = 500
+starting_brown_share = 15.38384
+snowy_winter_weeks = 15.999
+snow_changes = [[1961, 15.974], [1971, 15.95], [1981, 15.999], [1991, 16.0], [2001, 15.979], [2011, 15.999], [2021, 16.0]]
+
+[[squares]]
+name = "B24"
+row = 2
+column = 24
+starting_hares = 500
+starting_brown_share = 13.93829
+snowy_winter_weeks = 15.992
+snow_changes = [[1961, 15.951], [1971, 15.907], [1981, 15.985], [1991, 15.992], [2001, 15.898], [2011, 15.979], [2021, 15.989]]
+
+[[squares]]
+name = "B25"
+row = 2
+column = 25
+starting_hares = 500
+starting_brown_share = 9.08593
+snowy_winter_weeks = 15.719
+snow_changes = [[1961, 15.671], [1971, 15.494], [1981, 15.706], [1991, 15.714], [2001, 15.499], [2011, 15.653], [2021, 15.641]]
+
+[[squares]]
+name = "B26"
+row = 2
+column = 26
+starting_hares = 500
+starting_brown_share = 7.04443
+snowy_winter_weeks = 15.415
+snow_changes = [[1961, 15.381], [1971, 14.924], [1981, 15.357], [1991, 15.363], [2001, 15.053], [2011, 15.238], [2021, 15.022]]
+
+[[squares]]
+name = "B27"
+row = 2
+column = 27
+starting_hares = 500
+starting_brown_share = 7.45039
+snowy_winter_weeks = 15.69
+snow_changes = [[1961, 15.662], [1971, 15.05], [1981, 15.518], [1991, 15.552], [2001, 15.235], [2011, 15.396], [2021, 14.777]]
+
+[[squares]]
+name = "B28"
+row = 2
+column = 28
+starting_hares = 500
+starting_brown_share = 9.76318
+snowy_winter_weeks = 15.831
+snow_changes = [[1961, 15.792], [1971, 15.24], [1981, 15.546], [1991, 15.643], [2001, 15.305], [2011, 15.363], [2021, 14.497]]
+
+[[squares]]
+name = "B29"
+row = 2
+column = 29
+starting_hares = 500
+starting_brown_share = 11.32287
+snowy_winter_weeks = 15.862
+snow_changes = [[1961, 15.82], [1971, 15.43], [1981, 15.573], [1991, 15.676], [2001, 15.319], [2011, 15.317], [2021, 14.564]]
+
+[[squares]]
+name = "B30"
+row = 2
+column = 30
+starting_hares = 500
+starting_brown_share = 12.50063
+snowy_winter_weeks = 15.901
+snow_changes = [[1961, 15.876], [1971, 15.567], [1981, 15.704], [1991, 15.754], [2001, 15.466], [2011, 15.422], [2021, 14.993]]
+
+[[squares]]
+name = "C3"
+row = 3
+column = 3
+starting_hares = 500
+starting_brown_share = 90.91988
+snowy_winter_weeks = 2.441
+snow_changes = [[1961, 2.064], [1971, 1.542], [1981, 1.21], [1991, 1.256], [2001, 1.202], [2011, 1.167], [2021, 1.305]]
+
+[[squares]]
+name = "C4"
+row = 3
+column = 4
+starting_hares = 500
+starting_brown_share = 87.97493
+snowy_winter_weeks = 3.233
+snow_changes = [[1961, 2.779], [1971, 2.057], [1981, 1.564], [1991, 1.615], [2001, 1.631], [2011, 1.615], [2021, 1.69]]
+
+[[squares]]
+name = "C5"
+row = 3
+column = 5
+starting_hares = 500
+starting_brown_share = 88.58393
+snowy_winter_weeks = 5.278
+snow_changes = [[1961, 4.634], [1971, 3.902], [1981, 2.904], [1991, 2.972], [2001, 3.088], [2011, 3.122], [2021, 2.625]]
+
+[[squares]]
+name = "C6"
+row = 3
+column = 6
+starting_hares = 500
+starting_brown_share = 82.4109
+snowy_winter_weeks = 10.218
+snow_changes = [[1961, 9.095], [1971, 8.837], [1981, 7.091], [1991, 7.268], [2001, 7.325], [2011, 7.391], [2021, 6.476]]
+
+[[squares]]
+name = "C7"
+row = 3
+column = 7
+starting_hares = 500
+starting_brown_share = 80.74719
+snowy_winter_weeks = 14.332
+snow_changes = [[1961, 13.525], [1971, 13.325], [1981, 12.111], [1991, 12.602], [2001, 12.342], [2011, 12.246], [2021, 11.948]]
+
+[[squares]]
+name = "C8"
+row = 3
+column = 8
+starting_hares = 500
+starting_brown_share = 67.45131
+snowy_winter_weeks = 15.834
+snow_changes = [[1961, 15.755], [1971, 15.441], [1981, 15.286], [1991, 15.618], [2001, 15.383], [2011, 14.925], [2021, 15.489]]
+
+[[squares]]
+name = "C9"
+row = 3
+column = 9
+starting_hares = 500
+starting_brown_share = 57.85346
+snowy_winter_weeks = 15.986
+snow_changes = [[1961, 15.992], [1971, 15.929], [1981, 15.973], [1991, 15.998], [2001, 15.848], [2011, 15.796], [2021, 15.967]]
+
+[[squares]]
+name = "C10"
+row = 3
+column = 10
+starting_hares = 500
+starting_brown_share = 61.05825
+snowy_winter_weeks = 15.701
+snow_changes = [[1961, 15.702], [1971, 15.691], [1981, 15.701], [1991, 15.702], [2001, 15.631], [2011, 15.686], [2021, 15.7]]
+
+[[squares]]
+name = "C11"
+row = 3
+column = 11
+starting_hares = 500
+starting_brown_share = 57.91792
+snowy_winter_weeks = 15.528
+snow_changes = [[1961, 15.528], [1971, 15.528], [1981, 15.528], [1991, 15.528], [2001, 15.513], [2011, 15.528], [2021, 15.528]]
+
+[[squares]]
+name = "C12"
+row = 3
+column = 12
+starting_hares = 500
+starting_brown_share = 50.26488
+snowy_winter_weeks = 15.907
+snow_changes = [[1961, 15.907], [1971, 15.907], [1981, 15.907], [1991, 15.907], [2001, 15.903], [2011, 15.907], [2021, 15.907]]
+
+[[squares]]
+name = "C13"
+row = 3
+column = 13
+starting_hares = 500
+starting_brown_share = 44.01079
+snowy_winter_weeks = 15.986
+snow_changes = [[1961, 15.986], [1971, 15.986], [1981, 15.986], [1991, 15.986], [2001, 15.985], [2011, 15.986], [2021, 15.986]]
+
+[[squares]]
+name = "C14"
+row = 3
+column = 14
+starting_hares = 500
+starting_brown_share = 40.28841
+snowy_winter_weeks = 15.681
+snow_changes = [[1961, 15.681], [1971, 15.681], [1981, 15.681], [1991, 15.681], [2001, 15.68], [2011, 15.681], [2021, 15.681]]
+
+[[squares]]
+name = "C15"
+row = 3
+column = 15
+starting_hares = 500
+starting_brown_share = 33.23724
+snowy_winter_weeks = 15.099
+snow_changes = [[1961, 15.099], [1971, 15.099], [1981, 15.099], [1991, 15.099], [2001, 15.099], [2011, 15.099], [2021, 15.099]]
+
+[[squares]]
+name = "C16"
+row = 3
+column = 16
+starting_hares = 500
+starting_brown_share = 28.67564
+snowy_winter_weeks = 15.441
+snow_changes = [[1961, 15.441], [1971, 15.441], [1981, 15.441], [1991, 15.441], [2001, 15.441], [2011, 15.441], [2021, 15.441]]
+
+[[squares]]
+name = "C17"
+row = 3
+column = 17
+starting_hares = 500
+starting_brown_share = 25.01893
+snowy_winter_weeks = 15.96
+snow_changes = [[1961, 15.96], [1971, 15.96], [1981, 15.96], [1991, 15.96], [2001, 15.96], [2011, 15.96], [2021, 15.96]]
+
+[[squares]]
+name = "C18"
+row = 3
+column = 18
+starting_hares = 500
+starting_brown_share = 27.24527
+snowy_winter_weeks = 16.0
+snow_changes = [[1961, 16.0], [1971, 16.0], [1981, 16.0], [1991, 16.0], [2001, 16.0], [2011, 16.0], [2021, 16.0]]
+
+[[squares]]
+name = "C19"
+row = 3
+column = 19
+starting_hares = 500
+starting_brown_share = 23.75943
+snowy_winter_weeks = 16.0
+snow_changes = [[1961, 16.0], [1971, 15.999], [1981, 16.0], [1991, 16.0], [2001, 16.0], [2011, 16.0], [2021, 16.0]]
+
+[[squares]]
+name = "C20"
+row = 3
+column = 20
+starting_hares = 500
+starting_brown_share = 19.2657
+snowy_winter_weeks = 16.0
+snow_changes = [[1961, 15.999], [1971, 15.993], [1981, 16.0], [1991, 16.0], [2001, 15.999], [2011, 16.0], [2021, 16.0]]
+
+[[squares]]
+name = "C21"
+row = 3
+column = 21
+starting_hares = 500
+starting_brown_share = 19.78707
+snowy_winter_weeks = 16.0
+snow_changes = [[1961, 15.989], [1971, 15.975], [1981, 16.0], [1991, 16.0], [2001, 15.993], [2011, 16.0], [2021, 16.0]]
+
+[[squares]]
+name = "C22"
+row = 3
+column = 22
+starting_hares = 500
+starting_brown_share = 12.03255
+snowy_winter_weeks = 16.0
+snow_changes = [[1961, 15.977], [1971, 15.959], [1981, 16.0], [1991, 16.0], [2001, 15.988], [2011, 16.0], [2021, 16.0]]
+
+[[squares]]
+name = "C23"
+row = 3
+column = 23
+starting_hares = 500
+starting_brown_share = 16.08647
+snowy_winter_weeks = 16.0
+snow_changes = [[1961, 15.97], [1971, 15.942], [1981, 15.998], [1991, 16.0], [2001, 15.973], [2011, 15.998], [2021, 16.0]]
+
+[[squares]]
+name = "C24"
+row = 3
+column = 24
+starting_hares = 500
+starting_brown_share = 15.72769
+snowy_winter_weeks = 15.999
+snow_changes = [[1961, 15.955], [1971, 15.888], [1981, 15.989], [1991, 15.999], [2001, 15.893], [2011, 15.981], [2021, 15.989]]
+
+[[squares]]
+name = "C25"
+row = 3
+column = 25
+starting_hares = 500
+starting_brown_share = 10.27192
+snowy_winter_weeks = 15.948
+snow_changes = [[1961, 15.894], [1971, 15.667], [1981, 15.91], [1991, 15.938], [2001, 15.696], [2011, 15.861], [2021, 15.796]]
+
+[[squares]]
+name = "C26"
+row = 3
+column = 26
+starting_hares = 500
+starting_brown_share = 7.16179
+snowy_winter_weeks = 15.778
+snow_changes = [[1961, 15.732], [1971, 15.202], [1981, 15.649], [1991, 15.714], [2001, 15.358], [2011, 15.558], [2021, 15.225]]
+
+[[squares]]
+name = "C27"
+row = 3
+column = 27
+starting_hares = 500
+starting_brown_share = 7.32953
+snowy_winter_weeks = 15.847
+snow_changes = [[1961, 15.773], [1971, 15.116], [1981, 15.592], [1991, 15.713], [2001, 15.328], [2011, 15.524], [2021, 14.932]]
+
+[[squares]]
+name = "C28"
+row = 3
+column = 28
+starting_hares = 500
+starting_brown_share = 7.7338
+snowy_winter_weeks = 15.87
+snow_changes = [[1961, 15.731], [1971, 15.114], [1981, 15.408], [1991, 15.634], [2001, 15.216], [2011, 15.268], [2021, 14.449]]
+
+[[squares]]
+name = "C29"
+row = 3
+column = 29
+starting_hares = 500
+starting_brown_share = 11.58799
+snowy_winter_weeks = 15.871
+snow_changes = [[1961, 15.711], [1971, 15.208], [1981, 15.312], [1991, 15.559], [2001, 15.146], [2011, 15.079], [2021, 14.273]]
+
+[[squares]]
+name = "C30"
+row = 3
+column = 30
+starting_hares = 500
+starting_brown_share = 12.71926
+snowy_winter_weeks = 15.897
+snow_changes = [[1961, 15.814], [1971, 15.433], [1981, 15.582], [1991, 15.715], [2001, 15.401], [2011, 15.292], [2021, 14.761]]
+
+[[squares]]
+name = "D1"
+row = 4
+column = 1
+starting_hares = 500
+starting_brown_share = 96.48681
+snowy_winter_weeks = 0.699
+snow_changes = [[1961, 0.663], [1971, 0.514], [1981, 0.472], [1991, 0.449], [2001, 0.382], [2011, 0.338], [2021, 0.606]]
+
+[[squares]]
+name = "D5"
+row = 4
+column = 5
+starting_hares = 500
+starting_brown_share = 89.04641
+snowy_winter_weeks = 4.984
+snow_changes = [[1961, 4.387], [1971, 3.646], [1981, 2.791], [1991, 2.819], [2001, 2.978], [2011, 3.027], [2021, 2.883]]
+
+[[squares]]
+name = "D6"
+row = 4
+column = 6
+starting_hares = 500
+starting_brown_share = 86.47059
+snowy_winter_weeks = 10.025
+snow_changes = [[1961, 8.902], [1971, 8.69], [1981, 7.079], [1991, 7.178], [2001, 7.31], [2011, 7.353], [2021, 7.117]]
+
+[[squares]]
+name = "D7"
+row = 4
+column = 7
+starting_hares = 500
+starting_brown_share = 83.13348
+snowy_winter_weeks = 14.3
+snow_changes = [[1961, 13.425], [1971, 13.246], [1981, 12.079], [1991, 12.452], [2001, 12.201], [2011, 12.264], [2021, 12.457]]
+
+[[squares]]
+name = "D8"
+row = 4
+column = 8
+starting_hares = 500
+starting_brown_share = 66.19961
+snowy_winter_weeks = 15.78
+snow_changes = [[1961, 15.549], [1971, 15.271], [1981, 15.04], [1991, 15.294], [2001, 14.987], [2011, 14.716], [2021, 15.349]]
+
+[[squares]]
+name = "D9"
+row = 4
+column = 9
+starting_hares = 500
+starting_brown_share = 64.70613
+snowy_winter_weeks = 15.944
+snow_changes = [[1961, 15.943], [1971, 15.803], [1981, 15.851], [1991, 15.942], [2001, 15.75], [2011, 15.482], [2021, 15.849]]
+
+[[squares]]
+name = "D10"
+row = 4
+column = 10
+starting_hares = 500
+starting_brown_share = 68.56756
+snowy_winter_weeks = 15.506
+snow_changes = [[1961, 15.507], [1971, 15.47], [1981, 15.496], [1991, 15.508], [2001, 15.376], [2011, 15.41], [2021, 15.494]]
+
+[[squares]]
+name = "D11"
+row = 4
+column = 11
+starting_hares = 500
+starting_brown_share = 57.37284
+snowy_winter_weeks = 15.186
+snow_changes = [[1961, 15.186], [1971, 15.18], [1981, 15.187], [1991, 15.187], [2001, 15.118], [2011, 15.168], [2021, 15.185]]
+
+[[squares]]
+name = "D12"
+row = 4
+column = 12
+starting_hares = 500
+starting_brown_share = 52.46515
+snowy_winter_weeks = 15.867
+snow_changes = [[1961, 15.867], [1971, 15.866], [1981, 15.867], [1991, 15.867], [2001, 15.834], [2011, 15.866], [2021, 15.867]]
+
+[[squares]]
+name = "D13"
+row = 4
+column = 13
+starting_hares = 500
+starting_brown_share = 48.06245
+snowy_winter_weeks = 15.97
+snow_changes = [[1961, 15.97], [1971, 15.97], [1981, 15.97], [1991, 15.97], [2001, 15.957], [2011, 15.97], [2021, 15.97]]
+
+[[squares]]
+name = "D14"
+row = 4
+column = 14
+starting_hares = 500
+starting_brown_share = 40.86083
+snowy_winter_weeks = 15.906
+snow_changes = [[1961, 15.906], [1971, 15.906], [1981, 15.906], [1991, 15.906], [2001, 15.903], [2011, 15.906], [2021, 15.906]]
+
+[[squares]]
+name = "D15"
+row = 4
+column = 15
+starting_hares = 500
+starting_brown_share = 35.02705
+snowy_winter_weeks = 15.744
+snow_changes = [[1961, 15.744], [1971, 15.744], [1981, 15.744], [1991, 15.744], [2001, 15.744], [2011, 15.744], [2021, 15.744]]
+
+[[squares]]
+name = "D16"
+row = 4
+column = 16
+starting_hares = 500
+starting_brown_share = 28.02821
+snowy_winter_weeks = 15.947
+snow_changes = [[1961, 15.947], [1971, 15.947], [1981, 15.947], [1991, 15.947], [2001, 15.947], [2011, 15.947], [2021, 15.947]]
+
+[[squares]]
+name = "D17"
+row = 4
+column = 17
+starting_hares = 500
+starting_brown_share = 26.9536
+snowy_winter_weeks = 15.999
+snow_changes = [[1961, 15.999], [1971, 15.999], [1981, 15.999], [1991, 15.999], [2001, 15.999], [2011, 15.999], [2021, 15.999]]
+
+[[squares]]
+name = "D18"
+row = 4
+column = 18
+starting_hares = 500
+starting_brown_share = 24.61349
+snowy_winter_weeks = 16.0
+snow_changes = [[1961, 16.0], [1971, 16.0], [1981, 16.0], [1991, 16.0], [2001, 16.0], [2011, 16.0], [2021, 16.0]]
+
+[[squares]]
+name = "D19"
+row = 4
+column = 19
+starting_hares = 500
+starting_brown_share = 15.74863
+snowy_winter_weeks = 16.0
+snow_changes = [[1961, 16.0], [1971, 15.996], [1981, 16.0], [1991, 16.0], [2001, 16.0], [2011, 16.0], [2021, 16.0]]
+
+[[squares]]
+name = "D20"
+row = 4
+column = 20
+starting_hares = 500
+starting_brown_share = 18.60086
+snowy_winter_weeks = 16.0
+snow_changes = [[1961, 15.996], [1971, 15.979], [1981, 16.0], [1991, 16.0], [2001, 15.995], [2011, 16.0], [2021, 16.0]]
+
+[[squares]]
+name = "D21"
+row = 4
+column = 21
+starting_hares = 500
+starting_brown_share = 13.12288
+snowy_winter_weeks = 16.0
+snow_changes = [[1961, 15.98], [1971, 15.962], [1981, 16.0], [1991, 16.0], [2001, 15.966], [2011, 15.999], [2021, 16.0]]
+
+[[squares]]
+name = "D22"
+row = 4
+column = 22
+starting_hares = 500
+starting_brown_share = 10.00775
+snowy_winter_weeks = 16.0
+snow_changes = [[1961, 15.969], [1971, 15.948], [1981, 16.0], [1991, 16.0], [2001, 15.958], [2011, 15.998], [2021, 16.0]]
+
+[[squares]]
+name = "D23"
+row = 4
+column = 23
+starting_hares = 500
+starting_brown_share = 16.20909
+snowy_winter_weeks = 16.0
+snow_changes = [[1961, 15.964], [1971, 15.926], [1981, 15.996], [1991, 16.0], [2001, 15.945], [2011, 15.993], [2021, 15.999]]
+
+[[squares]]
+name = "D24"
+row = 4
+column = 24
+starting_hares = 500
+starting_brown_share = 14.42456
+snowy_winter_weeks = 15.988
+snow_changes = [[1961, 15.938], [1971, 15.839], [1981, 15.974], [1991, 15.988], [2001, 15.849], [2011, 15.958], [2021, 15.965]]
+
+[[squares]]
+name = "D25"
+row = 4
+column = 25
+starting_hares = 500
+starting_brown_share = 9.24928
+snowy_winter_weeks = 15.929
+snow_changes = [[1961, 15.872], [1971, 15.565], [1981, 15.851], [1991, 15.908], [2001, 15.622], [2011, 15.803], [2021, 15.616]]
+
+[[squares]]
+name = "D26"
+row = 4
+column = 26
+starting_hares = 500
+starting_brown_share = 8.44048
+snowy_winter_weeks = 15.879
+snow_changes = [[1961, 15.815], [1971, 15.202], [1981, 15.643], [1991, 15.795], [2001, 15.386], [2011, 15.599], [2021, 15.077]]
+
+[[squares]]
+name = "D27"
+row = 4
+column = 27
+starting_hares = 500
+starting_brown_share = 7.00109
+snowy_winter_weeks = 15.899
+snow_changes = [[1961, 15.776], [1971, 15.084], [1981, 15.544], [1991, 15.761], [2001, 15.311], [2011, 15.538], [2021, 15.073]]
+
+[[squares]]
+name = "D28"
+row = 4
+column = 28
+starting_hares = 500
+starting_brown_share = 8.01908
+snowy_winter_weeks = 15.895
+snow_changes = [[1961, 15.683], [1971, 15.033], [1981, 15.329], [1991, 15.628], [2001, 15.166], [2011, 15.306], [2021, 14.681]]
+
+[[squares]]
+name = "D29"
+row = 4
+column = 29
+starting_hares = 500
+starting_brown_share = 9.84587
+snowy_winter_weeks = 15.886
+snow_changes = [[1961, 15.602], [1971, 15.034], [1981, 15.12], [1991, 15.464], [2001, 15.06], [2011, 15.046], [2021, 14.257]]
+
+[[squares]]
+name = "D30"
+row = 4
+column = 30
+starting_hares = 500
+starting_brown_share = 11.54815
+snowy_winter_weeks = 15.914
+snow_changes = [[1961, 15.674], [1971, 15.267], [1981, 15.343], [1991, 15.603], [2001, 15.314], [2011, 15.113], [2021, 14.554]]
+
+[[squares]]
+name = "E1"
+row = 5
+column = 1
+starting_hares = 500
+starting_brown_share = 96.59284
+snowy_winter_weeks = 0.635
+snow_changes = [[1961, 0.599], [1971, 0.482], [1981, 0.455], [1991, 0.393], [2001, 0.341], [2011, 0.31], [2021, 0.602]]
+
+[[squares]]
+name = "E5"
+row = 5
+column = 5
+starting_hares = 500
+starting_brown_share = 91.30197
+snowy_winter_weeks = 5.32
+snow_changes = [[1961, 4.772], [1971, 4.113], [1981, 3.216], [1991, 3.17], [2001, 3.354], [2011, 3.432], [2021, 3.38]]
+
+[[squares]]
+name = "E6"
+row = 5
+column = 6
+starting_hares = 500
+starting_brown_share = 90.10817
+snowy_winter_weeks = 8.729
+snow_changes = [[1961, 7.768], [1971, 7.424], [1981, 5.983], [1991, 6.028], [2001, 6.166], [2011, 6.249], [2021, 6.132]]
+
+[[squares]]
+name = "E7"
+row = 5
+column = 7
+starting_hares = 500
+starting_brown_share = 79.91937
+snowy_winter_weeks = 13.274
+snow_changes = [[1961, 12.116], [1971, 12.035], [1981, 10.527], [1991, 10.88], [2001, 10.676], [2011, 10.75], [2021, 10.725]]
+
+[[squares]]
+name = "E8"
+row = 5
+column = 8
+starting_hares = 500
+starting_brown_share = 78.79046
+snowy_winter_weeks = 15.631
+snow_changes = [[1961, 15.172], [1971, 14.785], [1981, 14.306], [1991, 14.702], [2001, 14.322], [2011, 14.155], [2021, 14.682]]
+
+[[squares]]
+name = "E9"
+row = 5
+column = 9
+starting_hares = 500
+starting_brown_share = 71.8284
+snowy_winter_weeks = 15.796
+snow_changes = [[1961, 15.741], [1971, 15.418], [1981, 15.42], [1991, 15.655], [2001, 15.37], [2011, 14.936], [2021, 15.515]]
+
+[[squares]]
+name = "E10"
+row = 5
+column = 10
+starting_hares = 500
+starting_brown_share = 73.05455
+snowy_winter_weeks = 15.387
+snow_changes = [[1961, 15.388], [1971, 15.268], [1981, 15.324], [1991, 15.389], [2001, 15.191], [2011, 15.005], [2021, 15.331]]
+
+[[squares]]
+name = "E11"
+row = 5
+column = 11
+starting_hares = 500
+starting_brown_share = 57.28367
+snowy_winter_weeks = 15.8
+snow_changes = [[1961, 15.801], [1971, 15.765], [1981, 15.799], [1991, 15.807], [2001, 15.641], [2011, 15.681], [2021, 15.79]]
+
+[[squares]]
+name = "E12"
+row = 5
+column = 12
+starting_hares = 500
+starting_brown_share = 56.26897
+snowy_winter_weeks = 15.998
+snow_changes = [[1961, 15.999], [1971, 15.989], [1981, 15.998], [1991, 15.999], [2001, 15.868], [2011, 15.986], [2021, 15.996]]
+
+[[squares]]
+name = "E13"
+row = 5
+column = 13
+starting_hares = 500
+starting_brown_share = 47.94913
+snowy_winter_weeks = 15.998
+snow_changes = [[1961, 15.998], [1971, 15.997], [1981, 15.998], [1991, 15.998], [2001, 15.929], [2011, 15.997], [2021, 15.997]]
+
+[[squares]]
+name = "E14"
+row = 5
+column = 14
+starting_hares = 500
+starting_brown_share = 41.68969
+snowy_winter_weeks = 15.997
+snow_changes = [[1961, 15.997], [1971, 15.997], [1981, 15.997], [1991, 15.997], [2001, 15.987], [2011, 15.997], [2021, 15.997]]
+
+[[squares]]
+name = "E15"
+row = 5
+column = 15
+starting_hares = 500
+starting_brown_share = 38.46749
+snowy_winter_weeks = 15.995
+snow_changes = [[1961, 15.995], [1971, 15.995], [1981, 15.995], [1991, 15.995], [2001, 15.995], [2011, 15.995], [2021, 15.995]]
+
+[[squares]]
+name = "E16"
+row = 5
+column = 16
+starting_hares = 500
+starting_brown_share = 31.97686
+snowy_winter_weeks = 15.999
+snow_changes = [[1961, 15.999], [1971, 15.999], [1981, 15.999], [1991, 15.999], [2001, 15.999], [2011, 15.999], [2021, 15.999]]
+
+[[squares]]
+name = "E17"
+row = 5
+column = 17
+starting_hares = 500
+starting_brown_share = 28.02282
+snowy_winter_weeks = 15.999
+snow_changes = [[1961, 15.999], [1971, 15.999], [1981, 15.999], [1991, 15.999], [2001, 15.999], [2011, 15.999], [2021, 15.999]]
+
+[[squares]]
+name = "E18"
+row = 5
+column = 18
+starting_hares = 500
+starting_brown_share = 26.40225
+snowy_winter_weeks = 15.999
+snow_changes = [[1961, 15.999], [1971, 15.998], [1981, 15.999], [1991, 15.999], [2001, 15.999], [2011, 15.999], [2021, 15.999]]
+
+[[squares]]
+name = "E19"
+row = 5
+column = 19
+starting_hares = 500
+starting_brown_share = 18.5972
+snowy_winter_weeks = 16.0
+snow_changes = [[1961, 16.0], [1971, 15.988], [1981, 16.0], [1991, 16.0], [2001, 16.0], [2011, 16.0], [2021, 16.0]]
+
+[[squares]]
+name = "E20"
+row = 5
+column = 20
+starting_hares = 500
+starting_brown_share = 10.51885
+snowy_winter_weeks = 16.0
+snow_changes = [[1961, 15.986], [1971, 15.964], [1981, 16.0], [1991, 16.0], [2001, 15.982], [2011, 15.998], [2021, 16.0]]
+
+[[squares]]
+name = "E21"
+row = 5
+column = 21
+starting_hares = 500
+starting_brown_share = 10.006
+snowy_winter_weeks = 15.997
+snow_changes = [[1961, 15.969], [1971, 15.942], [1981, 15.997], [1991, 15.997], [2001, 15.919], [2011, 15.991], [2021, 15.997]]
+
+[[squares]]
+name = "E22"
+row = 5
+column = 22
+starting_hares = 500
+starting_brown_share = 8.38642
+snowy_winter_weeks = 15.998
+snow_changes = [[1961, 15.963], [1971, 15.927], [1981, 15.995], [1991, 15.998], [2001, 15.889], [2011, 15.988], [2021, 15.998]]
+
+[[squares]]
+name = "E23"
+row = 5
+column = 23
+starting_hares = 500
+starting_brown_share = 15.25701
+snowy_winter_weeks = 15.999
+snow_changes = [[1961, 15.954], [1971, 15.892], [1981, 15.989], [1991, 15.999], [2001, 15.859], [2011, 15.976], [2021, 15.997]]
+
+[[squares]]
+name = "E24"
+row = 5
+column = 24
+starting_hares = 500
+starting_brown_share = 11.21181
+snowy_winter_weeks = 15.941
+snow_changes = [[1961, 15.884], [1971, 15.751], [1981, 15.924], [1991, 15.942], [2001, 15.742], [2011, 15.886], [2021, 15.878]]
+
+[[squares]]
+name = "E25"
+row = 5
+column = 25
+starting_hares = 500
+starting_brown_share = 8.5415
+snowy_winter_weeks = 15.806
+snow_changes = [[1961, 15.731], [1971, 15.372], [1981, 15.712], [1991, 15.783], [2001, 15.437], [2011, 15.648], [2021, 15.47]]
+
+[[squares]]
+name = "E26"
+row = 5
+column = 26
+starting_hares = 500
+starting_brown_share = 7.41442
+snowy_winter_weeks = 15.853
+snow_changes = [[1961, 15.736], [1971, 15.043], [1981, 15.493], [1991, 15.729], [2001, 15.225], [2011, 15.501], [2021, 15.02]]
+
+[[squares]]
+name = "E27"
+row = 5
+column = 27
+starting_hares = 500
+starting_brown_share = 6.71494
+snowy_winter_weeks = 15.894
+snow_changes = [[1961, 15.716], [1971, 15.003], [1981, 15.376], [1991, 15.699], [2001, 15.192], [2011, 15.428], [2021, 14.964]]
+
+[[squares]]
+name = "E28"
+row = 5
+column = 28
+starting_hares = 500
+starting_brown_share = 8.53945
+snowy_winter_weeks = 15.903
+snow_changes = [[1961, 15.655], [1971, 15.017], [1981, 15.189], [1991, 15.584], [2001, 15.125], [2011, 15.151], [2021, 14.647]]
+
+[[squares]]
+name = "E29"
+row = 5
+column = 29
+starting_hares = 500
+starting_brown_share = 11.32335
+snowy_winter_weeks = 15.899
+snow_changes = [[1961, 15.606], [1971, 15.094], [1981, 15.108], [1991, 15.506], [2001, 15.149], [2011, 14.976], [2021, 14.42]]
+
+[[squares]]
+name = "E30"
+row = 5
+column = 30
+starting_hares = 500
+starting_brown_share = 10.90861
+snowy_winter_weeks = 15.915
+snow_changes = [[1961, 15.592], [1971, 15.189], [1981, 15.151], [1991, 15.523], [2001, 15.265], [2011, 14.977], [2021, 14.523]]
+
+[[squares]]
+name = "F1"
+row = 6
+column = 1
+starting_hares = 500
+starting_brown_share = 96.38976
+snowy_winter_weeks = 0.655
+snow_changes = [[1961, 0.62], [1971, 0.497], [1981, 0.468], [1991, 0.406], [2001, 0.352], [2011, 0.319], [2021, 0.625]]
+
+[[squares]]
+name = "F5"
+row = 6
+column = 5
+starting_hares = 500
+starting_brown_share = 93.12839
+snowy_winter_weeks = 3.265
+snow_changes = [[1961, 2.972], [1971, 2.347], [1981, 1.94], [1991, 1.868], [2001, 2.003], [2011, 1.974], [2021, 1.854]]
+
+[[squares]]
+name = "F6"
+row = 6
+column = 6
+starting_hares = 500
+starting_brown_share = 92.61495
+snowy_winter_weeks = 7.722
+snow_changes = [[1961, 6.866], [1971, 6.556], [1981, 5.292], [1991, 5.217], [2001, 5.474], [2011, 5.364], [2021, 4.828]]
+
+[[squares]]
+name = "F7"
+row = 6
+column = 7
+starting_hares = 500
+starting_brown_share = 90.18732
+snowy_winter_weeks = 12.748
+snow_changes = [[1961, 11.345], [1971, 11.318], [1981, 9.593], [1991, 10.306], [2001, 9.817], [2011, 9.985], [2021, 9.057]]
+
+[[squares]]
+name = "F8"
+row = 6
+column = 8
+starting_hares = 500
+starting_brown_share = 84.15078
+snowy_winter_weeks = 15.427
+snow_changes = [[1961, 14.625], [1971, 14.286], [1981, 13.428], [1991, 14.229], [2001, 13.466], [2011, 13.536], [2021, 13.402]]
+
+[[squares]]
+name = "F9"
+row = 6
+column = 9
+starting_hares = 500
+starting_brown_share = 78.80225
+snowy_winter_weeks = 15.878
+snow_changes = [[1961, 15.822], [1971, 15.259], [1981, 15.261], [1991, 15.547], [2001, 15.183], [2011, 14.762], [2021, 15.469]]
+
+[[squares]]
+name = "F10"
+row = 6
+column = 10
+starting_hares = 500
+starting_brown_share = 75.49227
+snowy_winter_weeks = 15.849
+snow_changes = [[1961, 15.874], [1971, 15.511], [1981, 15.589], [1991, 15.804], [2001, 15.577], [2011, 15.081], [2021, 15.717]]
+
+[[squares]]
+name = "F11"
+row = 6
+column = 11
+starting_hares = 500
+starting_brown_share = 65.32139
+snowy_winter_weeks = 15.905
+snow_changes = [[1961, 15.923], [1971, 15.755], [1981, 15.813], [1991, 15.938], [2001, 15.717], [2011, 15.487], [2021, 15.857]]
+
+[[squares]]
+name = "F12"
+row = 6
+column = 12
+starting_hares = 500
+starting_brown_share = 62.25919
+snowy_winter_weeks = 15.977
+snow_changes = [[1961, 15.98], [1971, 15.937], [1981, 15.968], [1991, 15.983], [2001, 15.813], [2011, 15.887], [2021, 15.968]]
+
+[[squares]]
+name = "F13"
+row = 6
+column = 13
+starting_hares = 500
+starting_brown_share = 52.00628
+snowy_winter_weeks = 15.951
+snow_changes = [[1961, 15.951], [1971, 15.945], [1981, 15.951], [1991, 15.951], [2001, 15.851], [2011, 15.937], [2021, 15.95]]
+
+[[squares]]
+name = "F14"
+row = 6
+column = 14
+starting_hares = 500
+starting_brown_share = 43.32751
+snowy_winter_weeks = 15.982
+snow_changes = [[1961, 15.982], [1971, 15.982], [1981, 15.982], [1991, 15.982], [2001, 15.964], [2011, 15.982], [2021, 15.982]]
+
+[[squares]]
+name = "F15"
+row = 6
+column = 15
+starting_hares = 500
+starting_brown_share = 38.92749
+snowy_winter_weeks = 15.992
+snow_changes = [[1961, 15.992], [1971, 15.992], [1981, 15.992], [1991, 15.992], [2001, 15.992], [2011, 15.992], [2021, 15.992]]
+
+[[squares]]
+name = "F16"
+row = 6
+column = 16
+starting_hares = 500
+starting_brown_share = 34.67803
+snowy_winter_weeks = 15.994
+snow_changes = [[1961, 15.994], [1971, 15.994], [1981, 15.994], [1991, 15.994], [2001, 15.994], [2011, 15.994], [2021, 15.994]]
+
+[[squares]]
+name = "F17"
+row = 6
+column = 17
+starting_hares = 500
+starting_brown_share = 28.1846
+snowy_winter_weeks = 15.997
+snow_changes = [[1961, 15.997], [1971, 15.997], [1981, 15.997], [1991, 15.997], [2001, 15.997], [2011, 15.997], [2021, 15.997]]
+
+[[squares]]
+name = "F18"
+row = 6
+column = 18
+starting_hares = 500
+starting_brown_share = 27.15083
+snowy_winter_weeks = 15.999
+snow_changes = [[1961, 15.999], [1971, 15.998], [1981, 15.999], [1991, 15.999], [2001, 15.999], [2011, 15.999], [2021, 15.999]]
+
+[[squares]]
+name = "F19"
+row = 6
+column = 19
+starting_hares = 500
+starting_brown_share = 25.22047
+snowy_winter_weeks = 16.0
+snow_changes = [[1961, 15.999], [1971, 15.987], [1981, 16.0], [1991, 16.0], [2001, 15.999], [2011, 15.999], [2021, 16.0]]
+
+[[squares]]
+name = "F20"
+row = 6
+column = 20
+starting_hares = 500
+starting_brown_share = 17.23665
+snowy_winter_weeks = 15.993
+snow_changes = [[1961, 15.98], [1971, 15.942], [1981, 15.993], [1991, 15.993], [2001, 15.962], [2011, 15.984], [2021, 15.993]]
+
+[[squares]]
+name = "F21"
+row = 6
+column = 21
+starting_hares = 500
+starting_brown_share = 7.05634
+snowy_winter_weeks = 15.935
+snow_changes = [[1961, 15.906], [1971, 15.848], [1981, 15.934], [1991, 15.935], [2001, 15.816], [2011, 15.914], [2021, 15.935]]
+
+[[squares]]
+name = "F22"
+row = 6
+column = 22
+starting_hares = 500
+starting_brown_share = 6.95084
+snowy_winter_weeks = 15.952
+snow_changes = [[1961, 15.911], [1971, 15.811], [1981, 15.946], [1991, 15.952], [2001, 15.761], [2011, 15.918], [2021, 15.951]]
+
+[[squares]]
+name = "F23"
+row = 6
+column = 23
+starting_hares = 500
+starting_brown_share = 13.31965
+snowy_winter_weeks = 15.987
+snow_changes = [[1961, 15.926], [1971, 15.767], [1981, 15.97], [1991, 15.987], [2001, 15.742], [2011, 15.931], [2021, 15.96]]
+
+[[squares]]
+name = "F24"
+row = 6
+column = 24
+starting_hares = 500
+starting_brown_share = 11.69001
+snowy_winter_weeks = 15.975
+snow_changes = [[1961, 15.906], [1971, 15.657], [1981, 15.94], [1991, 15.977], [2001, 15.682], [2011, 15.87], [2021, 15.881]]
+
+[[squares]]
+name = "F25"
+row = 6
+column = 25
+starting_hares = 500
+starting_brown_share = 8.19448
+snowy_winter_weeks = 15.874
+snow_changes = [[1961, 15.784], [1971, 15.283], [1981, 15.681], [1991, 15.819], [2001, 15.372], [2011, 15.623], [2021, 15.462]]
+
+[[squares]]
+name = "F26"
+row = 6
+column = 26
+starting_hares = 500
+starting_brown_share = 6.53657
+snowy_winter_weeks = 15.825
+snow_changes = [[1961, 15.64], [1971, 14.869], [1981, 15.236], [1991, 15.582], [2001, 14.973], [2011, 15.34], [2021, 14.765]]
+
+[[squares]]
+name = "F27"
+row = 6
+column = 27
+starting_hares = 500
+starting_brown_share = 6.6895
+snowy_winter_weeks = 15.888
+snow_changes = [[1961, 15.646], [1971, 14.861], [1981, 15.096], [1991, 15.52], [2001, 14.919], [2011, 15.183], [2021, 14.499]]
+
+[[squares]]
+name = "F28"
+row = 6
+column = 28
+starting_hares = 500
+starting_brown_share = 9.338
+snowy_winter_weeks = 15.909
+snow_changes = [[1961, 15.676], [1971, 15.075], [1981, 15.128], [1991, 15.575], [2001, 15.128], [2011, 15.0], [2021, 14.405]]
+
+[[squares]]
+name = "F29"
+row = 6
+column = 29
+starting_hares = 500
+starting_brown_share = 11.86269
+snowy_winter_weeks = 15.881
+snow_changes = [[1961, 15.703], [1971, 15.227], [1981, 15.229], [1991, 15.648], [2001, 15.294], [2011, 15.017], [2021, 14.501]]
+
+[[squares]]
+name = "F30"
+row = 6
+column = 30
+starting_hares = 500
+starting_brown_share = 11.68007
+snowy_winter_weeks = 15.92
+snow_changes = [[1961, 15.714], [1971, 15.303], [1981, 15.299], [1991, 15.682], [2001, 15.394], [2011, 15.125], [2021, 14.707]]
+
+[[squares]]
+name = "G4"
+row = 7
+column = 4
+starting_hares = 500
+starting_brown_share = 94.82835
+snowy_winter_weeks = 1.614
+snow_changes = [[1961, 1.463], [1971, 1.023], [1981, 0.981], [1991, 0.841], [2001, 0.894], [2011, 0.865], [2021, 1.047]]
+
+[[squares]]
+name = "G5"
+row = 7
+column = 5
+starting_hares = 500
+starting_brown_share = 94.05039
+snowy_winter_weeks = 3.266
+snow_changes = [[1961, 2.898], [1971, 2.352], [1981, 2.088], [1991, 1.868], [2001, 2.042], [2011, 2.017], [2021, 1.687]]
+
+[[squares]]
+name = "G6"
+row = 7
+column = 6
+starting_hares = 500
+starting_brown_share = 93.05721
+snowy_winter_weeks = 7.123
+snow_changes = [[1961, 6.211], [1971, 5.892], [1981, 4.83], [1991, 4.662], [2001, 4.899], [2011, 4.72], [2021, 3.621]]
+
+[[squares]]
+name = "G7"
+row = 7
+column = 7
+starting_hares = 500
+starting_brown_share = 82.03435
+snowy_winter_weeks = 11.985
+snow_changes = [[1961, 10.671], [1971, 10.679], [1981, 8.867], [1991, 9.258], [2001, 9.092], [2011, 8.825], [2021, 7.552]]
+
+[[squares]]
+name = "G8"
+row = 7
+column = 8
+starting_hares = 500
+starting_brown_share = 78.12736
+snowy_winter_weeks = 15.283
+snow_changes = [[1961, 14.451], [1971, 14.192], [1981, 12.977], [1991, 13.959], [2001, 13.08], [2011, 13.107], [2021, 12.618]]
+
+[[squares]]
+name = "G9"
+row = 7
+column = 9
+starting_hares = 500
+starting_brown_share = 71.73688
+snowy_winter_weeks = 15.829
+snow_changes = [[1961, 15.722], [1971, 15.114], [1981, 14.986], [1991, 15.475], [2001, 15.01], [2011, 14.565], [2021, 15.161]]
+
+[[squares]]
+name = "G10"
+row = 7
+column = 10
+starting_hares = 500
+starting_brown_share = 67.34292
+snowy_winter_weeks = 15.908
+snow_changes = [[1961, 15.951], [1971, 15.448], [1981, 15.518], [1991, 15.836], [2001, 15.577], [2011, 14.972], [2021, 15.714]]
+
+[[squares]]
+name = "G11"
+row = 7
+column = 11
+starting_hares = 500
+starting_brown_share = 69.27675
+snowy_winter_weeks = 15.944
+snow_changes = [[1961, 15.966], [1971, 15.707], [1981, 15.766], [1991, 15.958], [2001, 15.716], [2011, 15.311], [2021, 15.873]]
+
+[[squares]]
+name = "G12"
+row = 7
+column = 12
+starting_hares = 500
+starting_brown_share = 54.82478
+snowy_winter_weeks = 15.983
+snow_changes = [[1961, 15.988], [1971, 15.908], [1981, 15.945], [1991, 15.999], [2001, 15.803], [2011, 15.767], [2021, 15.975]]
+
+[[squares]]
+name = "G13"
+row = 7
+column = 13
+starting_hares = 500
+starting_brown_share = 47.02944
+snowy_winter_weeks = 15.997
+snow_changes = [[1961, 15.997], [1971, 15.986], [1981, 15.997], [1991, 15.997], [2001, 15.91], [2011, 15.986], [2021, 15.997]]
+
+[[squares]]
+name = "G14"
+row = 7
+column = 14
+starting_hares = 500
+starting_brown_share = 44.68036
+snowy_winter_weeks = 15.997
+snow_changes = [[1961, 15.997], [1971, 15.997], [1981, 15.997], [1991, 15.997], [2001, 15.991], [2011, 15.997], [2021, 15.997]]
+
+[[squares]]
+name = "G15"
+row = 7
+column = 15
+starting_hares = 500
+starting_brown_share = 39.56722
+snowy_winter_weeks = 15.993
+snow_changes = [[1961, 15.993], [1971, 15.993], [1981, 15.993], [1991, 15.993], [2001, 15.993], [2011, 15.993], [2021, 15.993]]
+
+[[squares]]
+name = "G16"
+row = 7
+column = 16
+starting_hares = 500
+starting_brown_share = 32.21493
+snowy_winter_weeks = 15.99
+snow_changes = [[1961, 15.99], [1971, 15.99], [1981, 15.99], [1991, 15.99], [2001, 15.99], [2011, 15.99], [2021, 15.99]]
+
+[[squares]]
+name = "G17"
+row = 7
+column = 17
+starting_hares = 500
+starting_brown_share = 25.93368
+snowy_winter_weeks = 15.997
+snow_changes = [[1961, 15.997], [1971, 15.997], [1981, 15.997], [1991, 15.997], [2001, 15.997], [2011, 15.997], [2021, 15.997]]
+
+[[squares]]
+name = "G18"
+row = 7
+column = 18
+starting_hares = 500
+starting_brown_share = 27.1353
+snowy_winter_weeks = 15.996
+snow_changes = [[1961, 15.996], [1971, 15.993], [1981, 15.996], [1991, 15.996], [2001, 15.996], [2011, 15.996], [2021, 15.996]]
+
+[[squares]]
+name = "G19"
+row = 7
+column = 19
+starting_hares = 500
+starting_brown_share = 20.31373
+snowy_winter_weeks = 15.998
+snow_changes = [[1961, 15.998], [1971, 15.978], [1981, 15.998], [1991, 15.998], [2001, 15.997], [2011, 15.998], [2021, 15.998]]
+
+[[squares]]
+name = "G20"
+row = 7
+column = 20
+starting_hares = 500
+starting_brown_share = 14.31873
+snowy_winter_weeks = 16.0
+snow_changes = [[1961, 15.985], [1971, 15.942], [1981, 16.0], [1991, 16.0], [2001, 15.959], [2011, 15.99], [2021, 16.0]]
+
+[[squares]]
+name = "G21"
+row = 7
+column = 21
+starting_hares = 500
+starting_brown_share = 8.07081
+snowy_winter_weeks = 15.996
+snow_changes = [[1961, 15.962], [1971, 15.891], [1981, 15.995], [1991, 15.996], [2001, 15.852], [2011, 15.968], [2021, 15.996]]
+
+[[squares]]
+name = "G22"
+row = 7
+column = 22
+starting_hares = 500
+starting_brown_share = 5.8514
+snowy_winter_weeks = 15.996
+snow_changes = [[1961, 15.946], [1971, 15.798], [1981, 15.989], [1991, 15.996], [2001, 15.735], [2011, 15.941], [2021, 15.99]]
+
+[[squares]]
+name = "G23"
+row = 7
+column = 23
+starting_hares = 500
+starting_brown_share = 7.81381
+snowy_winter_weeks = 15.999
+snow_changes = [[1961, 15.931], [1971, 15.674], [1981, 15.975], [1991, 15.999], [2001, 15.657], [2011, 15.906], [2021, 15.94]]
+
+[[squares]]
+name = "G24"
+row = 7
+column = 24
+starting_hares = 500
+starting_brown_share = 10.97085
+snowy_winter_weeks = 15.975
+snow_changes = [[1961, 15.904], [1971, 15.52], [1981, 15.889], [1991, 15.961], [2001, 15.581], [2011, 15.8], [2021, 15.704]]
+
+[[squares]]
+name = "G25"
+row = 7
+column = 25
+starting_hares = 500
+starting_brown_share = 8.79382
+snowy_winter_weeks = 15.903
+snow_changes = [[1961, 15.777], [1971, 15.118], [1981, 15.439], [1991, 15.661], [2001, 15.167], [2011, 15.308], [2021, 14.921]]
+
+[[squares]]
+name = "G26"
+row = 7
+column = 26
+starting_hares = 500
+starting_brown_share = 6.36029
+snowy_winter_weeks = 15.864
+snow_changes = [[1961, 15.485], [1971, 14.523], [1981, 14.5], [1991, 14.965], [2001, 14.263], [2011, 14.325], [2021, 13.608]]
+
+[[squares]]
+name = "G27"
+row = 7
+column = 27
+starting_hares = 500
+starting_brown_share = 6.05674
+snowy_winter_weeks = 15.887
+snow_changes = [[1961, 15.524], [1971, 14.582], [1981, 14.603], [1991, 15.078], [2001, 14.442], [2011, 14.615], [2021, 13.754]]
+
+[[squares]]
+name = "G28"
+row = 7
+column = 28
+starting_hares = 500
+starting_brown_share = 8.60366
+snowy_winter_weeks = 15.896
+snow_changes = [[1961, 15.54], [1971, 14.827], [1981, 14.657], [1991, 15.239], [2001, 14.719], [2011, 14.596], [2021, 13.841]]
+
+[[squares]]
+name = "G29"
+row = 7
+column = 29
+starting_hares = 500
+starting_brown_share = 10.89409
+snowy_winter_weeks = 15.91
+snow_changes = [[1961, 15.598], [1971, 15.084], [1981, 14.899], [1991, 15.438], [2001, 15.065], [2011, 14.7], [2021, 14.045]]
+
+[[squares]]
+name = "G30"
+row = 7
+column = 30
+starting_hares = 500
+starting_brown_share = 12.11832
+snowy_winter_weeks = 15.921
+snow_changes = [[1961, 15.634], [1971, 15.196], [1981, 15.054], [1991, 15.531], [2001, 15.282], [2011, 14.872], [2021, 14.268]]
+
+[[squares]]
+name = "H3"
+row = 8
+column = 3
+starting_hares = 500
+starting_brown_share = 96.62399
+snowy_winter_weeks = 1.269
+snow_changes = [[1961, 1.125], [1971, 0.798], [1981, 0.791], [1991, 0.607], [2001, 0.634], [2011, 0.64], [2021, 0.858]]
+
+[[squares]]
+name = "H5"
+row = 8
+column = 5
+starting_hares = 500
+starting_brown_share = 94.10364
+snowy_winter_weeks = 3.746
+snow_changes = [[1961, 3.325], [1971, 2.76], [1981, 2.412], [1991, 2.165], [2001, 2.352], [2011, 2.321], [2021, 1.865]]
+
+[[squares]]
+name = "H6"
+row = 8
+column = 6
+starting_hares = 500
+starting_brown_share = 92.59866
+snowy_winter_weeks = 5.719
+snow_changes = [[1961, 5.056], [1971, 4.531], [1981, 3.776], [1991, 3.557], [2001, 3.76], [2011, 3.652], [2021, 2.823]]
+
+[[squares]]
+name = "H7"
+row = 8
+column = 7
+starting_hares = 500
+starting_brown_share = 89.49274
+snowy_winter_weeks = 9.757
+snow_changes = [[1961, 8.612], [1971, 8.403], [1981, 6.734], [1991, 6.791], [2001, 6.937], [2011, 6.536], [2021, 5.252]]
+
+[[squares]]
+name = "H8"
+row = 8
+column = 8
+starting_hares = 500
+starting_brown_share = 85.92444
+snowy_winter_weeks = 13.247
+snow_changes = [[1961, 12.225], [1971, 11.973], [1981, 10.388], [1991, 11.122], [2001, 10.616], [2011, 10.483], [2021, 9.503]]
+
+[[squares]]
+name = "H9"
+row = 8
+column = 9
+starting_hares = 500
+starting_brown_share = 77.42784
+snowy_winter_weeks = 15.424
+snow_changes = [[1961, 14.845], [1971, 14.362], [1981, 13.6], [1991, 14.478], [2001, 13.615], [2011, 13.584], [2021, 13.387]]
+
+[[squares]]
+name = "H10"
+row = 8
+column = 10
+starting_hares = 500
+starting_brown_share = 70.16632
+snowy_winter_weeks = 15.861
+snow_changes = [[1961, 15.762], [1971, 15.175], [1981, 15.132], [1991, 15.491], [2001, 14.946], [2011, 14.643], [2021, 15.193]]
+
+[[squares]]
+name = "H11"
+row = 8
+column = 11
+starting_hares = 500
+starting_brown_share = 70.61696
+snowy_winter_weeks = 15.931
+snow_changes = [[1961, 15.944], [1971, 15.526], [1981, 15.6], [1991, 15.826], [2001, 15.477], [2011, 15.087], [2021, 15.751]]
+
+[[squares]]
+name = "H12"
+row = 8
+column = 12
+starting_hares = 500
+starting_brown_share = 65.65257
+snowy_winter_weeks = 15.986
+snow_changes = [[1961, 15.981], [1971, 15.883], [1981, 15.952], [1991, 15.986], [2001, 15.765], [2011, 15.657], [2021, 15.971]]
+
+[[squares]]
+name = "H13"
+row = 8
+column = 13
+starting_hares = 500
+starting_brown_share = 47.49317
+snowy_winter_weeks = 16.0
+snow_changes = [[1961, 15.997], [1971, 15.987], [1981, 16.0], [1991, 16.0], [2001, 15.888], [2011, 15.955], [2021, 15.999]]
+
+[[squares]]
+name = "H14"
+row = 8
+column = 14
+starting_hares = 500
+starting_brown_share = 42.26161
+snowy_winter_weeks = 16.0
+snow_changes = [[1961, 16.0], [1971, 15.999], [1981, 16.0], [1991, 16.0], [2001, 15.984], [2011, 16.0], [2021, 16.0]]
+
+[[squares]]
+name = "H15"
+row = 8
+column = 15
+starting_hares = 500
+starting_brown_share = 39.77884
+snowy_winter_weeks = 15.999
+snow_changes = [[1961, 15.999], [1971, 15.999], [1981, 15.999], [1991, 15.999], [2001, 15.999], [2011, 15.999], [2021, 15.999]]
+
+[[squares]]
+name = "H16"
+row = 8
+column = 16
+starting_hares = 500
+starting_brown_share = 33.45721
+snowy_winter_weeks = 15.997
+snow_changes = [[1961, 15.997], [1971, 15.997], [1981, 15.997], [1991, 15.997], [2001, 15.997], [2011, 15.997], [2021, 15.997]]
+
+[[squares]]
+name = "H17"
+row = 8
+column = 17
+starting_hares = 500
+starting_brown_share = 29.39082
+snowy_winter_weeks = 15.854
+snow_changes = [[1961, 15.854], [1971, 15.853], [1981, 15.854], [1991, 15.854], [2001, 15.854], [2011, 15.854], [2021, 15.854]]
+
+[[squares]]
+name = "H18"
+row = 8
+column = 18
+starting_hares = 500
+starting_brown_share = 18.85215
+snowy_winter_weeks = 15.435
+snow_changes = [[1961, 15.435], [1971, 15.431], [1981, 15.435], [1991, 15.435], [2001, 15.435], [2011, 15.435], [2021, 15.435]]
+
+[[squares]]
+name = "H19"
+row = 8
+column = 19
+starting_hares = 500
+starting_brown_share = 24.65168
+snowy_winter_weeks = 15.399
+snow_changes = [[1961, 15.399], [1971, 15.38], [1981, 15.399], [1991, 15.399], [2001, 15.399], [2011, 15.399], [2021, 15.399]]
+
+[[squares]]
+name = "H20"
+row = 8
+column = 20
+starting_hares = 500
+starting_brown_share = 17.15223
+snowy_winter_weeks = 15.934
+snow_changes = [[1961, 15.923], [1971, 15.881], [1981, 15.934], [1991, 15.934], [2001, 15.903], [2011, 15.93], [2021, 15.934]]
+
+[[squares]]
+name = "H21"
+row = 8
+column = 21
+starting_hares = 500
+starting_brown_share = 10.39495
+snowy_winter_weeks = 16.0
+snow_changes = [[1961, 15.967], [1971, 15.897], [1981, 15.999], [1991, 16.0], [2001, 15.85], [2011, 15.979], [2021, 16.0]]
+
+[[squares]]
+name = "H22"
+row = 8
+column = 22
+starting_hares = 500
+starting_brown_share = 7.35153
+snowy_winter_weeks = 15.998
+snow_changes = [[1961, 15.945], [1971, 15.758], [1981, 15.989], [1991, 15.996], [2001, 15.701], [2011, 15.934], [2021, 15.975]]
+
+[[squares]]
+name = "H23"
+row = 8
+column = 23
+starting_hares = 500
+starting_brown_share = 6.76039
+snowy_winter_weeks = 15.983
+snow_changes = [[1961, 15.924], [1971, 15.489], [1981, 15.908], [1991, 15.956], [2001, 15.544], [2011, 15.802], [2021, 15.712]]
+
+[[squares]]
+name = "H24"
+row = 8
+column = 24
+starting_hares = 500
+starting_brown_share = 8.46668
+snowy_winter_weeks = 15.956
+snow_changes = [[1961, 15.882], [1971, 15.306], [1981, 15.731], [1991, 15.891], [2001, 15.407], [2011, 15.657], [2021, 15.342]]
+
+[[squares]]
+name = "H25"
+row = 8
+column = 25
+starting_hares = 500
+starting_brown_share = 6.50713
+snowy_winter_weeks = 15.899
+snow_changes = [[1961, 15.701], [1971, 14.886], [1981, 15.19], [1991, 15.509], [2001, 14.932], [2011, 15.216], [2021, 14.597]]
+
+[[squares]]
+name = "H26"
+row = 8
+column = 26
+starting_hares = 500
+starting_brown_share = 6.46298
+snowy_winter_weeks = 15.788
+snow_changes = [[1961, 15.364], [1971, 14.346], [1981, 14.328], [1991, 14.739], [2001, 14.105], [2011, 14.283], [2021, 13.361]]
+
+[[squares]]
+name = "H27"
+row = 8
+column = 27
+starting_hares = 500
+starting_brown_share = 6.52334
+snowy_winter_weeks = 15.366
+snow_changes = [[1961, 14.825], [1971, 13.88], [1981, 13.708], [1991, 14.207], [2001, 13.63], [2011, 13.659], [2021, 12.694]]
+
+[[squares]]
+name = "H28"
+row = 8
+column = 28
+starting_hares = 500
+starting_brown_share = 7.73868
+snowy_winter_weeks = 15.121
+snow_changes = [[1961, 14.533], [1971, 13.729], [1981, 13.373], [1991, 13.988], [2001, 13.467], [2011, 13.282], [2021, 12.457]]
+
+[[squares]]
+name = "H29"
+row = 8
+column = 29
+starting_hares = 500
+starting_brown_share = 9.97862
+snowy_winter_weeks = 15.738
+snow_changes = [[1961, 14.826], [1971, 14.291], [1981, 13.497], [1991, 14.309], [2001, 13.863], [2011, 13.301], [2021, 12.564]]
+
+[[squares]]
+name = "H30"
+row = 8
+column = 30
+starting_hares = 500
+starting_brown_share = 11.53599
+snowy_winter_weeks = 15.844
+snow_changes = [[1961, 15.027], [1971, 14.538], [1981, 13.728], [1991, 14.589], [2001, 14.232], [2011, 13.65], [2021, 12.858]]
+
+[[squares]]
+name = "I3"
+row = 9
+column = 3
+starting_hares = 500
+starting_brown_share = 95.55134
+snowy_winter_weeks = 1.258
+snow_changes = [[1961, 1.11], [1971, 0.787], [1981, 0.782], [1991, 0.59], [2001, 0.622], [2011, 0.633], [2021, 0.845]]
+
+[[squares]]
+name = "I5"
+row = 9
+column = 5
+starting_hares = 500
+starting_brown_share = 94.49568
+snowy_winter_weeks = 3.417
+snow_changes = [[1961, 2.966], [1971, 2.393], [1981, 2.186], [1991, 1.877], [2001, 2.024], [2011, 2.034], [2021, 1.798]]
+
+[[squares]]
+name = "I6"
+row = 9
+column = 6
+starting_hares = 500
+starting_brown_share = 93.28142
+snowy_winter_weeks = 4.116
+snow_changes = [[1961, 3.609], [1971, 3.0], [1981, 2.665], [1991, 2.361], [2001, 2.529], [2011, 2.513], [2021, 2.198]]
+
+[[squares]]
+name = "I7"
+row = 9
+column = 7
+starting_hares = 500
+starting_brown_share = 91.81198
+snowy_winter_weeks = 6.867
+snow_changes = [[1961, 6.127], [1971, 5.528], [1981, 4.586], [1991, 4.342], [2001, 4.6], [2011, 4.366], [2021, 3.776]]
+
+[[squares]]
+name = "I8"
+row = 9
+column = 8
+starting_hares = 500
+starting_brown_share = 88.82708
+snowy_winter_weeks = 10.438
+snow_changes = [[1961, 9.549], [1971, 9.019], [1981, 7.496], [1991, 7.665], [2001, 7.672], [2011, 7.353], [2021, 6.638]]
+
+[[squares]]
+name = "I9"
+row = 9
+column = 9
+starting_hares = 500
+starting_brown_share = 79.46235
+snowy_winter_weeks = 14.346
+snow_changes = [[1961, 13.231], [1971, 12.947], [1981, 11.545], [1991, 12.632], [2001, 11.683], [2011, 11.832], [2021, 11.217]]
+
+[[squares]]
+name = "I10"
+row = 9
+column = 10
+starting_hares = 500
+starting_brown_share = 72.70843
+snowy_winter_weeks = 15.689
+snow_changes = [[1961, 15.241], [1971, 14.761], [1981, 14.434], [1991, 14.94], [2001, 14.097], [2011, 14.074], [2021, 14.395]]
+
+[[squares]]
+name = "I11"
+row = 9
+column = 11
+starting_hares = 500
+starting_brown_share = 71.97878
+snowy_winter_weeks = 15.926
+snow_changes = [[1961, 15.874], [1971, 15.407], [1981, 15.481], [1991, 15.707], [2001, 15.268], [2011, 14.893], [2021, 15.592]]
+
+[[squares]]
+name = "I12"
+row = 9
+column = 12
+starting_hares = 500
+starting_brown_share = 59.13703
+snowy_winter_weeks = 15.983
+snow_changes = [[1961, 15.982], [1971, 15.819], [1981, 15.882], [1991, 15.954], [2001, 15.74], [2011, 15.582], [2021, 15.924]]
+
+[[squares]]
+name = "I13"
+row = 9
+column = 13
+starting_hares = 500
+starting_brown_share = 52.45969
+snowy_winter_weeks = 16.0
+snow_changes = [[1961, 15.998], [1971, 15.983], [1981, 16.0], [1991, 16.0], [2001, 15.894], [2011, 15.965], [2021, 15.999]]
+
+[[squares]]
+name = "I14"
+row = 9
+column = 14
+starting_hares = 500
+starting_brown_share = 45.34789
+snowy_winter_weeks = 16.0
+snow_changes = [[1961, 16.0], [1971, 15.999], [1981, 16.0], [1991, 16.0], [2001, 15.99], [2011, 15.999], [2021, 16.0]]
+
+[[squares]]
+name = "I15"
+row = 9
+column = 15
+starting_hares = 500
+starting_brown_share = 38.37235
+snowy_winter_weeks = 15.998
+snow_changes = [[1961, 15.998], [1971, 15.998], [1981, 15.998], [1991, 15.998], [2001, 15.998], [2011, 15.998], [2021, 15.998]]
+
+[[squares]]
+name = "I16"
+row = 9
+column = 16
+starting_hares = 500
+starting_brown_share = 36.91071
+snowy_winter_weeks = 15.994
+snow_changes = [[1961, 15.994], [1971, 15.994], [1981, 15.994], [1991, 15.994], [2001, 15.994], [2011, 15.994], [2021, 15.994]]
+
+[[squares]]
+name = "I17"
+row = 9
+column = 17
+starting_hares = 500
+starting_brown_share = 31.45506
+snowy_winter_weeks = 15.874
+snow_changes = [[1961, 15.874], [1971, 15.874], [1981, 15.874], [1991, 15.874], [2001, 15.874], [2011, 15.874], [2021, 15.874]]
+
+[[squares]]
+name = "I18"
+row = 9
+column = 18
+starting_hares = 500
+starting_brown_share = 21.66745
+snowy_winter_weeks = 15.205
+snow_changes = [[1961, 15.205], [1971, 15.203], [1981, 15.205], [1991, 15.205], [2001, 15.205], [2011, 15.205], [2021, 15.205]]
+
+[[squares]]
+name = "I19"
+row = 9
+column = 19
+starting_hares = 500
+starting_brown_share = 16.95717
+snowy_winter_weeks = 14.548
+snow_changes = [[1961, 14.548], [1971, 14.536], [1981, 14.548], [1991, 14.548], [2001, 14.548], [2011, 14.548], [2021, 14.548]]
+
+[[squares]]
+name = "I20"
+row = 9
+column = 20
+starting_hares = 500
+starting_brown_share = 24.61773
+snowy_winter_weeks = 15.454
+snow_changes = [[1961, 15.44], [1971, 15.406], [1981, 15.454], [1991, 15.454], [2001, 15.435], [2011, 15.452], [2021, 15.454]]
+
+[[squares]]
+name = "I21"
+row = 9
+column = 21
+starting_hares = 500
+starting_brown_share = 14.38196
+snowy_winter_weeks = 16.0
+snow_changes = [[1961, 15.965], [1971, 15.894], [1981, 16.0], [1991, 16.0], [2001, 15.858], [2011, 15.981], [2021, 15.998]]
+
+[[squares]]
+name = "I22"
+row = 9
+column = 22
+starting_hares = 500
+starting_brown_share = 6.72992
+snowy_winter_weeks = 15.991
+snow_changes = [[1961, 15.941], [1971, 15.7], [1981, 15.972], [1991, 15.981], [2001, 15.669], [2011, 15.913], [2021, 15.945]]
+
+[[squares]]
+name = "I23"
+row = 9
+column = 23
+starting_hares = 500
+starting_brown_share = 7.6453
+snowy_winter_weeks = 15.962
+snow_changes = [[1961, 15.891], [1971, 15.332], [1981, 15.79], [1991, 15.892], [2001, 15.424], [2011, 15.739], [2021, 15.562]]
+
+[[squares]]
+name = "I24"
+row = 9
+column = 24
+starting_hares = 500
+starting_brown_share = 7.87986
+snowy_winter_weeks = 15.924
+snow_changes = [[1961, 15.765], [1971, 14.979], [1981, 15.376], [1991, 15.66], [2001, 15.08], [2011, 15.445], [2021, 14.857]]
+
+[[squares]]
+name = "I25"
+row = 9
+column = 25
+starting_hares = 500
+starting_brown_share = 5.74582
+snowy_winter_weeks = 15.833
+snow_changes = [[1961, 15.414], [1971, 14.524], [1981, 14.64], [1991, 15.006], [2001, 14.397], [2011, 14.645], [2021, 13.736]]
+
+[[squares]]
+name = "I26"
+row = 9
+column = 26
+starting_hares = 500
+starting_brown_share = 6.54586
+snowy_winter_weeks = 15.614
+snow_changes = [[1961, 14.618], [1971, 13.919], [1981, 13.567], [1991, 13.93], [2001, 13.356], [2011, 13.17], [2021, 12.145]]
+
+[[squares]]
+name = "I27"
+row = 9
+column = 27
+starting_hares = 500
+starting_brown_share = 7.11289
+snowy_winter_weeks = 15.366
+snow_changes = [[1961, 14.224], [1971, 13.629], [1981, 13.113], [1991, 13.565], [2001, 13.079], [2011, 12.763], [2021, 11.721]]
+
+[[squares]]
+name = "I28"
+row = 9
+column = 28
+starting_hares = 500
+starting_brown_share = 6.32822
+snowy_winter_weeks = 15.209
+snow_changes = [[1961, 13.89], [1971, 13.442], [1981, 12.648], [1991, 13.273], [2001, 12.841], [2011, 12.393], [2021, 11.438]]
+
+[[squares]]
+name = "I29"
+row = 9
+column = 29
+starting_hares = 500
+starting_brown_share = 8.47113
+snowy_winter_weeks = 15.464
+snow_changes = [[1961, 13.884], [1971, 13.625], [1981, 12.511], [1991, 13.323], [2001, 12.963], [2011, 12.345], [2021, 11.422]]
+
+[[squares]]
+name = "I30"
+row = 9
+column = 30
+starting_hares = 500
+starting_brown_share = 9.53364
+snowy_winter_weeks = 15.562
+snow_changes = [[1961, 14.08], [1971, 13.787], [1981, 12.645], [1991, 13.583], [2001, 13.278], [2011, 12.655], [2021, 11.701]]
+
+[[squares]]
+name = "J6"
+row = 10
+column = 6
+starting_hares = 500
+starting_brown_share = 92.84956
+snowy_winter_weeks = 3.511
+snow_changes = [[1961, 3.035], [1971, 2.377], [1981, 2.267], [1991, 1.894], [2001, 2.007], [2011, 2.056], [2021, 2.111]]
+
+[[squares]]
+name = "J7"
+row = 10
+column = 7
+starting_hares = 500
+starting_brown_share = 91.76655
+snowy_winter_weeks = 4.97
+snow_changes = [[1961, 4.417], [1971, 3.66], [1981, 3.284], [1991, 2.887], [2001, 3.111], [2011, 3.088], [2021, 3.024]]
+
+[[squares]]
+name = "J8"
+row = 10
+column = 8
+starting_hares = 500
+starting_brown_share = 88.43336
+snowy_winter_weeks = 8.43
+snow_changes = [[1961, 7.624], [1971, 6.947], [1981, 5.794], [1991, 5.567], [2001, 5.868], [2011, 5.612], [2021, 5.238]]
+
+[[squares]]
+name = "J9"
+row = 10
+column = 9
+starting_hares = 500
+starting_brown_share = 83.06024
+snowy_winter_weeks = 13.116
+snow_changes = [[1961, 11.916], [1971, 11.651], [1981, 10.14], [1991, 10.844], [2001, 10.31], [2011, 10.359], [2021, 9.731]]
+
+[[squares]]
+name = "J10"
+row = 10
+column = 10
+starting_hares = 500
+starting_brown_share = 69.92644
+snowy_winter_weeks = 15.461
+snow_changes = [[1961, 14.76], [1971, 14.419], [1981, 13.768], [1991, 14.542], [2001, 13.596], [2011, 13.671], [2021, 13.661]]
+
+[[squares]]
+name = "J11"
+row = 10
+column = 11
+starting_hares = 500
+starting_brown_share = 64.66133
+snowy_winter_weeks = 15.906
+snow_changes = [[1961, 15.858], [1971, 15.376], [1981, 15.419], [1991, 15.709], [2001, 15.205], [2011, 14.871], [2021, 15.541]]
+
+[[squares]]
+name = "J12"
+row = 10
+column = 12
+starting_hares = 500
+starting_brown_share = 63.34977
+snowy_winter_weeks = 15.987
+snow_changes = [[1961, 15.989], [1971, 15.84], [1981, 15.923], [1991, 15.971], [2001, 15.756], [2011, 15.596], [2021, 15.935]]
+
+[[squares]]
+name = "J13"
+row = 10
+column = 13
+starting_hares = 500
+starting_brown_share = 52.14029
+snowy_winter_weeks = 15.998
+snow_changes = [[1961, 15.998], [1971, 15.978], [1981, 15.998], [1991, 15.999], [2001, 15.899], [2011, 15.959], [2021, 15.997]]
+
+[[squares]]
+name = "J14"
+row = 10
+column = 14
+starting_hares = 500
+starting_brown_share = 44.62302
+snowy_winter_weeks = 15.996
+snow_changes = [[1961, 15.996], [1971, 15.995], [1981, 15.996], [1991, 15.996], [2001, 15.988], [2011, 15.995], [2021, 15.996]]
+
+[[squares]]
+name = "J15"
+row = 10
+column = 15
+starting_hares = 500
+starting_brown_share = 42.17459
+snowy_winter_weeks = 15.995
+snow_changes = [[1961, 15.995], [1971, 15.995], [1981, 15.995], [1991, 15.995], [2001, 15.995], [2011, 15.995], [2021, 15.995]]
+
+[[squares]]
+name = "J16"
+row = 10
+column = 16
+starting_hares = 500
+starting_brown_share = 37.19031
+snowy_winter_weeks = 15.996
+snow_changes = [[1961, 15.996], [1971, 15.996], [1981, 15.996], [1991, 15.996], [2001, 15.996], [2011, 15.996], [2021, 15.996]]
+
+[[squares]]
+name = "J17"
+row = 10
+column = 17
+starting_hares = 500
+starting_brown_share = 34.18361
+snowy_winter_weeks = 15.944
+snow_changes = [[1961, 15.944], [1971, 15.944], [1981, 15.944], [1991, 15.944], [2001, 15.944], [2011, 15.944], [2021, 15.944]]
+
+[[squares]]
+name = "J18"
+row = 10
+column = 18
+starting_hares = 500
+starting_brown_share = 28.73023
+snowy_winter_weeks = 15.524
+snow_changes = [[1961, 15.523], [1971, 15.517], [1981, 15.524], [1991, 15.524], [2001, 15.523], [2011, 15.524], [2021, 15.524]]
+
+[[squares]]
+name = "J19"
+row = 10
+column = 19
+starting_hares = 500
+starting_brown_share = 14.86149
+snowy_winter_weeks = 14.575
+snow_changes = [[1961, 14.573], [1971, 14.553], [1981, 14.575], [1991, 14.575], [2001, 14.572], [2011, 14.574], [2021, 14.575]]
+
+[[squares]]
+name = "J20"
+row = 10
+column = 20
+starting_hares = 500
+starting_brown_share = 20.32874
+snowy_winter_weeks = 14.568
+snow_changes = [[1961, 14.549], [1971, 14.5], [1981, 14.568], [1991, 14.568], [2001, 14.509], [2011, 14.56], [2021, 14.568]]
+
+[[squares]]
+name = "J21"
+row = 10
+column = 21
+starting_hares = 500
+starting_brown_share = 18.01136
+snowy_winter_weeks = 15.585
+snow_changes = [[1961, 15.542], [1971, 15.433], [1981, 15.583], [1991, 15.585], [2001, 15.377], [2011, 15.553], [2021, 15.57]]
+
+[[squares]]
+name = "J22"
+row = 10
+column = 22
+starting_hares = 500
+starting_brown_share = 7.80268
+snowy_winter_weeks = 15.841
+snow_changes = [[1961, 15.779], [1971, 15.461], [1981, 15.771], [1991, 15.819], [2001, 15.437], [2011, 15.724], [2021, 15.701]]
+
+[[squares]]
+name = "J23"
+row = 10
+column = 23
+starting_hares = 500
+starting_brown_share = 6.42958
+snowy_winter_weeks = 15.849
+snow_changes = [[1961, 15.732], [1971, 15.049], [1981, 15.492], [1991, 15.707], [2001, 15.166], [2011, 15.536], [2021, 15.185]]
+
+[[squares]]
+name = "J24"
+row = 10
+column = 24
+starting_hares = 500
+starting_brown_share = 6.19137
+snowy_winter_weeks = 15.484
+snow_changes = [[1961, 15.213], [1971, 14.362], [1981, 14.643], [1991, 15.031], [2001, 14.403], [2011, 14.794], [2021, 13.964]]
+
+[[squares]]
+name = "J25"
+row = 10
+column = 25
+starting_hares = 500
+starting_brown_share = 5.12949
+snowy_winter_weeks = 14.959
+snow_changes = [[1961, 14.335], [1971, 13.551], [1981, 13.463], [1991, 13.889], [2001, 13.281], [2011, 13.307], [2021, 12.31]]
+
+[[squares]]
+name = "J26"
+row = 10
+column = 26
+starting_hares = 500
+starting_brown_share = 5.91325
+snowy_winter_weeks = 15.098
+snow_changes = [[1961, 13.698], [1971, 13.303], [1981, 12.728], [1991, 13.108], [2001, 12.578], [2011, 12.097], [2021, 11.11]]
+
+[[squares]]
+name = "J27"
+row = 10
+column = 27
+starting_hares = 500
+starting_brown_share = 6.55822
+snowy_winter_weeks = 15.18
+snow_changes = [[1961, 13.504], [1971, 13.27], [1981, 12.483], [1991, 12.878], [2001, 12.502], [2011, 11.87], [2021, 10.837]]
+
+[[squares]]
+name = "J28"
+row = 10
+column = 28
+starting_hares = 500
+starting_brown_share = 6.29784
+snowy_winter_weeks = 14.854
+snow_changes = [[1961, 13.097], [1971, 12.959], [1981, 11.98], [1991, 12.448], [2001, 12.22], [2011, 11.547], [2021, 10.545]]
+
+[[squares]]
+name = "J29"
+row = 10
+column = 29
+starting_hares = 500
+starting_brown_share = 6.72539
+snowy_winter_weeks = 14.703
+snow_changes = [[1961, 12.838], [1971, 12.784], [1981, 11.631], [1991, 12.132], [2001, 12.11], [2011, 11.315], [2021, 10.371]]
+
+[[squares]]
+name = "J30"
+row = 10
+column = 30
+starting_hares = 500
+starting_brown_share = 7.3439
+snowy_winter_weeks = 14.897
+snow_changes = [[1961, 13.045], [1971, 12.952], [1981, 11.741], [1991, 12.369], [2001, 12.408], [2011, 11.564], [2021, 10.67]]
+
+[[squares]]
+name = "K1"
+row = 11
+column = 1
+starting_hares = 500
+starting_brown_share = 92.70992
+snowy_winter_weeks = 4.171
+snow_changes = [[1961, 3.284], [1971, 3.177], [1981, 2.627], [1991, 2.497], [2001, 2.253], [2011, 2.51], [2021, 2.997]]
+
+[[squares]]
+name = "K2"
+row = 11
+column = 2
+starting_hares = 500
+starting_brown_share = 93.01632
+snowy_winter_weeks = 2.223
+snow_changes = [[1961, 1.684], [1971, 1.57], [1981, 1.442], [1991, 1.206], [2001, 1.013], [2011, 1.141], [2021, 1.315]]
+
+[[squares]]
+name = "K4"
+row = 11
+column = 4
+starting_hares = 500
+starting_brown_share = 92.76655
+snowy_winter_weeks = 1.193
+snow_changes = [[1961, 0.916], [1971, 0.699], [1981, 0.899], [1991, 0.522], [2001, 0.474], [2011, 0.525], [2021, 0.469]]
+
+[[squares]]
+name = "K7"
+row = 11
+column = 7
+starting_hares = 500
+starting_brown_share = 91.65292
+snowy_winter_weeks = 3.946
+snow_changes = [[1961, 3.439], [1971, 2.672], [1981, 2.605], [1991, 2.142], [2001, 2.302], [2011, 2.378], [2021, 2.456]]
+
+[[squares]]
+name = "K8"
+row = 11
+column = 8
+starting_hares = 500
+starting_brown_share = 90.16339
+snowy_winter_weeks = 6.475
+snow_changes = [[1961, 5.768], [1971, 5.027], [1981, 4.379], [1991, 3.934], [2001, 4.294], [2011, 4.202], [2021, 3.955]]
+
+[[squares]]
+name = "K9"
+row = 11
+column = 9
+starting_hares = 500
+starting_brown_share = 86.00595
+snowy_winter_weeks = 11.314
+snow_changes = [[1961, 10.167], [1971, 9.878], [1981, 8.47], [1991, 8.57], [2001, 8.617], [2011, 8.555], [2021, 7.981]]
+
+[[squares]]
+name = "K10"
+row = 11
+column = 10
+starting_hares = 500
+starting_brown_share = 76.73238
+snowy_winter_weeks = 14.494
+snow_changes = [[1961, 13.547], [1971, 13.382], [1981, 12.446], [1991, 13.196], [2001, 12.429], [2011, 12.571], [2021, 12.215]]
+
+[[squares]]
+name = "K11"
+row = 11
+column = 11
+starting_hares = 500
+starting_brown_share = 68.72107
+snowy_winter_weeks = 15.551
+snow_changes = [[1961, 15.371], [1971, 14.965], [1981, 14.837], [1991, 15.261], [2001, 14.725], [2011, 14.481], [2021, 14.939]]
+
+[[squares]]
+name = "K12"
+row = 11
+column = 12
+starting_hares = 500
+starting_brown_share = 60.50944
+snowy_winter_weeks = 15.893
+snow_changes = [[1961, 15.903], [1971, 15.73], [1981, 15.795], [1991, 15.872], [2001, 15.653], [2011, 15.521], [2021, 15.832]]
+
+[[squares]]
+name = "K13"
+row = 11
+column = 13
+starting_hares = 500
+starting_brown_share = 52.83741
+snowy_winter_weeks = 15.992
+snow_changes = [[1961, 15.992], [1971, 15.971], [1981, 15.992], [1991, 15.993], [2001, 15.899], [2011, 15.956], [2021, 15.991]]
+
+[[squares]]
+name = "K14"
+row = 11
+column = 14
+starting_hares = 500
+starting_brown_share = 44.20604
+snowy_winter_weeks = 15.994
+snow_changes = [[1961, 15.994], [1971, 15.993], [1981, 15.994], [1991, 15.994], [2001, 15.987], [2011, 15.993], [2021, 15.994]]
+
+[[squares]]
+name = "K15"
+row = 11
+column = 15
+starting_hares = 500
+starting_brown_share = 41.16701
+snowy_winter_weeks = 15.996
+snow_changes = [[1961, 15.996], [1971, 15.996], [1981, 15.996], [1991, 15.996], [2001, 15.996], [2011, 15.996], [2021, 15.996]]
+
+[[squares]]
+name = "K16"
+row = 11
+column = 16
+starting_hares = 500
+starting_brown_share = 37.30597
+snowy_winter_weeks = 15.993
+snow_changes = [[1961, 15.993], [1971, 15.992], [1981, 15.993], [1991, 15.993], [2001, 15.993], [2011, 15.992], [2021, 15.993]]
+
+[[squares]]
+name = "K17"
+row = 11
+column = 17
+starting_hares = 500
+starting_brown_share = 30.94069
+snowy_winter_weeks = 15.966
+snow_changes = [[1961, 15.966], [1971, 15.961], [1981, 15.966], [1991, 15.966], [2001, 15.965], [2011, 15.964], [2021, 15.966]]
+
+[[squares]]
+name = "K18"
+row = 11
+column = 18
+starting_hares = 500
+starting_brown_share = 27.28615
+snowy_winter_weeks = 15.837
+snow_changes = [[1961, 15.835], [1971, 15.816], [1981, 15.837], [1991, 15.837], [2001, 15.82], [2011, 15.832], [2021, 15.837]]
+
+[[squares]]
+name = "K19"
+row = 11
+column = 19
+starting_hares = 500
+starting_brown_share = 22.53602
+snowy_winter_weeks = 15.273
+snow_changes = [[1961, 15.261], [1971, 15.221], [1981, 15.273], [1991, 15.273], [2001, 15.216], [2011, 15.261], [2021, 15.273]]
+
+[[squares]]
+name = "K20"
+row = 11
+column = 20
+starting_hares = 500
+starting_brown_share = 11.79213
+snowy_winter_weeks = 14.664
+snow_changes = [[1961, 14.63], [1971, 14.517], [1981, 14.658], [1991, 14.664], [2001, 14.503], [2011, 14.635], [2021, 14.65]]
+
+[[squares]]
+name = "K21"
+row = 11
+column = 21
+starting_hares = 500
+starting_brown_share = 10.35201
+snowy_winter_weeks = 14.779
+snow_changes = [[1961, 14.724], [1971, 14.535], [1981, 14.765], [1991, 14.778], [2001, 14.49], [2011, 14.717], [2021, 14.746]]
+
+[[squares]]
+name = "K22"
+row = 11
+column = 22
+starting_hares = 500
+starting_brown_share = 11.38873
+snowy_winter_weeks = 15.136
+snow_changes = [[1961, 15.041], [1971, 14.64], [1981, 14.972], [1991, 15.086], [2001, 14.635], [2011, 14.931], [2021, 14.865]]
+
+[[squares]]
+name = "K23"
+row = 11
+column = 23
+starting_hares = 500
+starting_brown_share = 7.56303
+snowy_winter_weeks = 15.606
+snow_changes = [[1961, 15.397], [1971, 14.664], [1981, 15.022], [1991, 15.36], [2001, 14.747], [2011, 15.094], [2021, 14.589]]
+
+[[squares]]
+name = "K24"
+row = 11
+column = 24
+starting_hares = 500
+starting_brown_share = 5.86717
+snowy_winter_weeks = 15.087
+snow_changes = [[1961, 14.617], [1971, 13.817], [1981, 13.948], [1991, 14.397], [2001, 13.765], [2011, 13.991], [2021, 13.089]]
+
+[[squares]]
+name = "K25"
+row = 11
+column = 25
+starting_hares = 500
+starting_brown_share = 5.85514
+snowy_winter_weeks = 14.852
+snow_changes = [[1961, 13.799], [1971, 13.249], [1981, 12.963], [1991, 13.417], [2001, 12.819], [2011, 12.546], [2021, 11.639]]
+
+[[squares]]
+name = "K26"
+row = 11
+column = 26
+starting_hares = 500
+starting_brown_share = 5.34643
+snowy_winter_weeks = 14.725
+snow_changes = [[1961, 12.884], [1971, 12.753], [1981, 11.977], [1991, 12.295], [2001, 11.944], [2011, 11.035], [2021, 10.282]]
+
+[[squares]]
+name = "K27"
+row = 11
+column = 27
+starting_hares = 500
+starting_brown_share = 5.45443
+snowy_winter_weeks = 14.807
+snow_changes = [[1961, 12.743], [1971, 12.733], [1981, 11.756], [1991, 11.993], [2001, 11.904], [2011, 10.856], [2021, 9.989]]
+
+[[squares]]
+name = "K28"
+row = 11
+column = 28
+starting_hares = 500
+starting_brown_share = 6.30558
+snowy_winter_weeks = 14.528
+snow_changes = [[1961, 12.462], [1971, 12.391], [1981, 11.393], [1991, 11.551], [2001, 11.751], [2011, 10.643], [2021, 9.676]]
+
+[[squares]]
+name = "K29"
+row = 11
+column = 29
+starting_hares = 500
+starting_brown_share = 7.11799
+snowy_winter_weeks = 14.198
+snow_changes = [[1961, 12.098], [1971, 11.986], [1981, 10.962], [1991, 11.022], [2001, 11.557], [2011, 10.319], [2021, 9.382]]
+
+[[squares]]
+name = "K30"
+row = 11
+column = 30
+starting_hares = 500
+starting_brown_share = 7.93948
+snowy_winter_weeks = 14.05
+snow_changes = [[1961, 12.015], [1971, 11.87], [1981, 10.82], [1991, 10.948], [2001, 11.552], [2011, 10.311], [2021, 9.488]]
+
+[[squares]]
+name = "L1"
+row = 12
+column = 1
+starting_hares = 500
+starting_brown_share = 90.34948
+snowy_winter_weeks = 7.076
+snow_changes = [[1961, 5.801], [1971, 5.793], [1981, 4.803], [1991, 4.594], [2001, 4.356], [2011, 4.62], [2021, 4.555]]
+
+[[squares]]
+name = "L2"
+row = 12
+column = 2
+starting_hares = 500
+starting_brown_share = 90.82966
+snowy_winter_weeks = 3.282
+snow_changes = [[1961, 2.512], [1971, 2.43], [1981, 2.122], [1991, 1.822], [2001, 1.603], [2011, 1.761], [2021, 1.749]]
+
+[[squares]]
+name = "L5"
+row = 12
+column = 5
+starting_hares = 500
+starting_brown_share = 90.91205
+snowy_winter_weeks = 1.156
+snow_changes = [[1961, 0.887], [1971, 0.675], [1981, 0.909], [1991, 0.507], [2001, 0.454], [2011, 0.513], [2021, 0.5]]
+
+[[squares]]
+name = "L6"
+row = 12
+column = 6
+starting_hares = 500
+starting_brown_share = 90.0314
+snowy_winter_weeks = 2.243
+snow_changes = [[1961, 1.85], [1971, 1.336], [1981, 1.535], [1991, 1.065], [2001, 1.108], [2011, 1.199], [2021, 1.318]]
+
+[[squares]]
+name = "L7"
+row = 12
+column = 7
+starting_hares = 500
+starting_brown_share = 91.2511
+snowy_winter_weeks = 3.165
+snow_changes = [[1961, 2.698], [1971, 1.987], [1981, 2.097], [1991, 1.583], [2001, 1.701], [2011, 1.792], [2021, 1.85]]
+
+[[squares]]
+name = "L8"
+row = 12
+column = 8
+starting_hares = 500
+starting_brown_share = 89.94664
+snowy_winter_weeks = 4.884
+snow_changes = [[1961, 4.281], [1971, 3.552], [1981, 3.282], [1991, 2.713], [2001, 3.035], [2011, 3.069], [2021, 2.851]]
+
+[[squares]]
+name = "L9"
+row = 12
+column = 9
+starting_hares = 500
+starting_brown_share = 88.45825
+snowy_winter_weeks = 9.259
+snow_changes = [[1961, 8.208], [1971, 7.889], [1981, 6.662], [1991, 6.284], [2001, 6.747], [2011, 6.69], [2021, 6.045]]
+
+[[squares]]
+name = "L10"
+row = 12
+column = 10
+starting_hares = 500
+starting_brown_share = 82.48101
+snowy_winter_weeks = 13.253
+snow_changes = [[1961, 12.115], [1971, 12.072], [1981, 10.838], [1991, 11.21], [2001, 10.893], [2011, 11.056], [2021, 10.298]]
+
+[[squares]]
+name = "L11"
+row = 12
+column = 11
+starting_hares = 500
+starting_brown_share = 69.64775
+snowy_winter_weeks = 15.32
+snow_changes = [[1961, 14.843], [1971, 14.592], [1981, 14.175], [1991, 14.742], [2001, 14.11], [2011, 14.068], [2021, 14.049]]
+
+[[squares]]
+name = "L12"
+row = 12
+column = 12
+starting_hares = 500
+starting_brown_share = 59.86715
+snowy_winter_weeks = 15.879
+snow_changes = [[1961, 15.884], [1971, 15.624], [1981, 15.637], [1991, 15.812], [2001, 15.57], [2011, 15.377], [2021, 15.727]]
+
+[[squares]]
+name = "L13"
+row = 12
+column = 13
+starting_hares = 500
+starting_brown_share = 52.8323
+snowy_winter_weeks = 15.98
+snow_changes = [[1961, 15.981], [1971, 15.931], [1981, 15.953], [1991, 15.974], [2001, 15.856], [2011, 15.891], [2021, 15.964]]
+
+[[squares]]
+name = "L14"
+row = 12
+column = 14
+starting_hares = 500
+starting_brown_share = 43.95049
+snowy_winter_weeks = 15.991
+snow_changes = [[1961, 15.991], [1971, 15.988], [1981, 15.991], [1991, 15.991], [2001, 15.977], [2011, 15.982], [2021, 15.991]]
+
+[[squares]]
+name = "L15"
+row = 12
+column = 15
+starting_hares = 500
+starting_brown_share = 40.50057
+snowy_winter_weeks = 15.992
+snow_changes = [[1961, 15.992], [1971, 15.99], [1981, 15.992], [1991, 15.992], [2001, 15.988], [2011, 15.985], [2021, 15.992]]
+
+[[squares]]
+name = "L16"
+row = 12
+column = 16
+starting_hares = 500
+starting_brown_share = 35.81976
+snowy_winter_weeks = 15.957
+snow_changes = [[1961, 15.957], [1971, 15.947], [1981, 15.957], [1991, 15.957], [2001, 15.933], [2011, 15.944], [2021, 15.957]]
+
+[[squares]]
+name = "L17"
+row = 12
+column = 17
+starting_hares = 500
+starting_brown_share = 29.314
+snowy_winter_weeks = 15.9
+snow_changes = [[1961, 15.898], [1971, 15.874], [1981, 15.9], [1991, 15.9], [2001, 15.844], [2011, 15.879], [2021, 15.9]]
+
+[[squares]]
+name = "L18"
+row = 12
+column = 18
+starting_hares = 500
+starting_brown_share = 26.72483
+snowy_winter_weeks = 15.895
+snow_changes = [[1961, 15.886], [1971, 15.84], [1981, 15.894], [1991, 15.895], [2001, 15.8], [2011, 15.867], [2021, 15.894]]
+
+[[squares]]
+name = "L19"
+row = 12
+column = 19
+starting_hares = 500
+starting_brown_share = 19.74276
+snowy_winter_weeks = 15.833
+snow_changes = [[1961, 15.806], [1971, 15.706], [1981, 15.826], [1991, 15.833], [2001, 15.673], [2011, 15.795], [2021, 15.825]]
+
+[[squares]]
+name = "L20"
+row = 12
+column = 20
+starting_hares = 500
+starting_brown_share = 18.92962
+snowy_winter_weeks = 15.429
+snow_changes = [[1961, 15.374], [1971, 15.129], [1981, 15.382], [1991, 15.428], [2001, 15.131], [2011, 15.343], [2021, 15.387]]
+
+[[squares]]
+name = "L21"
+row = 12
+column = 21
+starting_hares = 500
+starting_brown_share = 10.26209
+snowy_winter_weeks = 14.575
+snow_changes = [[1961, 14.5], [1971, 14.143], [1981, 14.468], [1991, 14.558], [2001, 14.163], [2011, 14.416], [2021, 14.479]]
+
+[[squares]]
+name = "L22"
+row = 12
+column = 22
+starting_hares = 500
+starting_brown_share = 7.05583
+snowy_winter_weeks = 14.155
+snow_changes = [[1961, 14.002], [1971, 13.508], [1981, 13.832], [1991, 14.029], [2001, 13.547], [2011, 13.82], [2021, 13.718]]
+
+[[squares]]
+name = "L23"
+row = 12
+column = 23
+starting_hares = 500
+starting_brown_share = 6.64821
+snowy_winter_weeks = 15.283
+snow_changes = [[1961, 14.872], [1971, 14.117], [1981, 14.356], [1991, 14.795], [2001, 14.125], [2011, 14.425], [2021, 13.856]]
+
+[[squares]]
+name = "L24"
+row = 12
+column = 24
+starting_hares = 500
+starting_brown_share = 5.36741
+snowy_winter_weeks = 15.117
+snow_changes = [[1961, 14.288], [1971, 13.607], [1981, 13.559], [1991, 14.05], [2001, 13.404], [2011, 13.409], [2021, 12.633]]
+
+[[squares]]
+name = "L25"
+row = 12
+column = 25
+starting_hares = 500
+starting_brown_share = 5.8265
+snowy_winter_weeks = 15.23
+snow_changes = [[1961, 13.587], [1971, 13.356], [1981, 12.82], [1991, 13.254], [2001, 12.717], [2011, 12.151], [2021, 11.389]]
+
+[[squares]]
+name = "L26"
+row = 12
+column = 26
+starting_hares = 500
+starting_brown_share = 5.31747
+snowy_winter_weeks = 14.591
+snow_changes = [[1961, 12.359], [1971, 12.388], [1981, 11.493], [1991, 11.646], [2001, 11.595], [2011, 10.337], [2021, 9.688]]
+
+[[squares]]
+name = "L27"
+row = 12
+column = 27
+starting_hares = 500
+starting_brown_share = 5.51765
+snowy_winter_weeks = 14.289
+snow_changes = [[1961, 11.995], [1971, 11.98], [1981, 11.029], [1991, 11.002], [2001, 11.334], [2011, 9.926], [2021, 9.151]]
+
+[[squares]]
+name = "L28"
+row = 12
+column = 28
+starting_hares = 500
+starting_brown_share = 6.18864
+snowy_winter_weeks = 13.95
+snow_changes = [[1961, 11.71], [1971, 11.585], [1981, 10.698], [1991, 10.54], [2001, 11.187], [2011, 9.731], [2021, 8.834]]
+
+[[squares]]
+name = "L29"
+row = 12
+column = 29
+starting_hares = 500
+starting_brown_share = 6.93667
+snowy_winter_weeks = 12.965
+snow_changes = [[1961, 10.906], [1971, 10.717], [1981, 9.9], [1991, 9.675], [2001, 10.551], [2011, 9.107], [2021, 8.266]]
+
+[[squares]]
+name = "L30"
+row = 12
+column = 30
+starting_hares = 500
+starting_brown_share = 7.68613
+snowy_winter_weeks = 12.346
+snow_changes = [[1961, 10.445], [1971, 10.252], [1981, 9.421], [1991, 9.209], [2001, 10.146], [2011, 8.784], [2021, 7.993]]
+
+[[squares]]
+name = "M1"
+row = 13
+column = 1
+starting_hares = 500
+starting_brown_share = 88.96135
+snowy_winter_weeks = 9.026
+snow_changes = [[1961, 7.63], [1971, 7.685], [1981, 6.475], [1991, 6.205], [2001, 6.031], [2011, 6.15], [2021, 5.422]]
+
+[[squares]]
+name = "M2"
+row = 13
+column = 2
+starting_hares = 500
+starting_brown_share = 89.48657
+snowy_winter_weeks = 3.823
+snow_changes = [[1961, 3.007], [1971, 2.968], [1981, 2.533], [1991, 2.152], [2001, 1.987], [2011, 2.123], [2021, 1.949]]
+
+[[squares]]
+name = "M3"
+row = 13
+column = 3
+starting_hares = 500
+starting_brown_share = 89.95783
+snowy_winter_weeks = 2.217
+snow_changes = [[1961, 1.685], [1971, 1.569], [1981, 1.475], [1991, 1.112], [2001, 0.975], [2011, 1.082], [2021, 1.054]]
+
+[[squares]]
+name = "M4"
+row = 13
+column = 4
+starting_hares = 500
+starting_brown_share = 89.83065
+snowy_winter_weeks = 2.007
+snow_changes = [[1961, 1.56], [1971, 1.346], [1981, 1.261], [1991, 0.948], [2001, 0.808], [2011, 0.893], [2021, 0.887]]
+
+[[squares]]
+name = "M6"
+row = 13
+column = 6
+starting_hares = 500
+starting_brown_share = 87.02142
+snowy_winter_weeks = 1.82
+snow_changes = [[1961, 1.479], [1971, 1.044], [1981, 1.251], [1991, 0.784], [2001, 0.818], [2011, 0.902], [2021, 0.954]]
+
+[[squares]]
+name = "M7"
+row = 13
+column = 7
+starting_hares = 500
+starting_brown_share = 89.60418
+snowy_winter_weeks = 2.673
+snow_changes = [[1961, 2.258], [1971, 1.6], [1981, 1.765], [1991, 1.199], [2001, 1.32], [2011, 1.426], [2021, 1.428]]
+
+[[squares]]
+name = "M8"
+row = 13
+column = 8
+starting_hares = 500
+starting_brown_share = 89.05953
+snowy_winter_weeks = 4.162
+snow_changes = [[1961, 3.626], [1971, 2.944], [1981, 2.797], [1991, 2.155], [2001, 2.462], [2011, 2.572], [2021, 2.36]]
+
+[[squares]]
+name = "M9"
+row = 13
+column = 9
+starting_hares = 500
+starting_brown_share = 90.05151
+snowy_winter_weeks = 8.142
+snow_changes = [[1961, 7.225], [1971, 6.877], [1981, 5.793], [1991, 5.18], [2001, 5.784], [2011, 5.827], [2021, 5.044]]
+
+[[squares]]
+name = "M10"
+row = 13
+column = 10
+starting_hares = 500
+starting_brown_share = 88.78765
+snowy_winter_weeks = 12.79
+snow_changes = [[1961, 11.615], [1971, 11.624], [1981, 10.206], [1991, 10.279], [2001, 10.239], [2011, 10.436], [2021, 9.362]]
+
+[[squares]]
+name = "M11"
+row = 13
+column = 11
+starting_hares = 500
+starting_brown_share = 73.90702
+snowy_winter_weeks = 15.43
+snow_changes = [[1961, 14.81], [1971, 14.62], [1981, 14.07], [1991, 14.649], [2001, 13.916], [2011, 14.054], [2021, 13.729]]
+
+[[squares]]
+name = "M12"
+row = 13
+column = 12
+starting_hares = 500
+starting_brown_share = 65.21314
+snowy_winter_weeks = 15.958
+snow_changes = [[1961, 15.951], [1971, 15.615], [1981, 15.609], [1991, 15.855], [2001, 15.547], [2011, 15.281], [2021, 15.717]]
+
+[[squares]]
+name = "M13"
+row = 13
+column = 13
+starting_hares = 500
+starting_brown_share = 55.61061
+snowy_winter_weeks = 15.98
+snow_changes = [[1961, 15.98], [1971, 15.884], [1981, 15.921], [1991, 15.971], [2001, 15.799], [2011, 15.786], [2021, 15.926]]
+
+[[squares]]
+name = "M14"
+row = 13
+column = 14
+starting_hares = 500
+starting_brown_share = 44.94935
+snowy_winter_weeks = 15.99
+snow_changes = [[1961, 15.989], [1971, 15.981], [1981, 15.989], [1991, 15.99], [2001, 15.948], [2011, 15.963], [2021, 15.988]]
+
+[[squares]]
+name = "M15"
+row = 13
+column = 15
+starting_hares = 500
+starting_brown_share = 41.81889
+snowy_winter_weeks = 15.989
+snow_changes = [[1961, 15.989], [1971, 15.983], [1981, 15.989], [1991, 15.989], [2001, 15.978], [2011, 15.972], [2021, 15.989]]
+
+[[squares]]
+name = "M16"
+row = 13
+column = 16
+starting_hares = 500
+starting_brown_share = 36.62251
+snowy_winter_weeks = 15.846
+snow_changes = [[1961, 15.846], [1971, 15.823], [1981, 15.846], [1991, 15.846], [2001, 15.788], [2011, 15.817], [2021, 15.846]]
+
+[[squares]]
+name = "M17"
+row = 13
+column = 17
+starting_hares = 500
+starting_brown_share = 28.5528
+snowy_winter_weeks = 15.708
+snow_changes = [[1961, 15.701], [1971, 15.644], [1981, 15.707], [1991, 15.708], [2001, 15.563], [2011, 15.662], [2021, 15.703]]
+
+[[squares]]
+name = "M18"
+row = 13
+column = 18
+starting_hares = 500
+starting_brown_share = 24.03239
+snowy_winter_weeks = 15.768
+snow_changes = [[1961, 15.746], [1971, 15.629], [1981, 15.759], [1991, 15.768], [2001, 15.55], [2011, 15.707], [2021, 15.752]]
+
+[[squares]]
+name = "M19"
+row = 13
+column = 19
+starting_hares = 500
+starting_brown_share = 22.24043
+snowy_winter_weeks = 15.98
+snow_changes = [[1961, 15.935], [1971, 15.723], [1981, 15.947], [1991, 15.98], [2001, 15.691], [2011, 15.9], [2021, 15.943]]
+
+[[squares]]
+name = "M20"
+row = 13
+column = 20
+starting_hares = 500
+starting_brown_share = 13.82657
+snowy_winter_weeks = 15.911
+snow_changes = [[1961, 15.836], [1971, 15.424], [1981, 15.774], [1991, 15.892], [2001, 15.461], [2011, 15.73], [2021, 15.794]]
+
+[[squares]]
+name = "M21"
+row = 13
+column = 21
+starting_hares = 500
+starting_brown_share = 10.74473
+snowy_winter_weeks = 15.109
+snow_changes = [[1961, 14.982], [1971, 14.423], [1981, 14.805], [1991, 15.029], [2001, 14.509], [2011, 14.789], [2021, 14.769]]
+
+[[squares]]
+name = "M22"
+row = 13
+column = 22
+starting_hares = 500
+starting_brown_share = 6.37562
+snowy_winter_weeks = 13.932
+snow_changes = [[1961, 13.665], [1971, 13.053], [1981, 13.344], [1991, 13.67], [2001, 13.122], [2011, 13.393], [2021, 13.101]]
+
+[[squares]]
+name = "M23"
+row = 13
+column = 23
+starting_hares = 500
+starting_brown_share = 5.8243
+snowy_winter_weeks = 15.014
+snow_changes = [[1961, 14.344], [1971, 13.573], [1981, 13.687], [1991, 14.194], [2001, 13.502], [2011, 13.69], [2021, 13.145]]
+
+[[squares]]
+name = "M24"
+row = 13
+column = 24
+starting_hares = 500
+starting_brown_share = 5.8279
+snowy_winter_weeks = 15.402
+snow_changes = [[1961, 14.095], [1971, 13.623], [1981, 13.348], [1991, 13.879], [2001, 13.22], [2011, 12.992], [2021, 12.465]]
+
+[[squares]]
+name = "M25"
+row = 13
+column = 25
+starting_hares = 500
+starting_brown_share = 5.01694
+snowy_winter_weeks = 15.302
+snow_changes = [[1961, 13.212], [1971, 13.25], [1981, 12.461], [1991, 12.832], [2001, 12.454], [2011, 11.624], [2021, 11.069]]
+
+[[squares]]
+name = "M26"
+row = 13
+column = 26
+starting_hares = 500
+starting_brown_share = 5.56722
+snowy_winter_weeks = 14.377
+snow_changes = [[1961, 12.01], [1971, 12.057], [1981, 11.142], [1991, 11.143], [2001, 11.377], [2011, 9.972], [2021, 9.293]]
+
+[[squares]]
+name = "M27"
+row = 13
+column = 27
+starting_hares = 500
+starting_brown_share = 6.03553
+snowy_winter_weeks = 13.614
+snow_changes = [[1961, 11.299], [1971, 11.21], [1981, 10.368], [1991, 10.132], [2001, 10.785], [2011, 9.243], [2021, 8.504]]
+
+[[squares]]
+name = "M28"
+row = 13
+column = 28
+starting_hares = 500
+starting_brown_share = 5.79372
+snowy_winter_weeks = 12.821
+snow_changes = [[1961, 10.664], [1971, 10.564], [1981, 9.775], [1991, 9.397], [2001, 10.305], [2011, 8.823], [2021, 8.036]]
+
+[[squares]]
+name = "M29"
+row = 13
+column = 29
+starting_hares = 500
+starting_brown_share = 6.86436
+snowy_winter_weeks = 11.161
+snow_changes = [[1961, 9.401], [1971, 9.301], [1981, 8.595], [1991, 8.18], [2001, 9.187], [2011, 7.884], [2021, 7.11]]
+
+[[squares]]
+name = "M30"
+row = 13
+column = 30
+starting_hares = 500
+starting_brown_share = 7.62464
+snowy_winter_weeks = 10.812
+snow_changes = [[1961, 9.098], [1971, 9.055], [1981, 8.277], [1991, 7.762], [2001, 8.927], [2011, 7.676], [2021, 6.696]]
+
+[[squares]]
+name = "N1"
+row = 14
+column = 1
+starting_hares = 500
+starting_brown_share = 88.36489
+snowy_winter_weeks = 8.377
+snow_changes = [[1961, 7.151], [1971, 7.088], [1981, 5.965], [1991, 5.851], [2001, 5.733], [2011, 5.679], [2021, 4.974]]
+
+[[squares]]
+name = "N3"
+row = 14
+column = 3
+starting_hares = 500
+starting_brown_share = 88.52077
+snowy_winter_weeks = 2.15
+snow_changes = [[1961, 1.7], [1971, 1.55], [1981, 1.377], [1991, 1.039], [2001, 0.929], [2011, 0.998], [2021, 0.969]]
+
+[[squares]]
+name = "N4"
+row = 14
+column = 4
+starting_hares = 500
+starting_brown_share = 87.86287
+snowy_winter_weeks = 2.112
+snow_changes = [[1961, 1.663], [1971, 1.451], [1981, 1.297], [1991, 0.992], [2001, 0.858], [2011, 0.933], [2021, 0.926]]
+
+[[squares]]
+name = "N6"
+row = 14
+column = 6
+starting_hares = 500
+starting_brown_share = 84.83153
+snowy_winter_weeks = 1.714
+snow_changes = [[1961, 1.429], [1971, 0.992], [1981, 1.149], [1991, 0.692], [2001, 0.746], [2011, 0.837], [2021, 0.804]]
+
+[[squares]]
+name = "N7"
+row = 14
+column = 7
+starting_hares = 500
+starting_brown_share = 87.94133
+snowy_winter_weeks = 2.602
+snow_changes = [[1961, 2.238], [1971, 1.603], [1981, 1.689], [1991, 1.096], [2001, 1.263], [2011, 1.395], [2021, 1.294]]
+
+[[squares]]
+name = "N8"
+row = 14
+column = 8
+starting_hares = 500
+starting_brown_share = 89.81045
+snowy_winter_weeks = 4.062
+snow_changes = [[1961, 3.574], [1971, 2.913], [1981, 2.698], [1991, 2.012], [2001, 2.351], [2011, 2.52], [2021, 2.23]]
+
+[[squares]]
+name = "N9"
+row = 14
+column = 9
+starting_hares = 500
+starting_brown_share = 90.3065
+snowy_winter_weeks = 8.361
+snow_changes = [[1961, 7.478], [1971, 7.185], [1981, 6.04], [1991, 5.389], [2001, 5.945], [2011, 6.117], [2021, 5.246]]
+
+[[squares]]
+name = "N10"
+row = 14
+column = 10
+starting_hares = 500
+starting_brown_share = 78.15385
+snowy_winter_weeks = 13.128
+snow_changes = [[1961, 12.031], [1971, 12.082], [1981, 10.729], [1991, 10.752], [2001, 10.611], [2011, 10.902], [2021, 9.862]]
+
+[[squares]]
+name = "N11"
+row = 14
+column = 11
+starting_hares = 500
+starting_brown_share = 73.29023
+snowy_winter_weeks = 15.48
+snow_changes = [[1961, 15.05], [1971, 14.736], [1981, 14.389], [1991, 14.782], [2001, 14.096], [2011, 14.199], [2021, 14.108]]
+
+[[squares]]
+name = "N12"
+row = 14
+column = 12
+starting_hares = 500
+starting_brown_share = 68.12519
+snowy_winter_weeks = 15.953
+snow_changes = [[1961, 15.947], [1971, 15.597], [1981, 15.629], [1991, 15.86], [2001, 15.5], [2011, 15.267], [2021, 15.709]]
+
+[[squares]]
+name = "N13"
+row = 14
+column = 13
+starting_hares = 500
+starting_brown_share = 55.82473
+snowy_winter_weeks = 15.996
+snow_changes = [[1961, 15.993], [1971, 15.878], [1981, 15.941], [1991, 15.993], [2001, 15.789], [2011, 15.747], [2021, 15.904]]
+
+[[squares]]
+name = "N14"
+row = 14
+column = 14
+starting_hares = 500
+starting_brown_share = 43.90424
+snowy_winter_weeks = 15.989
+snow_changes = [[1961, 15.989], [1971, 15.972], [1981, 15.988], [1991, 15.989], [2001, 15.918], [2011, 15.948], [2021, 15.982]]
+
+[[squares]]
+name = "N15"
+row = 14
+column = 15
+starting_hares = 500
+starting_brown_share = 40.03638
+snowy_winter_weeks = 15.993
+snow_changes = [[1961, 15.993], [1971, 15.983], [1981, 15.993], [1991, 15.993], [2001, 15.978], [2011, 15.974], [2021, 15.993]]
+
+[[squares]]
+name = "N16"
+row = 14
+column = 16
+starting_hares = 500
+starting_brown_share = 35.85334
+snowy_winter_weeks = 15.782
+snow_changes = [[1961, 15.782], [1971, 15.754], [1981, 15.782], [1991, 15.782], [2001, 15.719], [2011, 15.753], [2021, 15.782]]
+
+[[squares]]
+name = "N17"
+row = 14
+column = 17
+starting_hares = 500
+starting_brown_share = 30.52148
+snowy_winter_weeks = 15.614
+snow_changes = [[1961, 15.599], [1971, 15.489], [1981, 15.608], [1991, 15.614], [2001, 15.413], [2011, 15.558], [2021, 15.593]]
+
+[[squares]]
+name = "N18"
+row = 14
+column = 18
+starting_hares = 500
+starting_brown_share = 24.06049
+snowy_winter_weeks = 15.716
+snow_changes = [[1961, 15.677], [1971, 15.429], [1981, 15.673], [1991, 15.715], [2001, 15.372], [2011, 15.608], [2021, 15.657]]
+
+[[squares]]
+name = "N19"
+row = 14
+column = 19
+starting_hares = 500
+starting_brown_share = 19.67444
+snowy_winter_weeks = 16.0
+snow_changes = [[1961, 15.94], [1971, 15.577], [1981, 15.899], [1991, 15.989], [2001, 15.553], [2011, 15.829], [2021, 15.897]]
+
+[[squares]]
+name = "N20"
+row = 14
+column = 20
+starting_hares = 500
+starting_brown_share = 11.47718
+snowy_winter_weeks = 15.947
+snow_changes = [[1961, 15.844], [1971, 15.295], [1981, 15.678], [1991, 15.877], [2001, 15.344], [2011, 15.643], [2021, 15.664]]
+
+[[squares]]
+name = "N21"
+row = 14
+column = 21
+starting_hares = 500
+starting_brown_share = 8.11122
+snowy_winter_weeks = 15.491
+snow_changes = [[1961, 15.26], [1971, 14.569], [1981, 14.935], [1991, 15.29], [2001, 14.696], [2011, 14.989], [2021, 14.72]]
+
+[[squares]]
+name = "N22"
+row = 14
+column = 22
+starting_hares = 500
+starting_brown_share = 6.45895
+snowy_winter_weeks = 14.788
+snow_changes = [[1961, 14.3], [1971, 13.59], [1981, 13.807], [1991, 14.3], [2001, 13.629], [2011, 13.859], [2021, 13.307]]
+
+[[squares]]
+name = "N23"
+row = 14
+column = 23
+starting_hares = 500
+starting_brown_share = 5.68556
+snowy_winter_weeks = 15.1
+snow_changes = [[1961, 14.049], [1971, 13.436], [1981, 13.342], [1991, 13.895], [2001, 13.21], [2011, 13.087], [2021, 12.621]]
+
+[[squares]]
+name = "N24"
+row = 14
+column = 24
+starting_hares = 500
+starting_brown_share = 5.5175
+snowy_winter_weeks = 15.534
+snow_changes = [[1961, 13.736], [1971, 13.574], [1981, 13.013], [1991, 13.541], [2001, 12.98], [2011, 12.402], [2021, 12.095]]
+
+[[squares]]
+name = "N25"
+row = 14
+column = 25
+starting_hares = 500
+starting_brown_share = 4.97992
+snowy_winter_weeks = 15.107
+snow_changes = [[1961, 12.84], [1971, 12.99], [1981, 12.032], [1991, 12.289], [2001, 12.17], [2011, 11.07], [2021, 10.825]]
+
+[[squares]]
+name = "N26"
+row = 14
+column = 26
+starting_hares = 500
+starting_brown_share = 4.76351
+snowy_winter_weeks = 13.876
+snow_changes = [[1961, 11.578], [1971, 11.613], [1981, 10.651], [1991, 10.575], [2001, 11.013], [2011, 9.47], [2021, 8.949]]
+
+[[squares]]
+name = "N27"
+row = 14
+column = 27
+starting_hares = 500
+starting_brown_share = 5.52523
+snowy_winter_weeks = 12.813
+snow_changes = [[1961, 10.643], [1971, 10.641], [1981, 9.747], [1991, 9.402], [2001, 10.214], [2011, 8.654], [2021, 8.051]]
+
+[[squares]]
+name = "N28"
+row = 14
+column = 28
+starting_hares = 500
+starting_brown_share = 5.79689
+snowy_winter_weeks = 11.499
+snow_changes = [[1961, 9.583], [1971, 9.623], [1981, 8.791], [1991, 8.218], [2001, 9.282], [2011, 7.89], [2021, 7.192]]
+
+[[squares]]
+name = "N29"
+row = 14
+column = 29
+starting_hares = 500
+starting_brown_share = 6.39741
+snowy_winter_weeks = 10.079
+snow_changes = [[1961, 8.491], [1971, 8.512], [1981, 7.803], [1991, 7.072], [2001, 8.308], [2011, 7.103], [2021, 6.161]]
+
+[[squares]]
+name = "N30"
+row = 14
+column = 30
+starting_hares = 500
+starting_brown_share = 8.51566
+snowy_winter_weeks = 10.469
+snow_changes = [[1961, 8.728], [1971, 8.801], [1981, 8.05], [1991, 7.082], [2001, 8.571], [2011, 7.317], [2021, 5.939]]
+
+[[squares]]
+name = "O1"
+row = 15
+column = 1
+starting_hares = 500
+starting_brown_share = 88.87691
+snowy_winter_weeks = 7.343
+snow_changes = [[1961, 6.343], [1971, 6.155], [1981, 5.054], [1991, 5.043], [2001, 4.982], [2011, 4.906], [2021, 4.324]]
+
+[[squares]]
+name = "O3"
+row = 15
+column = 3
+starting_hares = 500
+starting_brown_share = 87.77847
+snowy_winter_weeks = 2.206
+snow_changes = [[1961, 1.803], [1971, 1.608], [1981, 1.272], [1991, 1.015], [2001, 0.922], [2011, 0.959], [2021, 0.959]]
+
+[[squares]]
+name = "O4"
+row = 15
+column = 4
+starting_hares = 500
+starting_brown_share = 87.276
+snowy_winter_weeks = 2.359
+snow_changes = [[1961, 1.926], [1971, 1.706], [1981, 1.364], [1991, 1.083], [2001, 0.981], [2011, 1.024], [2021, 1.019]]
+
+[[squares]]
+name = "O5"
+row = 15
+column = 5
+starting_hares = 500
+starting_brown_share = 82.27878
+snowy_winter_weeks = 1.121
+snow_changes = [[1961, 0.956], [1971, 0.581], [1981, 0.791], [1991, 0.421], [2001, 0.441], [2011, 0.489], [2021, 0.482]]
+
+[[squares]]
+name = "O6"
+row = 15
+column = 6
+starting_hares = 500
+starting_brown_share = 82.48718
+snowy_winter_weeks = 1.563
+snow_changes = [[1961, 1.362], [1971, 0.929], [1981, 1.056], [1991, 0.608], [2001, 0.692], [2011, 0.781], [2021, 0.717]]
+
+[[squares]]
+name = "O7"
+row = 15
+column = 7
+starting_hares = 500
+starting_brown_share = 87.5401
+snowy_winter_weeks = 2.308
+snow_changes = [[1961, 2.03], [1971, 1.481], [1981, 1.496], [1991, 0.913], [2001, 1.105], [2011, 1.249], [2021, 1.108]]
+
+[[squares]]
+name = "O8"
+row = 15
+column = 8
+starting_hares = 500
+starting_brown_share = 90.51539
+snowy_winter_weeks = 4.181
+snow_changes = [[1961, 3.715], [1971, 3.143], [1981, 2.771], [1991, 2.069], [2001, 2.444], [2011, 2.666], [2021, 2.271]]
+
+[[squares]]
+name = "O9"
+row = 15
+column = 9
+starting_hares = 500
+starting_brown_share = 91.64724
+snowy_winter_weeks = 8.533
+snow_changes = [[1961, 7.586], [1971, 7.413], [1981, 6.164], [1991, 5.504], [2001, 6.014], [2011, 6.263], [2021, 5.366]]
+
+[[squares]]
+name = "O10"
+row = 15
+column = 10
+starting_hares = 500
+starting_brown_share = 86.12784
+snowy_winter_weeks = 13.103
+snow_changes = [[1961, 12.07], [1971, 12.125], [1981, 10.815], [1991, 10.59], [2001, 10.621], [2011, 10.849], [2021, 10.029]]
+
+[[squares]]
+name = "O11"
+row = 15
+column = 11
+starting_hares = 500
+starting_brown_share = 71.20825
+snowy_winter_weeks = 15.375
+snow_changes = [[1961, 15.076], [1971, 14.685], [1981, 14.518], [1991, 14.726], [2001, 14.159], [2011, 14.167], [2021, 14.306]]
+
+[[squares]]
+name = "O12"
+row = 15
+column = 12
+starting_hares = 500
+starting_brown_share = 58.67201
+snowy_winter_weeks = 15.93
+snow_changes = [[1961, 15.918], [1971, 15.602], [1981, 15.671], [1991, 15.856], [2001, 15.547], [2011, 15.293], [2021, 15.687]]
+
+[[squares]]
+name = "O13"
+row = 15
+column = 13
+starting_hares = 500
+starting_brown_share = 61.19306
+snowy_winter_weeks = 15.962
+snow_changes = [[1961, 15.957], [1971, 15.847], [1981, 15.921], [1991, 15.955], [2001, 15.755], [2011, 15.742], [2021, 15.867]]
+
+[[squares]]
+name = "O14"
+row = 15
+column = 14
+starting_hares = 500
+starting_brown_share = 46.42885
+snowy_winter_weeks = 15.955
+snow_changes = [[1961, 15.954], [1971, 15.933], [1981, 15.955], [1991, 15.955], [2001, 15.884], [2011, 15.914], [2021, 15.943]]
+
+[[squares]]
+name = "O15"
+row = 15
+column = 15
+starting_hares = 500
+starting_brown_share = 38.76647
+snowy_winter_weeks = 15.979
+snow_changes = [[1961, 15.979], [1971, 15.962], [1981, 15.979], [1991, 15.979], [2001, 15.955], [2011, 15.96], [2021, 15.979]]
+
+[[squares]]
+name = "O16"
+row = 15
+column = 16
+starting_hares = 500
+starting_brown_share = 36.79004
+snowy_winter_weeks = 15.989
+snow_changes = [[1961, 15.988], [1971, 15.954], [1981, 15.989], [1991, 15.989], [2001, 15.924], [2011, 15.96], [2021, 15.987]]
+
+[[squares]]
+name = "O17"
+row = 15
+column = 17
+starting_hares = 500
+starting_brown_share = 30.79209
+snowy_winter_weeks = 15.995
+snow_changes = [[1961, 15.97], [1971, 15.786], [1981, 15.977], [1991, 15.994], [2001, 15.752], [2011, 15.927], [2021, 15.95]]
+
+[[squares]]
+name = "O18"
+row = 15
+column = 18
+starting_hares = 500
+starting_brown_share = 21.39898
+snowy_winter_weeks = 16.0
+snow_changes = [[1961, 15.947], [1971, 15.553], [1981, 15.894], [1991, 15.989], [2001, 15.516], [2011, 15.788], [2021, 15.878]]
+
+[[squares]]
+name = "O19"
+row = 15
+column = 19
+starting_hares = 500
+starting_brown_share = 17.08747
+snowy_winter_weeks = 15.999
+snow_changes = [[1961, 15.92], [1971, 15.385], [1981, 15.752], [1991, 15.934], [2001, 15.349], [2011, 15.609], [2021, 15.743]]
+
+[[squares]]
+name = "O20"
+row = 15
+column = 20
+starting_hares = 500
+starting_brown_share = 14.12961
+snowy_winter_weeks = 15.853
+snow_changes = [[1961, 15.672], [1971, 15.024], [1981, 15.389], [1991, 15.678], [2001, 15.088], [2011, 15.322], [2021, 15.278]]
+
+[[squares]]
+name = "O21"
+row = 15
+column = 21
+starting_hares = 500
+starting_brown_share = 7.65295
+snowy_winter_weeks = 15.475
+snow_changes = [[1961, 15.09], [1971, 14.326], [1981, 14.645], [1991, 15.109], [2001, 14.493], [2011, 14.711], [2021, 14.364]]
+
+[[squares]]
+name = "O22"
+row = 15
+column = 22
+starting_hares = 500
+starting_brown_share = 6.63942
+snowy_winter_weeks = 15.435
+snow_changes = [[1961, 14.598], [1971, 13.899], [1981, 13.967], [1991, 14.549], [2001, 13.87], [2011, 13.847], [2021, 13.456]]
+
+[[squares]]
+name = "O23"
+row = 15
+column = 23
+starting_hares = 500
+starting_brown_share = 5.37034
+snowy_winter_weeks = 15.679
+snow_changes = [[1961, 13.9], [1971, 13.719], [1981, 13.245], [1991, 13.834], [2001, 13.195], [2011, 12.615], [2021, 12.235]]
+
+[[squares]]
+name = "O24"
+row = 15
+column = 24
+starting_hares = 500
+starting_brown_share = 5.37053
+snowy_winter_weeks = 15.372
+snow_changes = [[1961, 13.165], [1971, 13.293], [1981, 12.4], [1991, 12.816], [2001, 12.556], [2011, 11.537], [2021, 11.235]]
+
+[[squares]]
+name = "O25"
+row = 15
+column = 25
+starting_hares = 500
+starting_brown_share = 5.27919
+snowy_winter_weeks = 14.587
+snow_changes = [[1961, 12.266], [1971, 12.47], [1981, 11.384], [1991, 11.475], [2001, 11.704], [2011, 10.264], [2021, 10.186]]
+
+[[squares]]
+name = "O26"
+row = 15
+column = 26
+starting_hares = 500
+starting_brown_share = 4.9454
+snowy_winter_weeks = 13.201
+snow_changes = [[1961, 11.026], [1971, 11.128], [1981, 10.124], [1991, 9.936], [2001, 10.565], [2011, 8.927], [2021, 8.575]]
+
+[[squares]]
+name = "O27"
+row = 15
+column = 27
+starting_hares = 500
+starting_brown_share = 5.10641
+snowy_winter_weeks = 11.9
+snow_changes = [[1961, 9.866], [1971, 9.995], [1981, 9.089], [1991, 8.522], [2001, 9.549], [2011, 7.933], [2021, 7.301]]
+
+[[squares]]
+name = "O28"
+row = 15
+column = 28
+starting_hares = 500
+starting_brown_share = 5.86659
+snowy_winter_weeks = 10.246
+snow_changes = [[1961, 8.548], [1971, 8.67], [1981, 7.926], [1991, 7.07], [2001, 8.34], [2011, 6.974], [2021, 6.167]]
+
+[[squares]]
+name = "O29"
+row = 15
+column = 29
+starting_hares = 500
+starting_brown_share = 6.36154
+snowy_winter_weeks = 9.09
+snow_changes = [[1961, 7.694], [1971, 7.705], [1981, 7.217], [1991, 6.194], [2001, 7.506], [2011, 6.364], [2021, 5.246]]
+
+[[squares]]
+name = "O30"
+row = 15
+column = 30
+starting_hares = 500
+starting_brown_share = 7.58264
+snowy_winter_weeks = 9.13
+snow_changes = [[1961, 7.712], [1971, 7.669], [1981, 7.36], [1991, 6.218], [2001, 7.471], [2011, 6.35], [2021, 4.943]]
+
+[[squares]]
+name = "P1"
+row = 16
+column = 1
+starting_hares = 500
+starting_brown_share = 88.61557
+snowy_winter_weeks = 6.988
+snow_changes = [[1961, 6.009], [1971, 5.816], [1981, 4.737], [1991, 4.661], [2001, 4.628], [2011, 4.407], [2021, 3.799]]
+
+[[squares]]
+name = "P2"
+row = 16
+column = 2
+starting_hares = 500
+starting_brown_share = 88.39259
+snowy_winter_weeks = 3.549
+snow_changes = [[1961, 3.004], [1971, 2.783], [1981, 2.023], [1991, 1.802], [2001, 1.7], [2011, 1.696], [2021, 1.539]]
+
+[[squares]]
+name = "P3"
+row = 16
+column = 3
+starting_hares = 500
+starting_brown_share = 87.48627
+snowy_winter_weeks = 2.335
+snow_changes = [[1961, 1.967], [1971, 1.694], [1981, 1.288], [1991, 1.014], [2001, 0.97], [2011, 1.005], [2021, 1.073]]
+
+[[squares]]
+name = "P4"
+row = 16
+column = 4
+starting_hares = 500
+starting_brown_share = 86.54032
+snowy_winter_weeks = 1.92
+snow_changes = [[1961, 1.62], [1971, 1.336], [1981, 1.086], [1991, 0.808], [2001, 0.79], [2011, 0.834], [2021, 0.869]]
+
+[[squares]]
+name = "P6"
+row = 16
+column = 6
+starting_hares = 500
+starting_brown_share = 84.29249
+snowy_winter_weeks = 1.643
+snow_changes = [[1961, 1.46], [1971, 1.004], [1981, 1.071], [1991, 0.613], [2001, 0.706], [2011, 0.812], [2021, 0.763]]
+
+[[squares]]
+name = "P7"
+row = 16
+column = 7
+starting_hares = 500
+starting_brown_share = 88.23416
+snowy_winter_weeks = 2.238
+snow_changes = [[1961, 1.996], [1971, 1.481], [1981, 1.424], [1991, 0.853], [2001, 1.045], [2011, 1.23], [2021, 1.093]]
+
+[[squares]]
+name = "P8"
+row = 16
+column = 8
+starting_hares = 500
+starting_brown_share = 91.11643
+snowy_winter_weeks = 3.721
+snow_changes = [[1961, 3.318], [1971, 2.784], [1981, 2.413], [1991, 1.699], [2001, 2.069], [2011, 2.332], [2021, 2.013]]
+
+[[squares]]
+name = "P9"
+row = 16
+column = 9
+starting_hares = 500
+starting_brown_share = 91.69291
+snowy_winter_weeks = 8.139
+snow_changes = [[1961, 7.364], [1971, 7.056], [1981, 5.925], [1991, 5.136], [2001, 5.741], [2011, 5.999], [2021, 5.147]]
+
+[[squares]]
+name = "P10"
+row = 16
+column = 10
+starting_hares = 500
+starting_brown_share = 87.12367
+snowy_winter_weeks = 12.86
+snow_changes = [[1961, 11.837], [1971, 11.971], [1981, 10.522], [1991, 10.375], [2001, 10.415], [2011, 10.773], [2021, 9.712]]
+
+[[squares]]
+name = "P11"
+row = 16
+column = 11
+starting_hares = 500
+starting_brown_share = 64.00149
+snowy_winter_weeks = 15.363
+snow_changes = [[1961, 15.001], [1971, 14.713], [1981, 14.326], [1991, 14.593], [2001, 14.102], [2011, 14.161], [2021, 14.258]]
+
+[[squares]]
+name = "P12"
+row = 16
+column = 12
+starting_hares = 500
+starting_brown_share = 57.24628
+snowy_winter_weeks = 15.871
+snow_changes = [[1961, 15.857], [1971, 15.572], [1981, 15.672], [1991, 15.805], [2001, 15.486], [2011, 15.329], [2021, 15.683]]
+
+[[squares]]
+name = "P13"
+row = 16
+column = 13
+starting_hares = 500
+starting_brown_share = 48.74978
+snowy_winter_weeks = 15.801
+snow_changes = [[1961, 15.796], [1971, 15.714], [1981, 15.796], [1991, 15.801], [2001, 15.617], [2011, 15.674], [2021, 15.749]]
+
+[[squares]]
+name = "P14"
+row = 16
+column = 14
+starting_hares = 500
+starting_brown_share = 43.05748
+snowy_winter_weeks = 15.832
+snow_changes = [[1961, 15.832], [1971, 15.804], [1981, 15.832], [1991, 15.832], [2001, 15.741], [2011, 15.805], [2021, 15.83]]
+
+[[squares]]
+name = "P15"
+row = 16
+column = 15
+starting_hares = 500
+starting_brown_share = 37.66695
+snowy_winter_weeks = 15.936
+snow_changes = [[1961, 15.935], [1971, 15.908], [1981, 15.936], [1991, 15.936], [2001, 15.887], [2011, 15.917], [2021, 15.936]]
+
+[[squares]]
+name = "P16"
+row = 16
+column = 16
+starting_hares = 500
+starting_brown_share = 34.63876
+snowy_winter_weeks = 15.989
+snow_changes = [[1961, 15.978], [1971, 15.928], [1981, 15.989], [1991, 15.989], [2001, 15.888], [2011, 15.958], [2021, 15.978]]
+
+[[squares]]
+name = "P17"
+row = 16
+column = 17
+starting_hares = 500
+starting_brown_share = 29.89807
+snowy_winter_weeks = 15.992
+snow_changes = [[1961, 15.956], [1971, 15.745], [1981, 15.972], [1991, 15.99], [2001, 15.722], [2011, 15.903], [2021, 15.925]]
+
+[[squares]]
+name = "P18"
+row = 16
+column = 18
+starting_hares = 500
+starting_brown_share = 16.9874
+snowy_winter_weeks = 15.996
+snow_changes = [[1961, 15.933], [1971, 15.456], [1981, 15.809], [1991, 15.94], [2001, 15.445], [2011, 15.661], [2021, 15.755]]
+
+[[squares]]
+name = "P19"
+row = 16
+column = 19
+starting_hares = 500
+starting_brown_share = 13.53799
+snowy_winter_weeks = 15.996
+snow_changes = [[1961, 15.865], [1971, 15.209], [1981, 15.547], [1991, 15.803], [2001, 15.18], [2011, 15.291], [2021, 15.376]]
+
+[[squares]]
+name = "P20"
+row = 16
+column = 20
+starting_hares = 500
+starting_brown_share = 12.78502
+snowy_winter_weeks = 15.8
+snow_changes = [[1961, 15.45], [1971, 14.709], [1981, 15.059], [1991, 15.423], [2001, 14.778], [2011, 14.798], [2021, 14.759]]
+
+[[squares]]
+name = "P21"
+row = 16
+column = 21
+starting_hares = 500
+starting_brown_share = 7.75617
+snowy_winter_weeks = 15.211
+snow_changes = [[1961, 14.648], [1971, 13.869], [1981, 14.068], [1991, 14.562], [2001, 13.965], [2011, 14.001], [2021, 13.842]]
+
+[[squares]]
+name = "P22"
+row = 16
+column = 22
+starting_hares = 500
+starting_brown_share = 9.18911
+snowy_winter_weeks = 15.542
+snow_changes = [[1961, 14.415], [1971, 13.798], [1981, 13.661], [1991, 14.249], [2001, 13.651], [2011, 13.285], [2021, 13.122]]
+
+[[squares]]
+name = "P23"
+row = 16
+column = 23
+starting_hares = 500
+starting_brown_share = 5.44442
+snowy_winter_weeks = 15.57
+snow_changes = [[1961, 13.517], [1971, 13.519], [1981, 12.759], [1991, 13.245], [2001, 12.907], [2011, 11.978], [2021, 11.688]]
+
+[[squares]]
+name = "P24"
+row = 16
+column = 24
+starting_hares = 500
+starting_brown_share = 5.47552
+snowy_winter_weeks = 14.843
+snow_changes = [[1961, 12.462], [1971, 12.728], [1981, 11.612], [1991, 11.769], [2001, 11.961], [2011, 10.551], [2021, 10.079]]
+
+[[squares]]
+name = "P25"
+row = 16
+column = 25
+starting_hares = 500
+starting_brown_share = 5.20621
+snowy_winter_weeks = 13.733
+snow_changes = [[1961, 11.436], [1971, 11.575], [1981, 10.519], [1991, 10.443], [2001, 10.989], [2011, 9.244], [2021, 8.656]]
+
+[[squares]]
+name = "P26"
+row = 16
+column = 26
+starting_hares = 500
+starting_brown_share = 5.10018
+snowy_winter_weeks = 12.33
+snow_changes = [[1961, 10.214], [1971, 10.375], [1981, 9.409], [1991, 9.011], [2001, 9.884], [2011, 8.102], [2021, 7.413]]
+
+[[squares]]
+name = "P27"
+row = 16
+column = 27
+starting_hares = 500
+starting_brown_share = 5.15979
+snowy_winter_weeks = 10.804
+snow_changes = [[1961, 8.977], [1971, 9.113], [1981, 8.358], [1991, 7.58], [2001, 8.764], [2011, 7.134], [2021, 6.335]]
+
+[[squares]]
+name = "P28"
+row = 16
+column = 28
+starting_hares = 500
+starting_brown_share = 4.95001
+snowy_winter_weeks = 9.221
+snow_changes = [[1961, 7.821], [1971, 7.823], [1981, 7.419], [1991, 6.357], [2001, 7.674], [2011, 6.291], [2021, 5.275]]
+
+[[squares]]
+name = "P29"
+row = 16
+column = 29
+starting_hares = 500
+starting_brown_share = 6.10067
+snowy_winter_weeks = 8.029
+snow_changes = [[1961, 6.944], [1971, 6.888], [1981, 6.761], [1991, 5.538], [2001, 6.767], [2011, 5.654], [2021, 4.335]]
+
+[[squares]]
+name = "P30"
+row = 16
+column = 30
+starting_hares = 500
+starting_brown_share = 7.62072
+snowy_winter_weeks = 7.708
+snow_changes = [[1961, 6.588], [1971, 6.589], [1981, 6.55], [1991, 5.296], [2001, 6.392], [2011, 5.437], [2021, 3.938]]
+
+[[squares]]
+name = "Q1"
+row = 17
+column = 1
+starting_hares = 500
+starting_brown_share = 89.40331
+snowy_winter_weeks = 5.338
+snow_changes = [[1961, 4.547], [1971, 4.191], [1981, 3.099], [1991, 2.988], [2001, 2.878], [2011, 2.852], [2021, 1.977]]
+
+[[squares]]
+name = "Q2"
+row = 17
+column = 2
+starting_hares = 500
+starting_brown_share = 88.67214
+snowy_winter_weeks = 2.992
+snow_changes = [[1961, 2.529], [1971, 2.203], [1981, 1.594], [1991, 1.338], [2001, 1.251], [2011, 1.289], [2021, 1.211]]
+
+[[squares]]
+name = "Q3"
+row = 17
+column = 3
+starting_hares = 500
+starting_brown_share = 88.06935
+snowy_winter_weeks = 2.199
+snow_changes = [[1961, 1.849], [1971, 1.518], [1981, 1.144], [1991, 0.87], [2001, 0.83], [2011, 0.882], [2021, 1.036]]
+
+[[squares]]
+name = "Q4"
+row = 17
+column = 4
+starting_hares = 500
+starting_brown_share = 86.65061
+snowy_winter_weeks = 1.559
+snow_changes = [[1961, 1.305], [1971, 1.022], [1981, 0.835], [1991, 0.588], [2001, 0.571], [2011, 0.635], [2021, 0.755]]
+
+[[squares]]
+name = "Q6"
+row = 17
+column = 6
+starting_hares = 500
+starting_brown_share = 86.48185
+snowy_winter_weeks = 1.867
+snow_changes = [[1961, 1.625], [1971, 1.152], [1981, 1.117], [1991, 0.681], [2001, 0.764], [2011, 0.9], [2021, 0.83]]
+
+[[squares]]
+name = "Q7"
+row = 17
+column = 7
+starting_hares = 500
+starting_brown_share = 89.12713
+snowy_winter_weeks = 2.621
+snow_changes = [[1961, 2.275], [1971, 1.722], [1981, 1.538], [1991, 0.991], [2001, 1.154], [2011, 1.419], [2021, 1.253]]
+
+[[squares]]
+name = "Q8"
+row = 17
+column = 8
+starting_hares = 500
+starting_brown_share = 89.81271
+snowy_winter_weeks = 4.594
+snow_changes = [[1961, 4.046], [1971, 3.467], [1981, 2.9], [1991, 2.193], [2001, 2.555], [2011, 2.904], [2021, 2.493]]
+
+[[squares]]
+name = "Q9"
+row = 17
+column = 9
+starting_hares = 500
+starting_brown_share = 90.6243
+snowy_winter_weeks = 8.731
+snow_changes = [[1961, 7.796], [1971, 7.533], [1981, 6.238], [1991, 5.44], [2001, 6.014], [2011, 6.308], [2021, 5.322]]
+
+[[squares]]
+name = "Q10"
+row = 17
+column = 10
+starting_hares = 500
+starting_brown_share = 86.28201
+snowy_winter_weeks = 13.016
+snow_changes = [[1961, 11.97], [1971, 12.082], [1981, 10.681], [1991, 10.362], [2001, 10.435], [2011, 10.744], [2021, 9.625]]
+
+[[squares]]
+name = "Q11"
+row = 17
+column = 11
+starting_hares = 500
+starting_brown_share = 76.06258
+snowy_winter_weeks = 15.43
+snow_changes = [[1961, 15.04], [1971, 14.799], [1981, 14.428], [1991, 14.669], [2001, 14.041], [2011, 14.249], [2021, 14.074]]
+
+[[squares]]
+name = "Q12"
+row = 17
+column = 12
+starting_hares = 500
+starting_brown_share = 57.6293
+snowy_winter_weeks = 15.81
+snow_changes = [[1961, 15.787], [1971, 15.486], [1981, 15.541], [1991, 15.771], [2001, 15.406], [2011, 15.227], [2021, 15.581]]
+
+[[squares]]
+name = "Q13"
+row = 17
+column = 13
+starting_hares = 500
+starting_brown_share = 44.61403
+snowy_winter_weeks = 15.889
+snow_changes = [[1961, 15.882], [1971, 15.779], [1981, 15.85], [1991, 15.894], [2001, 15.686], [2011, 15.748], [2021, 15.842]]
+
+[[squares]]
+name = "Q14"
+row = 17
+column = 14
+starting_hares = 500
+starting_brown_share = 42.13003
+snowy_winter_weeks = 15.911
+snow_changes = [[1961, 15.909], [1971, 15.871], [1981, 15.911], [1991, 15.911], [2001, 15.769], [2011, 15.882], [2021, 15.908]]
+
+[[squares]]
+name = "Q15"
+row = 17
+column = 15
+starting_hares = 500
+starting_brown_share = 36.56027
+snowy_winter_weeks = 15.972
+snow_changes = [[1961, 15.963], [1971, 15.925], [1981, 15.972], [1991, 15.972], [2001, 15.836], [2011, 15.945], [2021, 15.971]]
+
+[[squares]]
+name = "Q16"
+row = 17
+column = 16
+starting_hares = 500
+starting_brown_share = 35.82029
+snowy_winter_weeks = 15.982
+snow_changes = [[1961, 15.96], [1971, 15.91], [1981, 15.982], [1991, 15.982], [2001, 15.823], [2011, 15.948], [2021, 15.971]]
+
+[[squares]]
+name = "Q17"
+row = 17
+column = 17
+starting_hares = 500
+starting_brown_share = 32.6183
+snowy_winter_weeks = 15.939
+snow_changes = [[1961, 15.892], [1971, 15.635], [1981, 15.9], [1991, 15.933], [2001, 15.629], [2011, 15.824], [2021, 15.84]]
+
+[[squares]]
+name = "Q18"
+row = 17
+column = 18
+starting_hares = 500
+starting_brown_share = 21.45293
+snowy_winter_weeks = 15.95
+snow_changes = [[1961, 15.873], [1971, 15.33], [1981, 15.675], [1991, 15.854], [2001, 15.343], [2011, 15.506], [2021, 15.549]]
+
+[[squares]]
+name = "Q19"
+row = 17
+column = 19
+starting_hares = 500
+starting_brown_share = 12.85854
+snowy_winter_weeks = 15.986
+snow_changes = [[1961, 15.78], [1971, 15.043], [1981, 15.357], [1991, 15.71], [2001, 15.074], [2011, 15.172], [2021, 15.13]]
+
+[[squares]]
+name = "Q20"
+row = 17
+column = 20
+starting_hares = 500
+starting_brown_share = 8.72016
+snowy_winter_weeks = 15.734
+snow_changes = [[1961, 15.259], [1971, 14.422], [1981, 14.692], [1991, 15.182], [2001, 14.538], [2011, 14.635], [2021, 14.461]]
+
+[[squares]]
+name = "Q21"
+row = 17
+column = 21
+starting_hares = 500
+starting_brown_share = 7.19888
+snowy_winter_weeks = 15.391
+snow_changes = [[1961, 14.539], [1971, 13.776], [1981, 13.785], [1991, 14.338], [2001, 13.764], [2011, 13.646], [2021, 13.439]]
+
+[[squares]]
+name = "Q22"
+row = 17
+column = 22
+starting_hares = 500
+starting_brown_share = 7.98498
+snowy_winter_weeks = 15.559
+snow_changes = [[1961, 13.964], [1971, 13.655], [1981, 13.128], [1991, 13.673], [2001, 13.243], [2011, 12.617], [2021, 12.291]]
+
+[[squares]]
+name = "Q23"
+row = 17
+column = 23
+starting_hares = 500
+starting_brown_share = 6.50921
+snowy_winter_weeks = 15.065
+snow_changes = [[1961, 12.747], [1971, 13.002], [1981, 11.818], [1991, 12.115], [2001, 12.182], [2011, 10.938], [2021, 10.461]]
+
+[[squares]]
+name = "Q24"
+row = 17
+column = 24
+starting_hares = 500
+starting_brown_share = 5.22221
+snowy_winter_weeks = 13.962
+snow_changes = [[1961, 11.621], [1971, 12.011], [1981, 10.733], [1991, 10.688], [2001, 11.221], [2011, 9.482], [2021, 8.776]]
+
+[[squares]]
+name = "Q25"
+row = 17
+column = 25
+starting_hares = 500
+starting_brown_share = 5.12001
+snowy_winter_weeks = 12.59
+snow_changes = [[1961, 10.4], [1971, 10.711], [1981, 9.666], [1991, 9.24], [2001, 10.155], [2011, 8.176], [2021, 7.412]]
+
+[[squares]]
+name = "Q26"
+row = 17
+column = 26
+starting_hares = 500
+starting_brown_share = 5.13232
+snowy_winter_weeks = 10.912
+snow_changes = [[1961, 9.033], [1971, 9.258], [1981, 8.484], [1991, 7.672], [2001, 8.902], [2011, 7.064], [2021, 6.207]]
+
+[[squares]]
+name = "Q27"
+row = 17
+column = 27
+starting_hares = 500
+starting_brown_share = 4.28809
+snowy_winter_weeks = 9.338
+snow_changes = [[1961, 7.924], [1971, 7.995], [1981, 7.587], [1991, 6.438], [2001, 7.809], [2011, 6.258], [2021, 5.206]]
+
+[[squares]]
+name = "Q28"
+row = 17
+column = 28
+starting_hares = 500
+starting_brown_share = 4.72937
+snowy_winter_weeks = 7.982
+snow_changes = [[1961, 6.957], [1971, 6.936], [1981, 6.846], [1991, 5.538], [2001, 6.803], [2011, 5.566], [2021, 4.306]]
+
+[[squares]]
+name = "Q29"
+row = 17
+column = 29
+starting_hares = 500
+starting_brown_share = 5.81064
+snowy_winter_weeks = 7.032
+snow_changes = [[1961, 6.093], [1971, 6.125], [1981, 6.184], [1991, 4.856], [2001, 5.919], [2011, 4.96], [2021, 3.551]]
+
+[[squares]]
+name = "Q30"
+row = 17
+column = 30
+starting_hares = 500
+starting_brown_share = 7.22005
+snowy_winter_weeks = 6.712
+snow_changes = [[1961, 5.587], [1971, 5.771], [1981, 5.859], [1991, 4.535], [2001, 5.456], [2011, 4.658], [2021, 3.208]]
+
+[[squares]]
+name = "R1"
+row = 18
+column = 1
+starting_hares = 500
+starting_brown_share = 90.45773
+snowy_winter_weeks = 3.647
+snow_changes = [[1961, 3.099], [1971, 2.805], [1981, 2.042], [1991, 1.801], [2001, 1.781], [2011, 1.853], [2021, 1.409]]
+
+[[squares]]
+name = "R2"
+row = 18
+column = 2
+starting_hares = 500
+starting_brown_share = 90.22276
+snowy_winter_weeks = 2.316
+snow_changes = [[1961, 1.959], [1971, 1.642], [1981, 1.23], [1991, 0.946], [2001, 0.924], [2011, 0.988], [2021, 0.932]]
+
+[[squares]]
+name = "R3"
+row = 18
+column = 3
+starting_hares = 500
+starting_brown_share = 88.88634
+snowy_winter_weeks = 1.733
+snow_changes = [[1961, 1.437], [1971, 1.137], [1981, 0.874], [1991, 0.611], [2001, 0.6], [2011, 0.658], [2021, 0.731]]
+
+[[squares]]
+name = "R4"
+row = 18
+column = 4
+starting_hares = 500
+starting_brown_share = 87.82049
+snowy_winter_weeks = 1.43
+snow_changes = [[1961, 1.146], [1971, 0.894], [1981, 0.698], [1991, 0.478], [2001, 0.464], [2011, 0.523], [2021, 0.625]]
+
+[[squares]]
+name = "R6"
+row = 18
+column = 6
+starting_hares = 500
+starting_brown_share = 88.52503
+snowy_winter_weeks = 1.871
+snow_changes = [[1961, 1.609], [1971, 1.167], [1981, 1.066], [1991, 0.679], [2001, 0.748], [2011, 0.905], [2021, 0.837]]
+
+[[squares]]
+name = "R7"
+row = 18
+column = 7
+starting_hares = 500
+starting_brown_share = 89.91326
+snowy_winter_weeks = 2.711
+snow_changes = [[1961, 2.3], [1971, 1.788], [1981, 1.496], [1991, 1.032], [2001, 1.152], [2011, 1.453], [2021, 1.321]]
+
+[[squares]]
+name = "R8"
+row = 18
+column = 8
+starting_hares = 500
+starting_brown_share = 90.94145
+snowy_winter_weeks = 4.532
+snow_changes = [[1961, 3.959], [1971, 3.337], [1981, 2.727], [1991, 2.083], [2001, 2.403], [2011, 2.814], [2021, 2.441]]
+
+[[squares]]
+name = "R9"
+row = 18
+column = 9
+starting_hares = 500
+starting_brown_share = 89.08795
+snowy_winter_weeks = 9.573
+snow_changes = [[1961, 8.57], [1971, 8.28], [1981, 6.929], [1991, 6.233], [2001, 6.816], [2011, 7.083], [2021, 6.085]]
+
+[[squares]]
+name = "R10"
+row = 18
+column = 10
+starting_hares = 500
+starting_brown_share = 84.13122
+snowy_winter_weeks = 13.413
+snow_changes = [[1961, 12.451], [1971, 12.53], [1981, 11.33], [1991, 11.26], [2001, 11.133], [2011, 11.461], [2021, 10.425]]
+
+[[squares]]
+name = "R11"
+row = 18
+column = 11
+starting_hares = 500
+starting_brown_share = 68.88522
+snowy_winter_weeks = 15.434
+snow_changes = [[1961, 15.129], [1971, 14.783], [1981, 14.566], [1991, 14.842], [2001, 14.061], [2011, 14.289], [2021, 14.44]]
+
+[[squares]]
+name = "R12"
+row = 18
+column = 12
+starting_hares = 500
+starting_brown_share = 56.38651
+snowy_winter_weeks = 15.704
+snow_changes = [[1961, 15.661], [1971, 15.272], [1981, 15.346], [1991, 15.607], [2001, 15.083], [2011, 14.99], [2021, 15.435]]
+
+[[squares]]
+name = "R13"
+row = 18
+column = 13
+starting_hares = 500
+starting_brown_share = 44.13936
+snowy_winter_weeks = 15.524
+snow_changes = [[1961, 15.504], [1971, 15.328], [1981, 15.435], [1991, 15.528], [2001, 15.265], [2011, 15.253], [2021, 15.397]]
+
+[[squares]]
+name = "R14"
+row = 18
+column = 14
+starting_hares = 500
+starting_brown_share = 41.62978
+snowy_winter_weeks = 15.504
+snow_changes = [[1961, 15.485], [1971, 15.408], [1981, 15.5], [1991, 15.504], [2001, 15.301], [2011, 15.433], [2021, 15.432]]
+
+[[squares]]
+name = "R15"
+row = 18
+column = 15
+starting_hares = 500
+starting_brown_share = 37.51062
+snowy_winter_weeks = 15.739
+snow_changes = [[1961, 15.711], [1971, 15.601], [1981, 15.736], [1991, 15.739], [2001, 15.516], [2011, 15.656], [2021, 15.664]]
+
+[[squares]]
+name = "R16"
+row = 18
+column = 16
+starting_hares = 500
+starting_brown_share = 32.65423
+snowy_winter_weeks = 15.927
+snow_changes = [[1961, 15.881], [1971, 15.682], [1981, 15.903], [1991, 15.927], [2001, 15.648], [2011, 15.821], [2021, 15.836]]
+
+[[squares]]
+name = "R17"
+row = 18
+column = 17
+starting_hares = 500
+starting_brown_share = 30.40355
+snowy_winter_weeks = 15.997
+snow_changes = [[1961, 15.932], [1971, 15.57], [1981, 15.906], [1991, 15.993], [2001, 15.601], [2011, 15.793], [2021, 15.853]]
+
+[[squares]]
+name = "R18"
+row = 18
+column = 18
+starting_hares = 500
+starting_brown_share = 23.42331
+snowy_winter_weeks = 15.983
+snow_changes = [[1961, 15.896], [1971, 15.327], [1981, 15.688], [1991, 15.927], [2001, 15.371], [2011, 15.494], [2021, 15.616]]
+
+[[squares]]
+name = "R19"
+row = 18
+column = 19
+starting_hares = 500
+starting_brown_share = 16.04867
+snowy_winter_weeks = 15.916
+snow_changes = [[1961, 15.736], [1971, 15.03], [1981, 15.279], [1991, 15.661], [2001, 15.052], [2011, 15.035], [2021, 15.073]]
+
+[[squares]]
+name = "R20"
+row = 18
+column = 20
+starting_hares = 500
+starting_brown_share = 11.00129
+snowy_winter_weeks = 15.725
+snow_changes = [[1961, 15.092], [1971, 14.331], [1981, 14.409], [1991, 14.942], [2001, 14.331], [2011, 14.238], [2021, 14.121]]
+
+[[squares]]
+name = "R21"
+row = 18
+column = 21
+starting_hares = 500
+starting_brown_share = 6.76315
+snowy_winter_weeks = 15.315
+snow_changes = [[1961, 14.138], [1971, 13.597], [1981, 13.268], [1991, 13.834], [2001, 13.363], [2011, 12.914], [2021, 12.69]]
+
+[[squares]]
+name = "R22"
+row = 18
+column = 22
+starting_hares = 500
+starting_brown_share = 6.47941
+snowy_winter_weeks = 15.004
+snow_changes = [[1961, 13.14], [1971, 13.121], [1981, 12.154], [1991, 12.568], [2001, 12.473], [2011, 11.507], [2021, 11.138]]
+
+[[squares]]
+name = "R23"
+row = 18
+column = 23
+starting_hares = 500
+starting_brown_share = 5.72161
+snowy_winter_weeks = 14.021
+snow_changes = [[1961, 11.792], [1971, 12.246], [1981, 10.891], [1991, 10.926], [2001, 11.364], [2011, 9.727], [2021, 9.013]]
+
+[[squares]]
+name = "R24"
+row = 18
+column = 24
+starting_hares = 500
+starting_brown_share = 5.06443
+snowy_winter_weeks = 12.798
+snow_changes = [[1961, 10.584], [1971, 11.064], [1981, 9.91], [1991, 9.543], [2001, 10.45], [2011, 8.33], [2021, 7.503]]
+
+[[squares]]
+name = "R25"
+row = 18
+column = 25
+starting_hares = 500
+starting_brown_share = 5.10945
+snowy_winter_weeks = 11.433
+snow_changes = [[1961, 9.496], [1971, 9.872], [1981, 9.002], [1991, 8.228], [2001, 9.518], [2011, 7.367], [2021, 6.377]]
+
+[[squares]]
+name = "R26"
+row = 18
+column = 26
+starting_hares = 500
+starting_brown_share = 5.06669
+snowy_winter_weeks = 9.563
+snow_changes = [[1961, 8.147], [1971, 8.337], [1981, 7.878], [1991, 6.715], [2001, 8.198], [2011, 6.334], [2021, 5.052]]
+
+[[squares]]
+name = "R27"
+row = 18
+column = 27
+starting_hares = 500
+starting_brown_share = 3.60887
+snowy_winter_weeks = 7.847
+snow_changes = [[1961, 6.883], [1971, 6.927], [1981, 6.803], [1991, 5.484], [2001, 6.806], [2011, 5.386], [2021, 4.03]]
+
+[[squares]]
+name = "R28"
+row = 18
+column = 28
+starting_hares = 500
+starting_brown_share = 4.55879
+snowy_winter_weeks = 6.76
+snow_changes = [[1961, 5.955], [1971, 5.989], [1981, 6.03], [1991, 4.694], [2001, 5.78], [2011, 4.707], [2021, 3.382]]
+
+[[squares]]
+name = "R29"
+row = 18
+column = 29
+starting_hares = 500
+starting_brown_share = 5.73615
+snowy_winter_weeks = 5.977
+snow_changes = [[1961, 5.116], [1971, 5.252], [1981, 5.433], [1991, 4.126], [2001, 5.016], [2011, 4.16], [2021, 2.864]]
+
+[[squares]]
+name = "R30"
+row = 18
+column = 30
+starting_hares = 500
+starting_brown_share = 7.24931
+snowy_winter_weeks = 5.696
+snow_changes = [[1961, 4.668], [1971, 4.935], [1981, 5.139], [1991, 3.853], [2001, 4.647], [2011, 3.922], [2021, 2.65]]
+
+[[squares]]
+name = "S1"
+row = 19
+column = 1
+starting_hares = 500
+starting_brown_share = 91.31473
+snowy_winter_weeks = 2.769
+snow_changes = [[1961, 2.373], [1971, 2.058], [1981, 1.482], [1991, 1.213], [2001, 1.209], [2011, 1.304], [2021, 1.288]]
+
+[[squares]]
+name = "S2"
+row = 19
+column = 2
+starting_hares = 500
+starting_brown_share = 90.92058
+snowy_winter_weeks = 1.859
+snow_changes = [[1961, 1.564], [1971, 1.235], [1981, 0.953], [1991, 0.68], [2001, 0.691], [2011, 0.741], [2021, 0.758]]
+
+[[squares]]
+name = "S3"
+row = 19
+column = 3
+starting_hares = 500
+starting_brown_share = 90.20459
+snowy_winter_weeks = 1.708
+snow_changes = [[1961, 1.415], [1971, 1.117], [1981, 0.86], [1991, 0.597], [2001, 0.588], [2011, 0.646], [2021, 0.715]]
+
+[[squares]]
+name = "S4"
+row = 19
+column = 4
+starting_hares = 500
+starting_brown_share = 88.95123
+snowy_winter_weeks = 1.415
+snow_changes = [[1961, 1.202], [1971, 0.859], [1981, 0.749], [1991, 0.472], [2001, 0.511], [2011, 0.547], [2021, 0.554]]
+
+[[squares]]
+name = "S6"
+row = 19
+column = 6
+starting_hares = 500
+starting_brown_share = 89.52928
+snowy_winter_weeks = 2.131
+snow_changes = [[1961, 1.736], [1971, 1.394], [1981, 1.11], [1991, 0.823], [2001, 0.866], [2011, 1.066], [2021, 1.122]]
+
+[[squares]]
+name = "S7"
+row = 19
+column = 7
+starting_hares = 500
+starting_brown_share = 90.57589
+snowy_winter_weeks = 3.126
+snow_changes = [[1961, 2.593], [1971, 2.17], [1981, 1.697], [1991, 1.322], [2001, 1.429], [2011, 1.775], [2021, 1.694]]
+
+[[squares]]
+name = "S8"
+row = 19
+column = 8
+starting_hares = 500
+starting_brown_share = 91.42512
+snowy_winter_weeks = 5.543
+snow_changes = [[1961, 4.811], [1971, 4.29], [1981, 3.395], [1991, 2.857], [2001, 3.212], [2011, 3.614], [2021, 3.16]]
+
+[[squares]]
+name = "S9"
+row = 19
+column = 9
+starting_hares = 500
+starting_brown_share = 88.80038
+snowy_winter_weeks = 10.527
+snow_changes = [[1961, 9.438], [1971, 9.272], [1981, 7.779], [1991, 7.293], [2001, 7.765], [2011, 8.048], [2021, 7.022]]
+
+[[squares]]
+name = "S10"
+row = 19
+column = 10
+starting_hares = 500
+starting_brown_share = 80.33593
+snowy_winter_weeks = 13.981
+snow_changes = [[1961, 13.134], [1971, 13.162], [1981, 12.182], [1991, 12.231], [2001, 11.91], [2011, 12.304], [2021, 11.413]]
+
+[[squares]]
+name = "S11"
+row = 19
+column = 11
+starting_hares = 500
+starting_brown_share = 67.50681
+snowy_winter_weeks = 15.606
+snow_changes = [[1961, 15.401], [1971, 14.967], [1981, 14.846], [1991, 15.163], [2001, 14.357], [2011, 14.544], [2021, 14.764]]
+
+[[squares]]
+name = "S12"
+row = 19
+column = 12
+starting_hares = 500
+starting_brown_share = 51.50796
+snowy_winter_weeks = 15.741
+snow_changes = [[1961, 15.718], [1971, 15.254], [1981, 15.296], [1991, 15.63], [2001, 15.09], [2011, 14.994], [2021, 15.411]]
+
+[[squares]]
+name = "S13"
+row = 19
+column = 13
+starting_hares = 500
+starting_brown_share = 51.15624
+snowy_winter_weeks = 15.413
+snow_changes = [[1961, 15.385], [1971, 15.087], [1981, 15.234], [1991, 15.404], [2001, 15.061], [2011, 14.996], [2021, 15.21]]
+
+[[squares]]
+name = "S14"
+row = 19
+column = 14
+starting_hares = 500
+starting_brown_share = 42.45284
+snowy_winter_weeks = 14.293
+snow_changes = [[1961, 14.265], [1971, 14.1], [1981, 14.265], [1991, 14.293], [2001, 14.041], [2011, 14.128], [2021, 14.179]]
+
+[[squares]]
+name = "S15"
+row = 19
+column = 15
+starting_hares = 500
+starting_brown_share = 38.00066
+snowy_winter_weeks = 14.715
+snow_changes = [[1961, 14.671], [1971, 14.392], [1981, 14.602], [1991, 14.711], [2001, 14.361], [2011, 14.443], [2021, 14.569]]
+
+[[squares]]
+name = "S16"
+row = 19
+column = 16
+starting_hares = 500
+starting_brown_share = 32.93131
+snowy_winter_weeks = 15.637
+snow_changes = [[1961, 15.588], [1971, 15.136], [1981, 15.309], [1991, 15.582], [2001, 15.104], [2011, 15.16], [2021, 15.395]]
+
+[[squares]]
+name = "S17"
+row = 19
+column = 17
+starting_hares = 500
+starting_brown_share = 28.61792
+snowy_winter_weeks = 15.967
+snow_changes = [[1961, 15.921], [1971, 15.343], [1981, 15.518], [1991, 15.88], [2001, 15.326], [2011, 15.346], [2021, 15.63]]
+
+[[squares]]
+name = "S18"
+row = 19
+column = 18
+starting_hares = 500
+starting_brown_share = 23.58604
+snowy_winter_weeks = 15.948
+snow_changes = [[1961, 15.91], [1971, 15.258], [1981, 15.454], [1991, 15.873], [2001, 15.238], [2011, 15.228], [2021, 15.517]]
+
+[[squares]]
+name = "S19"
+row = 19
+column = 19
+starting_hares = 500
+starting_brown_share = 23.42907
+snowy_winter_weeks = 15.908
+snow_changes = [[1961, 15.877], [1971, 15.165], [1981, 15.397], [1991, 15.824], [2001, 15.154], [2011, 15.083], [2021, 15.275]]
+
+[[squares]]
+name = "S20"
+row = 19
+column = 20
+starting_hares = 500
+starting_brown_share = 17.29524
+snowy_winter_weeks = 15.801
+snow_changes = [[1961, 15.353], [1971, 14.713], [1981, 14.772], [1991, 15.262], [2001, 14.657], [2011, 14.381], [2021, 14.366]]
+
+[[squares]]
+name = "S21"
+row = 19
+column = 21
+starting_hares = 500
+starting_brown_share = 10.74505
+snowy_winter_weeks = 15.408
+snow_changes = [[1961, 14.153], [1971, 13.89], [1981, 13.349], [1991, 13.858], [2001, 13.525], [2011, 12.767], [2021, 12.536]]
+
+[[squares]]
+name = "S22"
+row = 19
+column = 22
+starting_hares = 500
+starting_brown_share = 6.69929
+snowy_winter_weeks = 14.417
+snow_changes = [[1961, 12.497], [1971, 12.676], [1981, 11.494], [1991, 11.742], [2001, 11.951], [2011, 10.618], [2021, 10.063]]
+
+[[squares]]
+name = "S23"
+row = 19
+column = 23
+starting_hares = 500
+starting_brown_share = 6.25516
+snowy_winter_weeks = 12.678
+snow_changes = [[1961, 10.562], [1971, 11.105], [1981, 9.864], [1991, 9.624], [2001, 10.416], [2011, 8.395], [2021, 7.714]]
+
+[[squares]]
+name = "S24"
+row = 19
+column = 24
+starting_hares = 500
+starting_brown_share = 6.01622
+snowy_winter_weeks = 11.314
+snow_changes = [[1961, 9.406], [1971, 9.8], [1981, 8.905], [1991, 8.186], [2001, 9.366], [2011, 7.216], [2021, 6.499]]
+
+[[squares]]
+name = "S25"
+row = 19
+column = 25
+starting_hares = 500
+starting_brown_share = 5.58471
+snowy_winter_weeks = 10.013
+snow_changes = [[1961, 8.535], [1971, 8.827], [1981, 8.245], [1991, 7.132], [2001, 8.61], [2011, 6.536], [2021, 5.394]]
+
+[[squares]]
+name = "S26"
+row = 19
+column = 26
+starting_hares = 500
+starting_brown_share = 4.39966
+snowy_winter_weeks = 8.31
+snow_changes = [[1961, 7.334], [1971, 7.502], [1981, 7.313], [1991, 5.904], [2001, 7.416], [2011, 5.678], [2021, 4.119]]
+
+[[squares]]
+name = "S27"
+row = 19
+column = 27
+starting_hares = 500
+starting_brown_share = 3.63408
+snowy_winter_weeks = 6.88
+snow_changes = [[1961, 6.218], [1971, 6.266], [1981, 6.321], [1991, 4.891], [2001, 6.124], [2011, 4.858], [2021, 3.284]]
+
+[[squares]]
+name = "S28"
+row = 19
+column = 28
+starting_hares = 500
+starting_brown_share = 4.63649
+snowy_winter_weeks = 5.954
+snow_changes = [[1961, 5.251], [1971, 5.258], [1981, 5.511], [1991, 4.193], [2001, 5.14], [2011, 4.193], [2021, 2.787]]
+
+[[squares]]
+name = "S29"
+row = 19
+column = 29
+starting_hares = 500
+starting_brown_share = 5.89096
+snowy_winter_weeks = 5.326
+snow_changes = [[1961, 4.422], [1971, 4.582], [1981, 4.969], [1991, 3.708], [2001, 4.441], [2011, 3.722], [2021, 2.468]]
+
+[[squares]]
+name = "S30"
+row = 19
+column = 30
+starting_hares = 500
+starting_brown_share = 7.55925
+snowy_winter_weeks = 5.092
+snow_changes = [[1961, 4.045], [1971, 4.37], [1981, 4.775], [1991, 3.513], [2001, 4.109], [2011, 3.578], [2021, 2.358]]
+
+[[squares]]
+name = "T1"
+row = 20
+column = 1
+starting_hares = 500
+starting_brown_share = 92.09796
+snowy_winter_weeks = 2.413
+snow_changes = [[1961, 2.058], [1971, 1.724], [1981, 1.205], [1991, 0.979], [2001, 0.991], [2011, 1.079], [2021, 1.204]]
+
+[[squares]]
+name = "T2"
+row = 20
+column = 2
+starting_hares = 500
+starting_brown_share = 91.70069
+snowy_winter_weeks = 1.814
+snow_changes = [[1961, 1.511], [1971, 1.19], [1981, 0.856], [1991, 0.641], [2001, 0.66], [2011, 0.72], [2021, 0.759]]
+
+[[squares]]
+name = "T3"
+row = 20
+column = 3
+starting_hares = 500
+starting_brown_share = 90.56612
+snowy_winter_weeks = 1.731
+snow_changes = [[1961, 1.45], [1971, 1.08], [1981, 0.81], [1991, 0.585], [2001, 0.638], [2011, 0.671], [2021, 0.629]]
+
+[[squares]]
+name = "T4"
+row = 20
+column = 4
+starting_hares = 500
+starting_brown_share = 89.08365
+snowy_winter_weeks = 1.676
+snow_changes = [[1961, 1.395], [1971, 1.029], [1981, 0.808], [1991, 0.572], [2001, 0.644], [2011, 0.668], [2021, 0.634]]
+
+[[squares]]
+name = "T5"
+row = 20
+column = 5
+starting_hares = 500
+starting_brown_share = 89.50554
+snowy_winter_weeks = 1.854
+snow_changes = [[1961, 1.48], [1971, 1.182], [1981, 0.898], [1991, 0.696], [2001, 0.745], [2011, 0.842], [2021, 0.876]]
+
+[[squares]]
+name = "T6"
+row = 20
+column = 6
+starting_hares = 500
+starting_brown_share = 90.61027
+snowy_winter_weeks = 2.674
+snow_changes = [[1961, 2.156], [1971, 1.842], [1981, 1.39], [1991, 1.173], [2001, 1.226], [2011, 1.474], [2021, 1.561]]
+
+[[squares]]
+name = "T7"
+row = 20
+column = 7
+starting_hares = 500
+starting_brown_share = 91.08644
+snowy_winter_weeks = 4.032
+snow_changes = [[1961, 3.348], [1971, 2.976], [1981, 2.271], [1991, 1.961], [2001, 2.121], [2011, 2.505], [2021, 2.448]]
+
+[[squares]]
+name = "T8"
+row = 20
+column = 8
+starting_hares = 500
+starting_brown_share = 91.38311
+snowy_winter_weeks = 6.631
+snow_changes = [[1961, 5.719], [1971, 5.315], [1981, 4.157], [1991, 3.713], [2001, 4.107], [2011, 4.475], [2021, 3.913]]
+
+[[squares]]
+name = "T9"
+row = 20
+column = 9
+starting_hares = 500
+starting_brown_share = 85.05799
+snowy_winter_weeks = 11.591
+snow_changes = [[1961, 10.368], [1971, 10.427], [1981, 8.842], [1991, 8.532], [2001, 8.852], [2011, 9.201], [2021, 8.159]]
+
+[[squares]]
+name = "T10"
+row = 20
+column = 10
+starting_hares = 500
+starting_brown_share = 81.8621
+snowy_winter_weeks = 14.539
+snow_changes = [[1961, 13.78], [1971, 13.732], [1981, 12.875], [1991, 13.003], [2001, 12.631], [2011, 13.056], [2021, 12.27]]
+
+[[squares]]
+name = "T11"
+row = 20
+column = 11
+starting_hares = 500
+starting_brown_share = 75.13622
+snowy_winter_weeks = 15.71
+snow_changes = [[1961, 15.546], [1971, 15.097], [1981, 14.944], [1991, 15.308], [2001, 14.641], [2011, 14.73], [2021, 14.919]]
+
+[[squares]]
+name = "T12"
+row = 20
+column = 12
+starting_hares = 500
+starting_brown_share = 63.58341
+snowy_winter_weeks = 15.892
+snow_changes = [[1961, 15.878], [1971, 15.392], [1981, 15.47], [1991, 15.832], [2001, 15.291], [2011, 15.168], [2021, 15.575]]
+
+[[squares]]
+name = "T13"
+row = 20
+column = 13
+starting_hares = 500
+starting_brown_share = 46.86109
+snowy_winter_weeks = 15.835
+snow_changes = [[1961, 15.804], [1971, 15.422], [1981, 15.675], [1991, 15.843], [2001, 15.439], [2011, 15.396], [2021, 15.606]]
+
+[[squares]]
+name = "T14"
+row = 20
+column = 14
+starting_hares = 500
+starting_brown_share = 47.2038
+snowy_winter_weeks = 15.514
+snow_changes = [[1961, 15.472], [1971, 15.118], [1981, 15.391], [1991, 15.514], [2001, 15.128], [2011, 15.185], [2021, 15.329]]
+
+[[squares]]
+name = "T15"
+row = 20
+column = 15
+starting_hares = 500
+starting_brown_share = 40.89635
+snowy_winter_weeks = 15.61
+snow_changes = [[1961, 15.571], [1971, 15.102], [1981, 15.285], [1991, 15.579], [2001, 15.082], [2011, 15.105], [2021, 15.4]]
+
+[[squares]]
+name = "T16"
+row = 20
+column = 16
+starting_hares = 500
+starting_brown_share = 32.62876
+snowy_winter_weeks = 15.842
+snow_changes = [[1961, 15.733], [1971, 15.189], [1981, 15.271], [1991, 15.708], [2001, 15.121], [2011, 15.063], [2021, 15.452]]
+
+[[squares]]
+name = "T17"
+row = 20
+column = 17
+starting_hares = 500
+starting_brown_share = 25.72146
+snowy_winter_weeks = 15.898
+snow_changes = [[1961, 15.599], [1971, 15.074], [1981, 15.131], [1991, 15.623], [2001, 14.998], [2011, 14.856], [2021, 15.227]]
+
+[[squares]]
+name = "T18"
+row = 20
+column = 18
+starting_hares = 500
+starting_brown_share = 22.20501
+snowy_winter_weeks = 15.872
+snow_changes = [[1961, 15.521], [1971, 14.958], [1981, 15.045], [1991, 15.526], [2001, 14.916], [2011, 14.765], [2021, 15.102]]
+
+[[squares]]
+name = "T19"
+row = 20
+column = 19
+starting_hares = 500
+starting_brown_share = 26.1638
+snowy_winter_weeks = 15.849
+snow_changes = [[1961, 15.653], [1971, 14.991], [1981, 15.087], [1991, 15.579], [2001, 14.935], [2011, 14.703], [2021, 15.006]]
+
+[[squares]]
+name = "T20"
+row = 20
+column = 20
+starting_hares = 500
+starting_brown_share = 22.13488
+snowy_winter_weeks = 15.788
+snow_changes = [[1961, 15.511], [1971, 14.811], [1981, 14.871], [1991, 15.321], [2001, 14.736], [2011, 14.249], [2021, 14.362]]
+
+[[squares]]
+name = "T21"
+row = 20
+column = 21
+starting_hares = 500
+starting_brown_share = 18.68108
+snowy_winter_weeks = 15.347
+snow_changes = [[1961, 14.023], [1971, 13.833], [1981, 13.195], [1991, 13.648], [2001, 13.518], [2011, 12.341], [2021, 12.004]]
+
+[[squares]]
+name = "T22"
+row = 20
+column = 22
+starting_hares = 500
+starting_brown_share = 8.44697
+snowy_winter_weeks = 13.771
+snow_changes = [[1961, 11.901], [1971, 12.189], [1981, 10.909], [1991, 11.036], [2001, 11.472], [2011, 9.726], [2021, 9.054]]
+
+[[squares]]
+name = "T23"
+row = 20
+column = 23
+starting_hares = 500
+starting_brown_share = 6.7949
+snowy_winter_weeks = 11.287
+snow_changes = [[1961, 9.494], [1971, 9.93], [1981, 8.923], [1991, 8.414], [2001, 9.372], [2011, 7.366], [2021, 6.737]]
+
+[[squares]]
+name = "T24"
+row = 20
+column = 24
+starting_hares = 500
+starting_brown_share = 6.47966
+snowy_winter_weeks = 9.453
+snow_changes = [[1961, 8.094], [1971, 8.214], [1981, 7.782], [1991, 6.705], [2001, 7.971], [2011, 6.123], [2021, 5.352]]
+
+[[squares]]
+name = "T25"
+row = 20
+column = 25
+starting_hares = 500
+starting_brown_share = 5.47587
+snowy_winter_weeks = 8.232
+snow_changes = [[1961, 7.305], [1971, 7.265], [1981, 7.11], [1991, 5.757], [2001, 7.136], [2011, 5.488], [2021, 4.318]]
+
+[[squares]]
+name = "T26"
+row = 20
+column = 26
+starting_hares = 500
+starting_brown_share = 4.35918
+snowy_winter_weeks = 7.046
+snow_changes = [[1961, 6.436], [1971, 6.378], [1981, 6.465], [1991, 4.989], [2001, 6.291], [2011, 4.895], [2021, 3.387]]
+
+[[squares]]
+name = "T27"
+row = 20
+column = 27
+starting_hares = 500
+starting_brown_share = 4.2134
+snowy_winter_weeks = 6.089
+snow_changes = [[1961, 5.609], [1971, 5.523], [1981, 5.833], [1991, 4.38], [2001, 5.453], [2011, 4.364], [2021, 2.798]]
+
+[[squares]]
+name = "T28"
+row = 20
+column = 28
+starting_hares = 500
+starting_brown_share = 4.81818
+snowy_winter_weeks = 5.241
+snow_changes = [[1961, 4.636], [1971, 4.578], [1981, 5.029], [1991, 3.744], [2001, 4.548], [2011, 3.768], [2021, 2.398]]
+
+[[squares]]
+name = "T29"
+row = 20
+column = 29
+starting_hares = 500
+starting_brown_share = 6.3418
+snowy_winter_weeks = 4.464
+snow_changes = [[1961, 3.569], [1971, 3.632], [1981, 4.233], [1991, 3.076], [2001, 3.597], [2011, 3.244], [2021, 2.053]]
+
+[[squares]]
+name = "T30"
+row = 20
+column = 30
+starting_hares = 500
+starting_brown_share = 7.92849
+snowy_winter_weeks = 4.344
+snow_changes = [[1961, 3.371], [1971, 3.6], [1981, 4.253], [1991, 2.937], [2001, 3.448], [2011, 3.215], [2021, 2.038]]
+
+[[squares]]
+name = "U1"
+row = 21
+column = 1
+starting_hares = 500
+starting_brown_share = 92.88587
+snowy_winter_weeks = 2.132
+snow_changes = [[1961, 1.794], [1971, 1.463], [1981, 1.007], [1991, 0.821], [2001, 0.858], [2011, 0.937], [2021, 1.0]]
+
+[[squares]]
+name = "U2"
+row = 21
+column = 2
+starting_hares = 500
+starting_brown_share = 92.12911
+snowy_winter_weeks = 1.701
+snow_changes = [[1961, 1.392], [1971, 1.11], [1981, 0.776], [1991, 0.598], [2001, 0.631], [2011, 0.699], [2021, 0.722]]
+
+[[squares]]
+name = "U3"
+row = 21
+column = 3
+starting_hares = 500
+starting_brown_share = 91.25874
+snowy_winter_weeks = 1.737
+snow_changes = [[1961, 1.416], [1971, 1.092], [1981, 0.795], [1991, 0.599], [2001, 0.649], [2011, 0.703], [2021, 0.658]]
+
+[[squares]]
+name = "U4"
+row = 21
+column = 4
+starting_hares = 500
+starting_brown_share = 90.01443
+snowy_winter_weeks = 1.741
+snow_changes = [[1961, 1.387], [1971, 1.103], [1981, 0.796], [1991, 0.619], [2001, 0.675], [2011, 0.742], [2021, 0.688]]
+
+[[squares]]
+name = "U5"
+row = 21
+column = 5
+starting_hares = 500
+starting_brown_share = 90.26586
+snowy_winter_weeks = 2.026
+snow_changes = [[1961, 1.598], [1971, 1.356], [1981, 0.972], [1991, 0.82], [2001, 0.867], [2011, 0.987], [2021, 0.93]]
+
+[[squares]]
+name = "U6"
+row = 21
+column = 6
+starting_hares = 500
+starting_brown_share = 91.03577
+snowy_winter_weeks = 3.389
+snow_changes = [[1961, 2.749], [1971, 2.481], [1981, 1.813], [1991, 1.667], [2001, 1.745], [2011, 2.026], [2021, 1.911]]
+
+[[squares]]
+name = "U7"
+row = 21
+column = 7
+starting_hares = 500
+starting_brown_share = 91.42081
+snowy_winter_weeks = 5.436
+snow_changes = [[1961, 4.573], [1971, 4.264], [1981, 3.186], [1991, 2.963], [2001, 3.226], [2011, 3.567], [2021, 3.254]]
+
+[[squares]]
+name = "U8"
+row = 21
+column = 8
+starting_hares = 500
+starting_brown_share = 91.70654
+snowy_winter_weeks = 8.591
+snow_changes = [[1961, 7.499], [1971, 7.213], [1981, 5.654], [1991, 5.289], [2001, 5.871], [2011, 6.024], [2021, 5.175]]
+
+[[squares]]
+name = "U9"
+row = 21
+column = 9
+starting_hares = 500
+starting_brown_share = 86.64406
+snowy_winter_weeks = 12.877
+snow_changes = [[1961, 11.646], [1971, 11.784], [1981, 10.334], [1991, 10.241], [2001, 10.333], [2011, 10.676], [2021, 9.578]]
+
+[[squares]]
+name = "U10"
+row = 21
+column = 10
+starting_hares = 500
+starting_brown_share = 78.56394
+snowy_winter_weeks = 15.128
+snow_changes = [[1961, 14.527], [1971, 14.393], [1981, 13.814], [1991, 14.027], [2001, 13.531], [2011, 13.82], [2021, 13.504]]
+
+[[squares]]
+name = "U11"
+row = 21
+column = 11
+starting_hares = 500
+starting_brown_share = 71.70285
+snowy_winter_weeks = 15.822
+snow_changes = [[1961, 15.709], [1971, 15.252], [1981, 15.172], [1991, 15.582], [2001, 14.966], [2011, 14.945], [2021, 15.321]]
+
+[[squares]]
+name = "U12"
+row = 21
+column = 12
+starting_hares = 500
+starting_brown_share = 53.30871
+snowy_winter_weeks = 15.94
+snow_changes = [[1961, 15.931], [1971, 15.44], [1981, 15.584], [1991, 15.932], [2001, 15.404], [2011, 15.275], [2021, 15.703]]
+
+[[squares]]
+name = "U13"
+row = 21
+column = 13
+starting_hares = 500
+starting_brown_share = 44.05469
+snowy_winter_weeks = 15.977
+snow_changes = [[1961, 15.947], [1971, 15.509], [1981, 15.836], [1991, 15.996], [2001, 15.552], [2011, 15.533], [2021, 15.767]]
+
+[[squares]]
+name = "U14"
+row = 21
+column = 14
+starting_hares = 500
+starting_brown_share = 37.84526
+snowy_winter_weeks = 15.989
+snow_changes = [[1961, 15.943], [1971, 15.489], [1981, 15.852], [1991, 15.996], [2001, 15.515], [2011, 15.602], [2021, 15.791]]
+
+[[squares]]
+name = "U15"
+row = 21
+column = 15
+starting_hares = 500
+starting_brown_share = 36.98292
+snowy_winter_weeks = 15.959
+snow_changes = [[1961, 15.93], [1971, 15.368], [1981, 15.637], [1991, 15.955], [2001, 15.355], [2011, 15.379], [2021, 15.743]]
+
+[[squares]]
+name = "U16"
+row = 21
+column = 16
+starting_hares = 500
+starting_brown_share = 32.46758
+snowy_winter_weeks = 15.904
+snow_changes = [[1961, 15.842], [1971, 15.209], [1981, 15.336], [1991, 15.791], [2001, 15.162], [2011, 15.043], [2021, 15.477]]
+
+[[squares]]
+name = "U17"
+row = 21
+column = 17
+starting_hares = 500
+starting_brown_share = 25.2424
+snowy_winter_weeks = 15.842
+snow_changes = [[1961, 15.488], [1971, 14.821], [1981, 14.953], [1991, 15.404], [2001, 14.856], [2011, 14.622], [2021, 15.027]]
+
+[[squares]]
+name = "U18"
+row = 21
+column = 18
+starting_hares = 500
+starting_brown_share = 18.67975
+snowy_winter_weeks = 15.718
+snow_changes = [[1961, 15.02], [1971, 14.373], [1981, 14.427], [1991, 14.794], [2001, 14.457], [2011, 14.025], [2021, 14.454]]
+
+[[squares]]
+name = "U19"
+row = 21
+column = 19
+starting_hares = 500
+starting_brown_share = 16.85218
+snowy_winter_weeks = 15.431
+snow_changes = [[1961, 14.388], [1971, 13.972], [1981, 13.697], [1991, 14.0], [2001, 13.924], [2011, 12.934], [2021, 13.469]]
+
+[[squares]]
+name = "U20"
+row = 21
+column = 20
+starting_hares = 500
+starting_brown_share = 16.10002
+snowy_winter_weeks = 15.175
+snow_changes = [[1961, 13.954], [1971, 13.653], [1981, 13.133], [1991, 13.412], [2001, 13.498], [2011, 12.126], [2021, 12.255]]
+
+[[squares]]
+name = "U21"
+row = 21
+column = 21
+starting_hares = 500
+starting_brown_share = 16.59953
+snowy_winter_weeks = 14.656
+snow_changes = [[1961, 13.042], [1971, 13.082], [1981, 11.991], [1991, 12.227], [2001, 12.607], [2011, 10.914], [2021, 10.562]]
+
+[[squares]]
+name = "U22"
+row = 21
+column = 22
+starting_hares = 500
+starting_brown_share = 8.95442
+snowy_winter_weeks = 12.767
+snow_changes = [[1961, 10.931], [1971, 11.347], [1981, 10.037], [1991, 9.907], [2001, 10.679], [2011, 8.572], [2021, 8.015]]
+
+[[squares]]
+name = "U23"
+row = 21
+column = 23
+starting_hares = 500
+starting_brown_share = 6.90543
+snowy_winter_weeks = 9.771
+snow_changes = [[1961, 8.389], [1971, 8.725], [1981, 8.047], [1991, 7.228], [2001, 8.364], [2011, 6.409], [2021, 5.671]]
+
+[[squares]]
+name = "U24"
+row = 21
+column = 24
+starting_hares = 500
+starting_brown_share = 6.757
+snowy_winter_weeks = 7.993
+snow_changes = [[1961, 7.119], [1971, 6.997], [1981, 7.005], [1991, 5.629], [2001, 6.912], [2011, 5.34], [2021, 4.29]]
+
+[[squares]]
+name = "U25"
+row = 21
+column = 25
+starting_hares = 500
+starting_brown_share = 6.17135
+snowy_winter_weeks = 7.009
+snow_changes = [[1961, 6.391], [1971, 6.054], [1981, 6.376], [1991, 4.89], [2001, 6.107], [2011, 4.753], [2021, 3.527]]
+
+[[squares]]
+name = "U26"
+row = 21
+column = 26
+starting_hares = 500
+starting_brown_share = 5.11906
+snowy_winter_weeks = 6.031
+snow_changes = [[1961, 5.506], [1971, 5.084], [1981, 5.673], [1991, 4.245], [2001, 5.258], [2011, 4.161], [2021, 2.824]]
+
+[[squares]]
+name = "U27"
+row = 21
+column = 27
+starting_hares = 500
+starting_brown_share = 4.96489
+snowy_winter_weeks = 5.296
+snow_changes = [[1961, 4.76], [1971, 4.452], [1981, 5.128], [1991, 3.807], [2001, 4.638], [2011, 3.751], [2021, 2.398]]
+
+[[squares]]
+name = "U28"
+row = 21
+column = 28
+starting_hares = 500
+starting_brown_share = 5.39761
+snowy_winter_weeks = 4.586
+snow_changes = [[1961, 3.994], [1971, 3.887], [1981, 4.524], [1991, 3.307], [2001, 4.008], [2011, 3.333], [2021, 2.136]]
+
+[[squares]]
+name = "U29"
+row = 21
+column = 29
+starting_hares = 500
+starting_brown_share = 6.62745
+snowy_winter_weeks = 3.819
+snow_changes = [[1961, 2.965], [1971, 2.961], [1981, 3.683], [1991, 2.556], [2001, 3.047], [2011, 2.887], [2021, 1.776]]
+
+[[squares]]
+name = "U30"
+row = 21
+column = 30
+starting_hares = 500
+starting_brown_share = 8.57612
+snowy_winter_weeks = 3.659
+snow_changes = [[1961, 2.75], [1971, 2.816], [1981, 3.625], [1991, 2.354], [2001, 2.861], [2011, 2.855], [2021, 1.716]]
+
+[[squares]]
+name = "V1"
+row = 22
+column = 1
+starting_hares = 500
+starting_brown_share = 92.10574
+snowy_winter_weeks = 2.086
+snow_changes = [[1961, 1.739], [1971, 1.396], [1981, 0.955], [1991, 0.785], [2001, 0.835], [2011, 0.91], [2021, 0.872]]
+
+[[squares]]
+name = "V2"
+row = 22
+column = 2
+starting_hares = 500
+starting_brown_share = 92.23121
+snowy_winter_weeks = 1.795
+snow_changes = [[1961, 1.453], [1971, 1.175], [1981, 0.814], [1991, 0.651], [2001, 0.696], [2011, 0.772], [2021, 0.79]]
+
+[[squares]]
+name = "V3"
+row = 22
+column = 3
+starting_hares = 500
+starting_brown_share = 91.46674
+snowy_winter_weeks = 1.94
+snow_changes = [[1961, 1.546], [1971, 1.288], [1981, 0.904], [1991, 0.756], [2001, 0.805], [2011, 0.908], [2021, 0.957]]
+
+[[squares]]
+name = "V4"
+row = 22
+column = 4
+starting_hares = 500
+starting_brown_share = 90.9418
+snowy_winter_weeks = 1.991
+snow_changes = [[1961, 1.583], [1971, 1.346], [1981, 0.953], [1991, 0.818], [2001, 0.867], [2011, 0.978], [2021, 0.93]]
+
+[[squares]]
+name = "V5"
+row = 22
+column = 5
+starting_hares = 500
+starting_brown_share = 91.17746
+snowy_winter_weeks = 2.573
+snow_changes = [[1961, 2.07], [1971, 1.866], [1981, 1.344], [1991, 1.227], [2001, 1.286], [2011, 1.448], [2021, 1.22]]
+
+[[squares]]
+name = "V6"
+row = 22
+column = 6
+starting_hares = 500
+starting_brown_share = 91.21042
+snowy_winter_weeks = 4.558
+snow_changes = [[1961, 3.784], [1971, 3.591], [1981, 2.67], [1991, 2.528], [2001, 2.696], [2011, 2.962], [2021, 2.362]]
+
+[[squares]]
+name = "V7"
+row = 22
+column = 7
+starting_hares = 500
+starting_brown_share = 91.40228
+snowy_winter_weeks = 7.326
+snow_changes = [[1961, 6.313], [1971, 6.138], [1981, 4.746], [1991, 4.539], [2001, 4.934], [2011, 5.129], [2021, 4.181]]
+
+[[squares]]
+name = "V8"
+row = 22
+column = 8
+starting_hares = 500
+starting_brown_share = 88.20863
+snowy_winter_weeks = 11.109
+snow_changes = [[1961, 9.884], [1971, 9.873], [1981, 8.217], [1991, 8.094], [2001, 8.439], [2011, 8.609], [2021, 7.494]]
+
+[[squares]]
+name = "V9"
+row = 22
+column = 9
+starting_hares = 500
+starting_brown_share = 73.00719
+snowy_winter_weeks = 14.364
+snow_changes = [[1961, 13.652], [1971, 13.53], [1981, 12.664], [1991, 12.896], [2001, 12.635], [2011, 12.765], [2021, 12.181]]
+
+[[squares]]
+name = "V10"
+row = 22
+column = 10
+starting_hares = 500
+starting_brown_share = 70.30372
+snowy_winter_weeks = 15.673
+snow_changes = [[1961, 15.438], [1971, 15.157], [1981, 15.001], [1991, 15.268], [2001, 14.751], [2011, 14.851], [2021, 14.917]]
+
+[[squares]]
+name = "V11"
+row = 22
+column = 11
+starting_hares = 500
+starting_brown_share = 63.67002
+snowy_winter_weeks = 15.933
+snow_changes = [[1961, 15.881], [1971, 15.518], [1981, 15.596], [1991, 15.868], [2001, 15.378], [2011, 15.396], [2021, 15.687]]
+
+[[squares]]
+name = "V12"
+row = 22
+column = 12
+starting_hares = 500
+starting_brown_share = 50.09793
+snowy_winter_weeks = 15.968
+snow_changes = [[1961, 15.945], [1971, 15.551], [1981, 15.762], [1991, 15.976], [2001, 15.531], [2011, 15.53], [2021, 15.793]]
+
+[[squares]]
+name = "V13"
+row = 22
+column = 13
+starting_hares = 500
+starting_brown_share = 44.15811
+snowy_winter_weeks = 15.986
+snow_changes = [[1961, 15.946], [1971, 15.525], [1981, 15.857], [1991, 15.997], [2001, 15.557], [2011, 15.637], [2021, 15.807]]
+
+[[squares]]
+name = "V14"
+row = 22
+column = 14
+starting_hares = 500
+starting_brown_share = 41.8073
+snowy_winter_weeks = 15.984
+snow_changes = [[1961, 15.94], [1971, 15.455], [1981, 15.839], [1991, 15.998], [2001, 15.467], [2011, 15.622], [2021, 15.799]]
+
+[[squares]]
+name = "V15"
+row = 22
+column = 15
+starting_hares = 500
+starting_brown_share = 36.84403
+snowy_winter_weeks = 15.946
+snow_changes = [[1961, 15.928], [1971, 15.338], [1981, 15.671], [1991, 15.973], [2001, 15.314], [2011, 15.396], [2021, 15.706]]
+
+[[squares]]
+name = "V16"
+row = 22
+column = 16
+starting_hares = 500
+starting_brown_share = 33.70436
+snowy_winter_weeks = 15.883
+snow_changes = [[1961, 15.82], [1971, 15.183], [1981, 15.359], [1991, 15.8], [2001, 15.141], [2011, 15.024], [2021, 15.398]]
+
+[[squares]]
+name = "V17"
+row = 22
+column = 17
+starting_hares = 500
+starting_brown_share = 28.95253
+snowy_winter_weeks = 15.78
+snow_changes = [[1961, 15.33], [1971, 14.714], [1981, 14.803], [1991, 15.207], [2001, 14.739], [2011, 14.35], [2021, 14.81]]
+
+[[squares]]
+name = "V18"
+row = 22
+column = 18
+starting_hares = 500
+starting_brown_share = 18.80559
+snowy_winter_weeks = 15.362
+snow_changes = [[1961, 14.244], [1971, 13.752], [1981, 13.589], [1991, 13.812], [2001, 13.8], [2011, 12.862], [2021, 13.41]]
+
+[[squares]]
+name = "V19"
+row = 22
+column = 19
+starting_hares = 500
+starting_brown_share = 15.17816
+snowy_winter_weeks = 14.41
+snow_changes = [[1961, 12.697], [1971, 12.553], [1981, 11.843], [1991, 11.957], [2001, 12.433], [2011, 10.607], [2021, 11.039]]
+
+[[squares]]
+name = "V20"
+row = 22
+column = 20
+starting_hares = 500
+starting_brown_share = 12.68145
+snowy_winter_weeks = 13.806
+snow_changes = [[1961, 11.892], [1971, 11.862], [1981, 10.943], [1991, 10.986], [2001, 11.765], [2011, 9.548], [2021, 9.599]]
+
+[[squares]]
+name = "V21"
+row = 22
+column = 21
+starting_hares = 500
+starting_brown_share = 12.76588
+snowy_winter_weeks = 13.374
+snow_changes = [[1961, 11.575], [1971, 11.81], [1981, 10.55], [1991, 10.436], [2001, 11.348], [2011, 9.183], [2021, 8.987]]
+
+[[squares]]
+name = "V22"
+row = 22
+column = 22
+starting_hares = 500
+starting_brown_share = 10.2003
+snowy_winter_weeks = 11.601
+snow_changes = [[1961, 9.948], [1971, 10.376], [1981, 9.282], [1991, 8.775], [2001, 9.935], [2011, 7.639], [2021, 7.221]]
+
+[[squares]]
+name = "V23"
+row = 22
+column = 23
+starting_hares = 500
+starting_brown_share = 8.27782
+snowy_winter_weeks = 8.805
+snow_changes = [[1961, 7.732], [1971, 7.966], [1981, 7.576], [1991, 6.524], [2001, 7.863], [2011, 5.88], [2021, 5.053]]
+
+[[squares]]
+name = "V24"
+row = 22
+column = 24
+starting_hares = 500
+starting_brown_share = 8.10137
+snowy_winter_weeks = 7.212
+snow_changes = [[1961, 6.535], [1971, 6.256], [1981, 6.552], [1991, 5.124], [2001, 6.384], [2011, 4.909], [2021, 3.726]]
+
+[[squares]]
+name = "V25"
+row = 22
+column = 25
+starting_hares = 500
+starting_brown_share = 6.61901
+snowy_winter_weeks = 6.381
+snow_changes = [[1961, 5.802], [1971, 5.242], [1981, 5.902], [1991, 4.448], [2001, 5.478], [2011, 4.331], [2021, 3.064]]
+
+[[squares]]
+name = "V26"
+row = 22
+column = 26
+starting_hares = 500
+starting_brown_share = 6.07622
+snowy_winter_weeks = 5.47
+snow_changes = [[1961, 4.879], [1971, 4.282], [1981, 5.176], [1991, 3.838], [2001, 4.588], [2011, 3.75], [2021, 2.487]]
+
+[[squares]]
+name = "V27"
+row = 22
+column = 27
+starting_hares = 500
+starting_brown_share = 5.933
+snowy_winter_weeks = 4.639
+snow_changes = [[1961, 4.021], [1971, 3.614], [1981, 4.539], [1991, 3.338], [2001, 3.937], [2011, 3.28], [2021, 2.105]]
+
+[[squares]]
+name = "V28"
+row = 22
+column = 28
+starting_hares = 500
+starting_brown_share = 6.48363
+snowy_winter_weeks = 3.957
+snow_changes = [[1961, 3.329], [1971, 3.194], [1981, 3.995], [1991, 2.867], [2001, 3.426], [2011, 2.904], [2021, 1.885]]
+
+[[squares]]
+name = "V29"
+row = 22
+column = 29
+starting_hares = 500
+starting_brown_share = 7.67867
+snowy_winter_weeks = 3.496
+snow_changes = [[1961, 2.718], [1971, 2.732], [1981, 3.563], [1991, 2.381], [2001, 2.816], [2011, 2.742], [2021, 1.656]]
+
+[[squares]]
+name = "V30"
+row = 22
+column = 30
+starting_hares = 500
+starting_brown_share = 9.22602
+snowy_winter_weeks = 3.197
+snow_changes = [[1961, 2.371], [1971, 2.305], [1981, 3.227], [1991, 2.0], [2001, 2.454], [2011, 2.592], [2021, 1.472]]

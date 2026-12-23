@@ -1,0 +1,18 @@
+# Everything the project needs.
+# Set up with: conda env create -f environment.yml
+name: hare-coat-color
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  - python=3.13
+  - slim=5.2      # the simulator; pinned so seeds give the same results
+  - pytest=9      # runs the automated tests
+  - cdsapi>=0.7.7 # downloads past snow cover from Copernicus
+  - numpy         # arrays and random numbers
+  - pandas        # reads and summarizes the results tables
+  - xarray        # opens the snow files
+  - netcdf4       # lets xarray read their format
+  - rasterio      # reads part of the large Mills snow and temperature map
+  - matplotlib    # draws the figures
+  - pillow        # prepares the hare photos for labeling
