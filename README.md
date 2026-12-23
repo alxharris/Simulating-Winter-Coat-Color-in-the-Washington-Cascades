@@ -28,7 +28,7 @@ conda activate hare-coat-color
 
 ## Interactive map
 
-Download or clone the repository and open `map/index.html` in a browser. Nothing to install. It replays saved results and does not simulate live.
+**[Open the map](https://alxharris.github.io/Simulating-Winter-Coat-Color-in-the-Washington-Cascades/map/)**, or clone the repository and open `map/index.html` in a browser. Nothing to install. It replays saved results and does not simulate live.
 
 ## Tests
 
