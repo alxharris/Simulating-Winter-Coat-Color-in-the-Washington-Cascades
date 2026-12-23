@@ -1,6 +1,6 @@
 # Downloaded data and results made by running the code
-data/
-results/
+/data/
+/results/
 
 .DS_Store
 __pycache__/
